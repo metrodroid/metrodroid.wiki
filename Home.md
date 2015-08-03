@@ -1,4 +1,8 @@
-Welcome to the farebot wiki!  This contains information about smart card formats.  This is *not* a list of supported formats.
+Welcome to the farebot wiki!
+
+* [[Project Status]]
+
+This contains information about smart card formats.  This is *not* a list of supported formats.
 
 See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_of_smart_cards)
 
