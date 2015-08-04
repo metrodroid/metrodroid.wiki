@@ -14,7 +14,6 @@ The file is 16 bytes long, and is the "metadata" file
 
 Start | End | Length | Field description
 -----:|----:|-------:|------------------------------------
-8     | 16  | 8      | Card number (digit 15 / last digit)
 64    | 96  | 32     | Card number (digit 7 - 14 inclusive)
 96    | 128 | 32     | Card number (digit 1 - 6 inclusive)
 
@@ -24,4 +23,3 @@ This file is 16 bytes long, and is the "balancedata" file.
 
 Start | End | Length | Field description
 -----:|----:|-------:|------------------------------------
-96    | 128 | 32     | Card balance in cents??
