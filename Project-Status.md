@@ -36,6 +36,7 @@ Key:
   * "hard" means that each card has unique keys, or key recovery has been otherwise unreliable (not all cards work).
   * "easy" means that all cards may have the same key, or key recovery has been reliable.
 * :unlock: - The card has at least partial open read access, allows access to useful data, and does not require any keys.  When used in relation to a data field, it means that this data is available without keys.
+* :ok: means that code is implemented to read this field.
 * "Identifiable" means there is a reliable way to programatically detect what the card is.  This is a requirement in order for Farebot to work.
 * "Card number" means that we can detect what the agency-specific card number is from the data on the card.
 * "Balance" means we can read the card's current balance.
