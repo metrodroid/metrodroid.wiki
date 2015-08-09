@@ -1,9 +1,9 @@
 This is a fork of the [original farebot project](https://github.com/codebutler/farebot), as upstream appears unmaintained.
 
-I'm currently in the process
+I'm currently in the process of:
 
-1. Making this patched version available on the Google Play store (soon!)
-2. Collecting the various branches and integrating pull requests from the parent project
+1. ~~Making this patched version available on Google Play~~ **DONE!** [Follow instructions here for access via Google Play](https://groups.google.com/forum/#!forum/farebot-m-beta).
+2. Collecting the various branches and integrating pull requests from the parent project (mostly done)
 3. Looking at the outstanding bugs and squishing them
 4. Improving card support
 
