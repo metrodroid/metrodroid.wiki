@@ -1,37 +1,41 @@
-Welcome to the farebot wiki!
+Welcome to the Farebot M wiki!
 
-* [[Project Status]]
+# Project information
+
+* [[Project Status]], an ephemeral page talking about what things are being worked on and what is their status.
+* [[Security Notes]], including information about keys.
+
+# Card data formats
 
 This contains information about smart card formats.  This is *not* a list of supported formats.
 
 See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_of_smart_cards)
 
-# Americas
-## Brazil
+## Americas
+### Brazil
 * [[Bilhete Único]] (São Paulo, BR)
 
-## United States
+### United States
 * [[Clipper]] (San Francisco Bay Area, CA)
 * [[ORCA]] (Seattle, WA)
 
-# Asia
-## Japan
+## Asia
+### Japan
 * [[Suica]] (as well as ICOCA, PiTaPa, PASMO and TOICA)
 
-## Singapore
+### Singapore
 * [[EZ-Link]]
 * [[NETS FlashPay]]
 
-# Europe
-## Finland
+## Europe
+### Finland
 * [[HSL]] (Helsinki)
 
-## Netherlands
+### Netherlands
 * [[OV-chipkaart]]
 
-
-# Oceania
-## Australia
+## Oceania
+### Australia
 * [[Go card|Go (SEQ)]] (South-east QLD)
 * [[Greencard]] (TAS)
 * [[Manly Fast Ferry]] (Sydney, NSW)
@@ -41,7 +45,7 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 * [[Opal]] (Sydney, NSW)
 * [[SmartRider]] (Perth, WA)
 
-## New Zealand
+### New Zealand
 * [[AT HOP]] (Auckland)
 * [[BUSIT]] (Hamilton)
 * [[GO Card|Go (Otago)]] (Otago)
