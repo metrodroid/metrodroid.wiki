@@ -18,10 +18,12 @@ This version:
 
 I have a number of branches for Australian and New Zealander public transit smartcards, which are in progress.  These will be eventually be pulled into `master`.  If something is listed as in `master`, it means the mainline version supports this card (but this may not be the version in the Play Store).
 
+My priority is to support cards which are easy to implement.
+
 Card             | Branch  | Needs keys? | Identifiable? | Card Number   | Balance                    | Transaction History | Subscriptions
 -----------------|---------|-------------|---------------|---------------|----------------------------|---------------------|---
 [[AT HOP]]         | none yet | unknown | :ok: :unlock:  | unknown       | unknown                    | unknown             | unknown
-[[Go card (SEQ)|Go (SEQ)]]    | gocard  | :lock: hard | needs work :lock: | :ok: :lock:     | unknown :lock:                 | unknown :lock:            | n/a
+[[Go card (SEQ)|Go (SEQ)]] | gocard  | :lock: hard | needs work :lock: | :ok: :lock:     | unknown :lock:                 | unknown :lock:            | n/a
 [[Manly Fast Ferry]] | manlyff | :lock: easy | needs work :unlock: | :ok: :unlock: | known, but not implemented :lock: | known, but not implemented :lock: | n/a
 [[Metrocard (Adelaide)]] | none yet | :unlock:    | :ok: :unlock: | unknown       | unknown                    | unknown             | unknown
 [[Metrocard (Christchurch)]] | none yet | :lock: easy | needs work :unlock: | :ok: :unlock: | unknown | unknown | unknown
