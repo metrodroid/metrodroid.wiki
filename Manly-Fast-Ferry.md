@@ -16,6 +16,8 @@ All values are big endian.  Byte ranges and bit ranges are shown inclusively of 
 
 It appears all cards have the agency 0x0227.
 
+Farebot M implements this currently in the `manlyff` branch.  This still needs some work and additional data samples.
+
 ## Record format ##
 
 Byte 0: Major record type:
