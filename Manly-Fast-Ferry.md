@@ -2,6 +2,8 @@ Manly Fast Ferry has a smart-card ticketing system in use in Sydney, Australia. 
 
 The cards are Mifare Classic 1K cards.  The system was developed by ERG (the same ERG who made the defunct T-card system in Sydney), now part of [Vix Technology](https://en.wikipedia.org/wiki/Vix_Technology).  Early cards [had an ERG logo on the reverse side](http://www.robx1.net/nswtkt/private/manlyff/manlyff.htm).
 
+Some new cards are Mifare Plus in Classic 1K emulation mode.  Newer cards have the serial number printed on the reverse side in a dot-matrix type font, whereas older cards have the serial printed in Arial.
+
 The cards have the first sector as open, which allows viewing of the Preamble and Metadata records.  The balance and transaction information is only available inside the protected area of the card, and requires encryption keys.  The keys are trivially recoverable with `mfoc`.
 
 The system was formerly used with credits based on a number of trips.  Since it's introduction, the fare structure has changed to a simple stored value card.  Fares vary based on time of day, and can be used to buy items from the on-board café.
