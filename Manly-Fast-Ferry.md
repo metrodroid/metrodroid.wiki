@@ -6,13 +6,13 @@ Farebot M implements this currently in the `manlyff` branch.  This still needs s
 
 ## Card versions ##
 
-_Some cards are Mifare Plus in Classic 1K emulation mode._  This is a random assortment -- even a 2012 era card has been observed which is Mifare Plus.  These are resistant to some Mifare Classic cracking tools (mfoc).  Older cards (Mifare Classic) are trivial to crack.
+_Some cards are Mifare Plus in Classic 1K emulation mode._  These are resistant to some Mifare Classic cracking tools (mfoc).  Older cards (Mifare Classic) are trivial to crack.
 
 Generation | Year      | Tech      | Description
 ----------:|-----------|-----------|-------------
 1.0        | ~2009     | Classic   | Cards have white border on logo side, "ERG" logo on reverse side, serial in Arial font
 2.0        | 2009 - 2014 | Classic | No border on logo side, no ERG logo, serial in Arial font
-2.1        | ~2012     | Plus      | Identical to generation 2.0 cards, used in a short production run
+2.1        | ~2012     | Plus      | Identical to generation 2.0 cards, probably used in a short production run
 3.0        | 2015 - present | Plus | Same as generation 2.0 cards, except with serial printed in a dot-matrix type font
 
 ## Data format ##
