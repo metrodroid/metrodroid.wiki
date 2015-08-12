@@ -1,15 +1,21 @@
 Manly Fast Ferry has a smart-card ticketing system in use in Sydney, Australia.  It is a private operator ferry ticket (different to [[Opal]]).
 
-The cards are Mifare Classic 1K cards.  The system was developed by ERG (the same ERG who made the defunct T-card system in Sydney), now part of [Vix Technology](https://en.wikipedia.org/wiki/Vix_Technology).  Early cards [had an ERG logo on the reverse side](http://www.robx1.net/nswtkt/private/manlyff/manlyff.htm).  It is probable that other networks also use this data format.
+The system was developed by ERG (the same ERG who made the defunct T-card system in Sydney), now part of [Vix Technology](https://en.wikipedia.org/wiki/Vix_Technology).  Early cards [had an ERG logo on the reverse side](http://www.robx1.net/nswtkt/private/manlyff/manlyff.htm).  It is probable that other networks also use this data format.
 
-_Some cards are Mifare Plus in Classic 1K emulation mode._  This is a random assortment -- even a 2012 era card has been observed which is Mifare Plus.  These are resistant to some Mifare Classic cracking tools (mfoc).  Older cards are trivial to crack.
+Farebot M implements this currently in the `manlyff` branch.  This still needs some work and additional data samples.
+
+## Card versions ##
+
+_Some cards are Mifare Plus in Classic 1K emulation mode._  This is a random assortment -- even a 2012 era card has been observed which is Mifare Plus.  These are resistant to some Mifare Classic cracking tools (mfoc).  Older cards (Mifare Classic) are trivial to crack.
 
 Generation | Year      | Tech      | Description
 ----------:|-----------|-----------|-------------
-1.0        | ~2008     | Classic   | Cards have white border on logo side, "ERG" logo on reverse side, serial in Arial font
-2.0        | 2008 - 2014 | Classic | No border on logo side, no ERG logo, serial in Arial font
+1.0        | ~2009     | Classic   | Cards have white border on logo side, "ERG" logo on reverse side, serial in Arial font
+2.0        | 2009 - 2014 | Classic | No border on logo side, no ERG logo, serial in Arial font
 2.1        | ~2012     | Plus      | Identical to generation 2.0 cards
 3.0        | 2015 - present | Plus | Same as generation 2.0 cards, except with serial printed in a dot-matrix type font
+
+## Data format ##
 
 All cards have the first sector as open, which allows viewing of the Preamble and Metadata records.  The balance and transaction information is only available inside the protected area of the card, and requires encryption keys.
 
@@ -24,8 +30,6 @@ The card is divided into 16 byte records.  These are stored on blocks 1 and 2 of
 All values are big endian.  Byte ranges and bit ranges are shown inclusively of the start and end byte/bit.
 
 It appears all cards have the agency 0x0227.
-
-Farebot M implements this currently in the `manlyff` branch.  This still needs some work and additional data samples.
 
 ## Record format ##
 
