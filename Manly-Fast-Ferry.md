@@ -2,7 +2,7 @@ Manly Fast Ferry has a smart-card ticketing system in use in Sydney, Australia. 
 
 The system was developed by ERG (the same ERG who made the defunct T-card system in Sydney), now part of [Vix Technology](https://en.wikipedia.org/wiki/Vix_Technology).  Early cards [had an ERG logo on the reverse side](http://www.robx1.net/nswtkt/private/manlyff/manlyff.htm).  It is probable that other networks also use this data format.
 
-Farebot M implements this currently in the `manlyff` branch.  This still needs some work and additional data samples.
+Farebot M will implement this in v2.9.22 (not finished yet).
 
 ## Card versions ##
 
