@@ -19,6 +19,8 @@ Generation | Year      | Tech      | Description
 
 All cards have the first sector as open, which allows viewing of the Preamble and Metadata records.  The balance and transaction information is only available inside the protected area of the card, and requires encryption keys.
 
+The key for each card is unique, but all protected sectors (1 - 15) on a single card have the same key.
+
 The system was formerly used with credits based on a number of trips.  Since it's introduction, the fare structure has changed to a simple stored value card.  Fares vary based on time of day, and can be used to buy items from the on-board café.
 
 Because of this, it is not possible to know which purchases were a fare, and which were at the café.  Farebot M only supports the stored value transactions.
