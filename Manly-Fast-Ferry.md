@@ -1,10 +1,17 @@
 Manly Fast Ferry has a smart-card ticketing system in use in Sydney, Australia.  It is a private operator ferry ticket (different to [[Opal]]).
 
-The cards are Mifare Classic 1K cards.  The system was developed by ERG (the same ERG who made the defunct T-card system in Sydney), now part of [Vix Technology](https://en.wikipedia.org/wiki/Vix_Technology).  Early cards [had an ERG logo on the reverse side](http://www.robx1.net/nswtkt/private/manlyff/manlyff.htm).
+The cards are Mifare Classic 1K cards.  The system was developed by ERG (the same ERG who made the defunct T-card system in Sydney), now part of [Vix Technology](https://en.wikipedia.org/wiki/Vix_Technology).  Early cards [had an ERG logo on the reverse side](http://www.robx1.net/nswtkt/private/manlyff/manlyff.htm).  It is probable that other networks also use this data format.
 
-Some new cards are Mifare Plus in Classic 1K emulation mode.  Newer cards (~2015) have the serial number printed on the reverse side in a dot-matrix type font, whereas older cards have the serial printed in Arial.
+_Some cards are Mifare Plus in Classic 1K emulation mode._  This is a random assortment -- even a 2012 era card has been observed which is Mifare Plus.  These are resistant to some Mifare Classic cracking tools (mfoc).  Older cards are trivial to crack.
 
-The cards have the first sector as open, which allows viewing of the Preamble and Metadata records.  The balance and transaction information is only available inside the protected area of the card, and requires encryption keys.  The keys are trivially recoverable with `mfoc`.
+Generation | Year      | Tech      | Description
+----------:|-----------|-----------|-------------
+1.0        | ~2008     | Classic   | Cards have white border on logo side, "ERG" logo on reverse side, serial in Arial font
+2.0        | 2008 - 2014 | Classic | No border on logo side, no ERG logo, serial in Arial font
+2.1        | ~2012     | Plus      | Identical to generation 2.0 cards
+3.0        | 2015 - present | Plus | Same as generation 2.0 cards, except with serial printed in a dot-matrix type font
+
+All cards have the first sector as open, which allows viewing of the Preamble and Metadata records.  The balance and transaction information is only available inside the protected area of the card, and requires encryption keys.
 
 The system was formerly used with credits based on a number of trips.  Since it's introduction, the fare structure has changed to a simple stored value card.  Fares vary based on time of day, and can be used to buy items from the on-board café.
 
@@ -30,18 +37,20 @@ Byte 0: Major record type:
 
 ## Balance record ##
 
-* Byte 1: always 0x00
-* Byte 2: 0x0A: Previous card balance, 0x0B: Current card balance  (may also be transaction numbers)
+* Byte 1: 0x00 or 0x01
+* Byte 2: Transaction number, never 0x00
 * Byte 3-4: unknown
-* Byte 5-6: Agency ID (always 0x227)
+* Byte 5-6: Agency ID (always 0x0227)
 * Byte 7-10: unknown, null
 * Byte 11-14: Balance, in cents
-* Byte 15: unknown, null
+* Byte 15: unknown
+
+Note: there is a record similar to the balance record that starts with 0x01 0x00 0x00 -- the meaning of this record type is not known
 
 ## Regular record ##
 
 * Byte 1: 0x02: Purse record, 0x03: Metadata record
-* Byte 2-3: Agency ID (always 0x227)
+* Byte 2-3: Agency ID (always 0x0227)
 
 ### Purse record ###
 
@@ -59,7 +68,9 @@ Byte 0: Major record type:
 
 ## Preamble record ##
 
-* Byte 0-3: Signature: `32 32 00 00`
+* Byte 0-3: Signature: `32 32 00 00 00 01 01`
 * Byte 4-9: unknown
-* Byte 10-14: Card serial number (printed on card in hex)
-* Byte 15: unknown
+* Byte 10-13: Card serial number (printed on card in hex)
+* Byte 14-15: unknown
+
+Note: Some old cards have no serial number printed in the preamble record.  These can be identified when bytes 10-12 are 0x00 (byte 13 is not used and sometimes not 0x00)
