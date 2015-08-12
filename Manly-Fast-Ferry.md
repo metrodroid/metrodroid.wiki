@@ -12,7 +12,7 @@ Generation | Year      | Tech      | Description
 ----------:|-----------|-----------|-------------
 1.0        | ~2009     | Classic   | Cards have white border on logo side, "ERG" logo on reverse side, serial in Arial font
 2.0        | 2009 - 2014 | Classic | No border on logo side, no ERG logo, serial in Arial font
-2.1        | ~2012     | Plus      | Identical to generation 2.0 cards
+2.1        | ~2012     | Plus      | Identical to generation 2.0 cards, used in a short production run
 3.0        | 2015 - present | Plus | Same as generation 2.0 cards, except with serial printed in a dot-matrix type font
 
 ## Data format ##
