@@ -3,6 +3,7 @@ Welcome to the Farebot M wiki!
 # Project information
 
 * [[Project Status]], an ephemeral page talking about what things are being worked on and what is their status.
+* [[Changelog]]
 * [[Security Notes]], including information about keys.
 
 # Card data formats
