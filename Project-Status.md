@@ -24,11 +24,9 @@ Card             | Branch  | Needs keys? | Identifiable? | Card Number   | Balan
 -----------------|---------|-------------|---------------|---------------|----------------------------|---------------------|---
 [[AT HOP]]         | none yet | unknown | :ok: :unlock:  | unknown       | unknown                    | unknown             | unknown
 [[Go card (SEQ)|Go (SEQ)]] | gocard  | :lock: hard | needs work :lock: | :ok: :lock:     | unknown :lock:                 | unknown :lock:            | n/a
-[[Manly Fast Ferry]] | manlyff | :lock: easy | needs work :unlock: | :ok: :unlock: | :ok: :lock: | :ok: :lock: | n/a
 [[Metrocard (Adelaide)]] | none yet | :unlock:    | :ok: :unlock: | unknown       | unknown                    | unknown             | unknown
 [[Metrocard (Christchurch)]] | none yet | :lock: easy | needs work :unlock: | :ok: :unlock: | unknown | unknown | unknown
 [[Myki]]       | myki    | :unlock:    | :ok: :unlock: | partial :unlock:       | unknown                    | unknown, probably restricted | unknown
-[[Opal]] | master  | :unlock:    | :ok: :unlock: | :ok:          | :ok: :unlock:              | :lock:              | :ok: :unlock:
 
 Key:
 
