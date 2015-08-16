@@ -2,12 +2,15 @@
 
 (Under development)
 
-* Add support for [[Manly Fast Ferry]] (Sydney, AU). Requires encryption keys.
+* Add support for [[Manly Fast Ferry]] (Sydney, AU).  Requires encryption keys (which are unique to each card) and device with Mifare Classic support (NXP chipset).
 * **Clipper**: Add Oakland Airport transfer station [from upstream pull request](https://github.com/codebutler/farebot/pull/93).
-* Added About screen, so now you can see what version you are running.
+* Added About screen, so now you can see what version you are running. (Issue #3)
 * Changed "Supported Cards" list to be in alphabetical order.
-* Detects an absence of Mifare Classic hardware support, and reports this in the "Supported Cards" list and About screen.
-* Improved Mifare Classic key management, keys no longer need to be in the correct order, and if a card uses the same key for all sectors, it only needs to be included once.
+* Date and time formatting used in the application now obeys system settings. (Issue #5)
+* Detects an absence of Mifare Classic hardware support, and reports this in the "Supported Cards" list and About screen. (Issue #4)
+* Improved Mifare Classic key management. Keys no longer need to be in the correct order, and if a card uses the same key for all sectors, it only needs to be included once.
+* Fixed an issue where the back button did not always work on the License screen.
+* Reduced the size of the card images by about 1MB.
 
 Development tools, in `extras` folder of source repository (not included on Play Store / APK release):
 
