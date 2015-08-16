@@ -2,7 +2,7 @@
 
 (Under development)
 
-* Add support for [[Manly Fast Ferry]] (Sydney, AU).  Requires encryption keys (which are unique to each card) and device with Mifare Classic support (NXP chipset).
+* Add support for [[Manly Fast Ferry]] (Sydney, AU).  Requires encryption keys (which are unique to each card) and device with Mifare Classic support.
 * **Clipper**: Add Oakland Airport transfer station [from upstream pull request](https://github.com/codebutler/farebot/pull/93).
 * Added About screen, so now you can see what version you are running. (Issue #3)
 * Changed "Supported Cards" list to be in alphabetical order.
