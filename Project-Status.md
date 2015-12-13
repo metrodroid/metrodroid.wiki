@@ -2,7 +2,7 @@ This is a fork of the [original farebot project](https://github.com/codebutler/f
 
 I'm currently in the process of:
 
-1. ~~Making this patched version available on Google Play~~ **DONE!** [Follow instructions here for access via Google Play](https://groups.google.com/forum/#!forum/farebot-m-beta).
+1. ~~Making this patched version available on Google Play~~ **DONE!** [Follow instructions here for access via Google Play](https://play.google.com/apps/testing/au.id.micolous.farebot).
 2. Collecting the various branches and integrating pull requests from the parent project (mostly done)
 3. Looking at the outstanding bugs and squishing them
 4. Improving card support
@@ -11,7 +11,7 @@ This version:
 
 * Builds on current Android Studio
 * Handles fully locked cards better by throwing an error which indicates the status more clearly
-* Supports Opal (Sydney, AU) cards
+* Supports Opal (Sydney, AU), Manly Fast Ferry cards
 * Fix up some licensing issues
 
 ## About branches ##
@@ -23,7 +23,7 @@ My priority is to support cards which are easy to implement.
 Card             | Branch  | Needs keys? | Identifiable? | Card Number   | Balance                    | Transaction History | Subscriptions
 -----------------|---------|-------------|---------------|---------------|----------------------------|---------------------|---
 [[AT HOP]]         | none yet | unknown | :ok: :unlock:  | unknown       | unknown                    | unknown             | unknown
-[[Go card (SEQ)|Go (SEQ)]] | gocard  | :lock: hard | needs work :lock: | :ok: :lock:     | unknown :lock:                 | unknown :lock:            | n/a
+[[Go card (SEQ)|Go (SEQ)]] | gocard  | :lock: hard | needs work :lock: | :ok: :lock:     | partial :lock:                 | partial :lock:            | n/a
 [[Metrocard (Adelaide)]] | none yet | :unlock:    | :ok: :unlock: | unknown       | unknown                    | unknown             | unknown
 [[Metrocard (Christchurch)]] | none yet | :lock: easy | needs work :unlock: | :ok: :unlock: | unknown | unknown | unknown
 [[Myki]]       | myki    | :unlock:    | :ok: :unlock: | partial :unlock:       | unknown                    | unknown, probably restricted | unknown
