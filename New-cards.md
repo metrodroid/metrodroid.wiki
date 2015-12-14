@@ -1,0 +1,25 @@
+# Supporting new cards
+
+While there are few companies who offer contactless public transport ticketing systems (ACS, Cubic), they all have different customisations for each client (agency).
+
+This means that cards in use at one agency will have a different format from the other, even if they are designed by the same company.  These local variations will fit local fare structures.  Repeat this for every city in the world.
+
+As a result, **there is no standard way** which is used to represent the data on your public transit smartcard.
+
+In order to add a new card, first it must be determined if the card is readable.  Many cards are locked or encrypted to prevent access to the data on the card.  There are tools which can break the encryption in some circumstances, but this is not guaranteed with newer cards.
+
+Next, the format of the card must be reverse engineered.  This is a extremely time consuming process, taking weeks of full-time work to complete, depending on the complexity of the data stored on the card.
+
+In order to support a new card, the developer would need:
+
+* Access to multiple cards
+* Detailed trip logs for each of the cards
+* To actually visit the city where the cards are used, in order to observe different states that the card is in, and different assertions
+
+In some rare circumstances, the public transit agency will document the card format.  This makes it significantly easier to support.
+
+If you are interested in reverse engineering cards, and want to write new providers, patches are happily accepted.  There are some useful tools to help in the "extra" folder in this source repository which will allow you to find the data's structure.
+
+Most of the time, if you open a request for a new card, this will not be worked on.  If you do not provide data, it will definitely not be worked on.
+
+For more details on the status of specific cards, see [[Project Status]].
