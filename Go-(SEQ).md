@@ -10,6 +10,8 @@ Field values are shown in bytes, and little endian unless otherwise specified.
 
 This is being worked on in the `gocard` branch.
 
+Python script which decodes some values: https://gist.github.com/micolous/5884e82a5ea7aff6c1df
+
 ## Sector 0 / Block 0 ##
 
 Start | End | Length | Field description
