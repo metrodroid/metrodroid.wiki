@@ -2,10 +2,8 @@ This is a fork of the [original farebot project](https://github.com/codebutler/f
 
 I'm currently in the process of:
 
-1. ~~Making this patched version available on Google Play~~ **DONE!** [Follow instructions here for access via Google Play](https://play.google.com/apps/testing/au.id.micolous.farebot).
-2. Collecting the various branches and integrating pull requests from the parent project (mostly done)
-3. Looking at the outstanding bugs and squishing them
-4. Improving card support
+1. Looking at the outstanding bugs and squishing them
+2. Improving card support
 
 This version:
 
@@ -19,6 +17,8 @@ This version:
 I have a number of branches for Australian and New Zealander public transit smartcards, which are in progress.  These will be eventually be pulled into `master`.  If something is listed as in `master`, it means the mainline version supports this card (but this may not be the version in the Play Store).
 
 My priority is to support cards which are easy to implement.
+
+**Current focus:** [[Go card (South-east Queensland)|Go (SEQ)]]
 
 Card             | Branch  | Needs keys? | Identifiable? | Card Number   | Balance                    | Transaction History | Subscriptions
 -----------------|---------|-------------|---------------|---------------|----------------------------|---------------------|---
