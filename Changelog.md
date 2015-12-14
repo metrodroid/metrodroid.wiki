@@ -5,7 +5,7 @@
 * Minor bug fixes and refactoring.
 * Crashlytics and Fabric (application performance monitoring) have been removed.
 
-## 2.9.22 ##
+## 2.9.22 (beta only) ##
 
 * Add support for [[Manly Fast Ferry]] (Sydney, AU).  Requires encryption keys (which are unique to each card) and device with Mifare Classic support.
 * **Clipper**: Add Oakland Airport transfer station [from upstream pull request](https://github.com/codebutler/farebot/pull/93).
@@ -23,7 +23,7 @@ Development tools, in `extras` folder of source repository (not included on Play
 * Added `find_in_bitfield.py`, a tool to find integers in an unknown bitfield.
 * Added `textkeys_to_farebotkeys.py`, a tool to "compile" a text file with a newline-separated list of keys to Farebot's binary format.
 
-## 2.9.21 (first forked version) ##
+## 2.9.21 (first forked version, beta only) ##
 
 * Add support for [[Opal]] (Sydney, AU)
 * Builds on current Android Studio
