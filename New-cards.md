@@ -14,7 +14,7 @@ In order to support a new card, the developer would need:
 
 * Access to multiple cards
 * Detailed trip logs for each of the cards
-* To actually visit the city where the cards are used, in order to observe different states that the card is in, and different assertions
+* To actually visit the city where the cards are used, in order to observe different states that the card is in, and different assertions (this often involves visiting different stations, or sitting on a train and making copies of the card)
 
 In some rare circumstances, the public transit agency will document the card format.  This makes it significantly easier to support.
 
