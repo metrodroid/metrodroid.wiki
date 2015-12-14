@@ -1,6 +1,11 @@
-## 2.9.22 ##
+## 2.9.23 ##
 
-(Under development)
+**Current prod version on Google Play**
+
+* Minor bug fixes and refactoring.
+* Crashlytics and Fabric (application performance monitoring) have been removed.
+
+## 2.9.22 ##
 
 * Add support for [[Manly Fast Ferry]] (Sydney, AU).  Requires encryption keys (which are unique to each card) and device with Mifare Classic support.
 * **Clipper**: Add Oakland Airport transfer station [from upstream pull request](https://github.com/codebutler/farebot/pull/93).
