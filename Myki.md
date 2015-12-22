@@ -8,6 +8,15 @@ For convenience, it is recommended to reverse the bytes in the file.  Farebot's 
 
 Offsets and lengths listed are measured in bits, and assume you have reversed the data.  Ranges listed do not include the end bit.
 
+## About this card
+
+**Further work on this is pretty much a dead end.**  While it is trivial to identify the cards, the configuration of keys on the cards doesn't show any signs of useful data (like trips or balances) being easily readable.  In future, I'll probably pull the patches to read the card number into Farebot M, and then have it reference a page saying that there's not much more that can be read.
+
+Other applications which "read" Myki cards on Android, like [Myki Plus](http://mykiplus.com.au/), actually just read the card number from the card, and then uses screen-scraping to get the trips from Myki's website.  While this could be a viable strategy for Farebot M, all the other card readers *only read data using the card itself*.  I consider poking a third-party web service as ultimately a failure to read the data on the card, so I won't implement a patch to do this for Myki.
+
+Further reading about the format of the cards can be found at: https://matt.bionicmessage.net/blog/2012/09/25/Dumps%20of%20myki%20short%20term%20ticket%20cards
+
+
 ## Application `0x11f2` file `0xf` format
 
 The file is 16 bytes long, and is the "metadata" file
@@ -19,7 +28,7 @@ Start | End | Length | Field description
 
 ## Application `0xf010f2` file `0xf` format
 
-This file is 16 bytes long, and is the "balancedata" file.
+This file is 16 bytes long.
 
 Start | End | Length | Field description
 -----:|----:|-------:|------------------------------------
