@@ -4,7 +4,7 @@ Go cards are Mifare Classic 1K cards.
 
 There are no freely readable sectors on this card.  Every card has a _different_ set of keys, and these are different for each sector.  You will need to crack the keys for your card in order to get access to the data within -- this cannot be done with your phone.
 
-Newer cards appear to be resistant to cracking the key.  If your card has a "light rail" (G:link) icon on the lower left corner reverse side (in addition to the "bus", "train" and "citycat" icons), it is probably a newer series.
+Newer cards appear to be resistant to cracking the key.  If your card has a "light rail" (G:link) icon on the lower left corner reverse side (in addition to the "bus", "train" and "citycat" icons), it is probably a newer series (issued since mid-2015).
 
 Field values are shown in bytes, and little endian unless otherwise specified.
 
@@ -23,3 +23,83 @@ Start | End | Length | Field description
 Start | End | Length | Field description
 -----:|----:|-------:|------------------------------------
 1     | 9   | 8      | Magic: `16 18 1A 1B 1C 1D 1E 1F`
+
+## Other blocks ##
+
+Other blocks have a different types (specified in byte 0 of each block):
+
+* `0x01`: Meta record type
+* `0x31`: Standard record type
+
+The last two bytes of each record is a checksum.
+
+### Meta record type ###
+
+Byte 1 specifies the subtype of meta record:
+
+* `0x00`: Unknown
+* `0x01`: Manual card top-up (using ticket vending machine)
+* other: Balance record type
+
+### Standard record type ###
+
+Byte 1 specifies the subtype of standard record:
+
+* `0x01`: Automatic card top-up (using linked credit card)
+* other: Tap record
+
+### Balance record type ###
+
+More than one balance record may be one the card, generally at most two.
+
+Start | End | Length | Field description
+-----:|----:|-------:|------------------------------------
+0     | 1   | 1      | Meta record type (always `0x01`)
+1     | 1   | 1      | Meta record subtype (never `0x00` or `0x01`)
+2     | 4   | 2      | Balance in cents
+13    | 14  | 1      | Balance sequence number. The higher of multiple balance records has precedence.
+14    | 16  | 2      | Checksum
+
+### Top-up record type ###
+
+Start | End | Length | Field description
+-----:|----:|-------:|------------------------------------
+0     | 1   | 1      | Record type (`0x01` for manual top-ups, `0x31` for automatic top-ups)
+1     | 1   | 1      | Record subtype (always `0x01`)
+2     | 6   | 4      | Timestamp (see below)
+6     | 8   | 2      | Credit amount, in cents
+12    | 14  | 2      | Terminal ID. This uses different station numbering to tap-on/off events.
+14    | 16  | 2      | Checksum
+
+### Tap record type ###
+
+Start | End | Length | Field description
+-----:|----:|-------:|------------------------------------
+0     | 1   | 1      | Record type (always `0x31`)
+1     | 1   | 1      | Vehicle type (see below)
+2     | 6   | 4      | Timestamp (see below)
+5     | 7   | 2      | Journey ID. Lower 3 bits of byte 5 are not used (they are part of the timestamp)
+12    | 14  | 2      | Station ID
+14    | 16  | 2      | Checksum
+
+### Timestamps ###
+
+Timestamps are built as follows, in bits (shown byte-reversed):
+
+Start | End | Length | Field description
+-----:|----:|-------:|------------------------------------
+0     | 5   | 5      | Not used for timestamps, belongs to adjacent field
+5     | 16  | 11     | Minutes since midnight
+16    | 23  | 7      | Number of years since 2000
+23    | 27  | 4      | Month, 1 is January
+27    | 32  | 5      | Day of month, 1 is the first day of the month
+
+### Station IDs ###
+
+Station IDs are unique and do not match published stop IDs.
+
+### Vehicle types ###
+
+* `0x04`: Bus
+* `0x05`: Rail
+* `0x12`: Ferry
