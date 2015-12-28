@@ -14,7 +14,7 @@ Offsets and lengths listed are measured in bits, and assume you have reversed th
 
 Other applications which "read" Myki cards on Android, like [Myki Plus](http://mykiplus.com.au/), actually just read the card number from the card, and then uses screen-scraping to get the trips from Myki's website.  While this could be a viable strategy for Farebot M, all the other card readers *only read data using the card itself*.  I consider poking a third-party web service as ultimately a failure to read the data on the card, so I won't implement a patch to do this for Myki.
 
-Further reading about the format of the cards can be found at: https://matt.bionicmessage.net/blog/2012/09/25/Dumps%20of%20myki%20short%20term%20ticket%20cards
+Further reading about the format of the cards can be found at: https://matt.bionicmessage.net/blog/2013/02/17/Frequently%20asked%20questions%20about%20NFC%20and%20myki%20cards
 
 
 ## Application `0x11f2` file `0xf` format
