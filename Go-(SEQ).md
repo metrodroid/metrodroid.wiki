@@ -1,10 +1,12 @@
-Go card is the smart-card ticketing system in use in South-East Queensland (Brisbane), Australia. It is operated by Translink.
+Go card is the smart-card ticketing system in use in South-East Queensland (Brisbane), Australia. It is operated by Translink.  Basic support for this will be available in Farebot M v2.9.24.
 
 Go cards are Mifare Classic 1K cards.
 
 There are no freely readable sectors on this card.  Every card has a _different_ set of keys, and these are different for each sector.  You will need to crack the keys for your card in order to get access to the data within -- this cannot be done with your phone.
 
 Newer cards appear to be resistant to cracking the key.  If your card has a "light rail" (G:link) icon on the lower left corner reverse side (in addition to the "bus", "train" and "citycat" icons), it is probably a newer series (issued since mid-2015).
+
+There are also **Go Access**, **Go Explore** and **SEEQ** variants of Go card.  These have travel passes which give unlimited travel for a number of days.  The format of those cards is not yet known, as no samples have been acquired.
 
 Field values are shown in bytes, and little endian unless otherwise specified.
 
