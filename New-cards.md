@@ -2,9 +2,17 @@
 
 While there are few companies who offer contactless public transport ticketing systems (ACS, Cubic), they all have different customisations for each client (agency).
 
-This means that cards in use at one agency will have a different format from the other, even if they are designed by the same company.  These local variations will fit local fare structures.  Repeat this for every city in the world.
+This means that cards in use at one agency will have a different format from the other, even if they are designed by the same company.  These local variations will fit local fare structures.  Repeat this for every city in the world!
 
-As a result, **there is no standard way** which is used to represent the data on your public transit smartcard.
+This is what the data on a typical public transit smartcard looks like:
+
+![Picture of card dump in hex editor](https://cloud.githubusercontent.com/assets/246847/12015925/e77f8efa-ad93-11e5-98f8-3b52863b7ee1.png)
+
+In order for Farebot to work, the format of the card must be understood.
+
+**There is no standard way** which is used to represent the data on your public transit smartcard.  Every card is different, in every city in the world.
+
+***
 
 In order to add a new card, first it must be determined if the card is readable.  Many cards are locked or encrypted to prevent access to the data on the card.  There are tools which can break the encryption in some circumstances, but this is not guaranteed with newer cards.
 
