@@ -5,7 +5,8 @@ Welcome to the Farebot M wiki!
 * [[Project Status]], an ephemeral page talking about what things are being worked on and what is their status.
 * [[New cards]], **read this first if you want to have support added for a new card**.
 * [[Changelog]]
-* [[Security Notes]], including information about keys.
+* [[Security Notes]]
+* [[Cracking keys]]
 
 # Card data formats
 
