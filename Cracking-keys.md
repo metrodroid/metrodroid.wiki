@@ -34,6 +34,8 @@ LD_LIBRARY_PATH=$HOME/nfc/prefix/lib/ ~/mfcuk/src/mfcuk -C -R 3:A -o mycard.mfc 
 
 There should be a lot of output given to stdout.  You want the `diff Nt` value to stay below about 300, and `auths <= diff Nt * 256`.  If the numbers stay about the same, or the number of `diff Nt` increases above 300, then there is either an issue with your reader, or you have a Mifare Plus card.
 
+This process should not take more than an hour.
+
 Once this is complete, you will get output with a 6 byte key (represented as 10 hex digits; ie: base16 encoded) for one of the sectors.  From here you can proceed with the instructions for "At least 1 known key"
 
 ## At least one known key?
@@ -48,7 +50,9 @@ You run the tool, specifying keys like the following:
 
 You can specify many keys, and there are also some hard coded default keys you can try.
 
-After this is complete, you will have a complete dump of the card in `mycard.mfc`, as well as a list of keys.
+This should take no more than an hour.
+
+After this is complete, you will have a complete (binary) dump of the card in `mycard.mfc`, as well as a list of keys.
 
 ## Importing keys for Farebot
 
