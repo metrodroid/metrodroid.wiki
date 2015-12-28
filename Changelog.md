@@ -3,6 +3,7 @@
 **Not yet released**
 
 * Added basic support for Go card (Brisbane and South East Queensland, AU).  Requires encryption keys (which are unique to each card) and device with Mifare Classic support.
+* Added card identification support for Adelaide Metrocard, AT HOP and Myki.
 * Fixed importing individual cards from XML files.
 * Refactored code for support databases (Felica, Go card, OVC).
 
