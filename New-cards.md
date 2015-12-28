@@ -14,7 +14,11 @@ In order for Farebot to work, the format of the card must be understood.
 
 ***
 
+## Preliminary work
+
 In order to add a new card, first it must be determined if the card is readable.  Many cards are locked or encrypted to prevent access to the data on the card.  There are tools which can break the encryption in some circumstances, but this is not guaranteed with newer cards.
+
+## Data requirements
 
 Next, the format of the card must be reverse engineered.  This is a extremely time consuming process, taking weeks of full-time work to complete, depending on the complexity of the data stored on the card.
 
@@ -24,10 +28,24 @@ In order to support a new card, the developer would need:
 * Detailed trip logs for each of the cards
 * To actually visit the city where the cards are used, in order to observe different states that the card is in, and different assertions (this often involves visiting different stations, or sitting on a train and making copies of the card)
 
-In some rare circumstances, the public transit agency will document the card format.  This makes it significantly easier to support.  As an example of this, HSL in Finland [published documentation about their card format](http://dev.hsl.fi/#travel-card).
+In some rare circumstances, the public transit agency will document the card format.  This makes it significantly easier to support.  As an example of this, [HSL in Finland published documentation about their card format](http://dev.hsl.fi/#travel-card).
+
+## A cry for help
 
 If you are interested in reverse engineering cards, and want to write new providers, patches are happily accepted.  There are some useful tools to help in the "extra" folder in this source repository which will allow you to find the data's structure.
 
-Most of the time, if you open a request for a new card, this will not be worked on.  If you do not provide data, it will definitely not be worked on.  It is not a simple matter of arguing "my city has X million people living in it", "my city will be the next host of the Olympics", "I will give you 1-star reviews if you don't", or "I live in Melbourne so I am more important than everyone else".
+## Ultimatums will be met with apathy
+
+Most of the time, if you open a request for a new card, this cannot not be worked on.  If you do not provide data, it will definitely not be worked on.  Please do some research first.
+
+Comments like this will be met with apathy:
+
+* My city has X million people living in it!
+
+* My city will be the next host of the Olympics!
+
+* I will give you 1-star reviews if you don't!
+
+* I live in Melbourne, which is the most liveable city in the world for 36 years in a row, our public transit card cost more than [Burj Khalifa](https://en.wikipedia.org/wiki/Burj_Khalifa), so you must add support for it!!11one
 
 For more details on the status of specific cards, see [[Project Status]].
