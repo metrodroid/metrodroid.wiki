@@ -1,3 +1,18 @@
+## 2.9.24 ##
+
+**Not yet released**
+
+* Added basic support for Go card (Brisbane and South East Queensland, AU).  Requires encryption keys (which are unique to each card) and device with Mifare Classic support.
+* Fixed importing individual cards from XML files.
+* Refactored code for support databases (Felica, Go card, OVC).
+
+Development tools, in `extras` folder of source repository (not included on Play Store / APK release):
+
+* New tools: compile_stops_from_gtfs, mfcdump_to_farebotxml
+* farebotxml_to_files: now supports individual card exports
+* find_in_bitfield: now shows positions relative in record
+
+
 ## 2.9.23 ##
 
 **Current prod version on Google Play**
