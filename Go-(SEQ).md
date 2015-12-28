@@ -1,6 +1,6 @@
-Go card is the smart-card ticketing system in use in South-East Queensland (Brisbane), Australia. It is operated by Translink.  Basic support for this will be available in Farebot M v2.9.24.
+Go card is the smart-card ticketing system in use in South-East Queensland (Brisbane), Australia. The system is designed by Cubic, and it is used on Translink services.  Basic support for this will be available in Farebot M v2.9.24.
 
-Go cards are Mifare Classic 1K cards.
+Go cards are Mifare Classic 1K cards, with newer cards (~2014) being Mifare Plus in MFC emulation mode.
 
 There are no freely readable sectors on this card.  Every card has a _different_ set of keys, and these are different for each sector.  You will need to crack the keys for your card in order to get access to the data within -- this cannot be done with your phone.
 
