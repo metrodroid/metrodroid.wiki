@@ -9,6 +9,9 @@ The authors of this software do not condone fraudulent activities.
 A secure smartcard ticketing system will:
 
 1. Allow limited open read access to data on the card, with useful data.  By providing the data openly and **offline**, the incentive for breaking the keys is removed.
-2. Provide documentation describing the data format, in order to allow interoperability and applications such as this.
+
+2. Provide documentation describing the data format, in order to allow interoperability and applications such as this.  eg: [HSL](http://dev.hsl.fi/#travel-card)
+
 3. Reconcile transactions to a central database and perform regular audits.  When a card fails these audits, it should be added to a list of banned cards pushed to all terminals.  This mitigates the risks of fraud from tampering with the card data or cloning cards.
+
 4. Use modern card technologies which allow access controls to be implemented effectively.
