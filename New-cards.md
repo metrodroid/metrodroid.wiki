@@ -46,6 +46,12 @@ Comments like this will be met with apathy:
 
 * I will give you 1-star reviews if you don't!
 
-* I live in Melbourne, which is the most liveable city in the world for 36 years in a row, our public transit card cost more than [Burj Khalifa](https://en.wikipedia.org/wiki/Burj_Khalifa), so you must add support for it!!11one
+* I live in [[Melbourne|Myki]], [which is the most liveable city in the world for 36 years in a row](http://www.theage.com.au/victoria/melbourne-named-worlds-most-liveable-city-for-fifth-year-running-20150818-gj1he8.html), [[our public transit card|Myki]] cost more than [Burj Khalifa](https://en.wikipedia.org/wiki/Burj_Khalifa), so you must add support for it!!11one
 
-For more details on the status of specific cards, see [[Project Status]].
+## Looking online is cheating
+
+This application will only reference data on the card itself.  If you must query a remote web service for information about the card, then it will not be supported by this program.
+
+## What's next?
+
+For more details on the status of specific upcoming cards, see [[Project Status]].
