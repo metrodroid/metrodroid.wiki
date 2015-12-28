@@ -24,10 +24,10 @@ In order to support a new card, the developer would need:
 * Detailed trip logs for each of the cards
 * To actually visit the city where the cards are used, in order to observe different states that the card is in, and different assertions (this often involves visiting different stations, or sitting on a train and making copies of the card)
 
-In some rare circumstances, the public transit agency will document the card format.  This makes it significantly easier to support.
+In some rare circumstances, the public transit agency will document the card format.  This makes it significantly easier to support.  As an example of this, HSL in Finland [published documentation about their card format](http://dev.hsl.fi/#travel-card).
 
 If you are interested in reverse engineering cards, and want to write new providers, patches are happily accepted.  There are some useful tools to help in the "extra" folder in this source repository which will allow you to find the data's structure.
 
-Most of the time, if you open a request for a new card, this will not be worked on.  If you do not provide data, it will definitely not be worked on.
+Most of the time, if you open a request for a new card, this will not be worked on.  If you do not provide data, it will definitely not be worked on.  It is not a simple matter of arguing "my city has X million people living in it", "my city will be the next host of the Olympics", "I will give you 1-star reviews if you don't", or "I live in Melbourne so I am more important than everyone else".
 
 For more details on the status of specific cards, see [[Project Status]].
