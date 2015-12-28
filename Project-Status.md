@@ -23,7 +23,6 @@ My priority is to support cards which are easy to implement.
 Card             | Branch  | Needs keys? | Identifiable? | Card Number   | Balance                    | Transaction History | Subscriptions
 -----------------|---------|-------------|---------------|---------------|----------------------------|---------------------|---
 [[AT HOP]]         | none yet | unknown | :ok: :unlock:  | unknown       | unknown                    | unknown             | unknown
-[[Go card (SEQ)|Go (SEQ)]] | gocard  | :lock: hard | needs work :lock: | :ok: :lock:     | partial :lock:                 | partial :lock:            | n/a
 [[Metrocard (Adelaide)]] | none yet | :unlock:    | :ok: :unlock: | unknown       | unknown                    | unknown             | unknown
 [[Metrocard (Christchurch)]] | none yet | :lock: easy | needs work :unlock: | :ok: :unlock: | unknown | unknown | unknown
 [[Myki]]       | myki    | :unlock: limited data | :ok: :unlock: | partial :unlock:       | restricted | restricted | restricted
