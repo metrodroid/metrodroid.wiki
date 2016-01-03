@@ -6,6 +6,7 @@
 * Added card identification support for Adelaide Metrocard, AT HOP and Myki.
 * Fixed importing individual cards from XML files.
 * In the map view, the start of the trip is now the green marker, and the end of the trip is now the red marker. Previously, this was reversed.
+* Redesigned the supported card list to be more intuitive.
 * Refactored code for support databases (Felica, Go card, OVC).
 
 Development tools, in `extras` folder of source repository (not included on Play Store / APK release):
