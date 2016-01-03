@@ -1,6 +1,14 @@
+## 2.9.25 ##
+
+**Currently on 10% rollout on Google Play Store.**
+
+* Fix an issue where notes were jumbled for the Supported Cards list.
+
+Will otherwise replace 2.9.24.
+
 ## 2.9.24 ##
 
-**Not yet released**
+Not released on Google Play Store.
 
 * Added basic support for Go card (Brisbane and South East Queensland, AU).  Requires encryption keys (which are unique to each card) and device with Mifare Classic support.  Limited stop support.
 * Added card identification support for Adelaide Metrocard, AT HOP and Myki.
