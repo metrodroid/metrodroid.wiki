@@ -1,6 +1,10 @@
-## 2.9.25 ##
+## 2.9.26 ##
 
-**Currently on 10% rollout on Google Play Store.**
+**Google Play Store production push in progress**
+
+* Update Google Play Services to a version just requiring the Maps component, significantly reducing size and permissions.
+
+## 2.9.25 ##
 
 * Fix an issue where notes were jumbled for the Supported Cards list.
 
