@@ -8,8 +8,6 @@
 
 * Fix an issue where notes were jumbled for the Supported Cards list.
 
-Will otherwise replace 2.9.24.
-
 ## 2.9.24 ##
 
 Not released on Google Play Store.
