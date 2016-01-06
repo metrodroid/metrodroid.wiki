@@ -1,5 +1,7 @@
 # Supporting new cards
 
+**tl;dr** Supporting cards is very difficult, and simply asking for it by name is not enough.
+
 While there are few companies who offer contactless public transport ticketing systems (ACS, Cubic), they all have different customisations for each client (agency).
 
 This means that cards in use at one agency will have a different format from the other, even if they are designed by the same company.  These local variations will fit local fare structures.  Repeat this for every city in the world!
@@ -16,7 +18,11 @@ In order for Farebot to work, the format of the card must be understood.
 
 ## Preliminary work
 
-In order to add a new card, first it must be determined if the card is readable.  Many cards are locked or encrypted to prevent access to the data on the card.  There are tools which can break the encryption in some circumstances, but this is not guaranteed with newer cards.
+In order to add a new card, first it must be determined if the card is readable.
+
+Many cards are locked or encrypted to prevent access to the data on the card.  There are tools which can break the encryption in some circumstances, but this is not guaranteed with newer cards.
+
+Some cards don't have useful data on them at all.
 
 ## Data requirements
 
@@ -36,7 +42,7 @@ If you are interested in reverse engineering cards, and want to write new provid
 
 ## Ultimatums will be met with apathy
 
-Most of the time, if you open a request for a new card, this cannot not be worked on.  If you do not provide data, it will definitely not be worked on.  Please do some research first.
+If you open a request for a new card, and the only information you provide is the name of it, this cannot not be worked on.  If you do not provide data, it will definitely not be worked on.  Please do some research first to find out if it is readable, and supply data.
 
 Comments like this will be met with apathy:
 
