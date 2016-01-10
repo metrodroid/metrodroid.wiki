@@ -26,6 +26,8 @@ Start | End | Length | Field description
 64    | 96  | 32     | Card number (digit 7 - 14 inclusive)
 96    | 128 | 32     | Card number (digit 1 - 6 inclusive)
 
+The final (15th) digit is a [Luhn check digit](https://en.wikipedia.org/wiki/Luhn_algorithm).
+
 ## Application `0xf010f2` file `0xf` format
 
 This file is 16 bytes long.
