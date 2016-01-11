@@ -20,7 +20,7 @@ Start | End | Length | Field description
 -----:|----:|-------:|------------------------------------
 0     | 4   | 4      | Serial number of card (digits 4-15)
 
-Digit 0-3 are always `0160`.  Digit 16 is a [Luhn check digit](https://en.wikipedia.org/wiki/Luhn_algorithm).
+Digits 1-3 are always `016`.  Digit 16 is a [Luhn check digit](https://en.wikipedia.org/wiki/Luhn_algorithm).
 
 
 ## Sector 0 / Block 1 ##
