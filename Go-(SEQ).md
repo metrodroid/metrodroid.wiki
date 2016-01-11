@@ -17,8 +17,8 @@ Python script which decodes some values: https://gist.github.com/micolous/5884e8
 ## Sector 0 / Block 0 ##
 
 Start | End | Length | Field description
------:|----:|-------:|------------------------------------
-0     | 4   | 4      | Serial number of card (digits 4-15)
+-----:|----:|-------:|------------------------------------------------------------------
+0     | 4   | 4      | Serial number of card (digits 4-15) (this is also the card's UID)
 
 Digits 1-3 are always `016`.  Digit 16 is a [Luhn check digit](https://en.wikipedia.org/wiki/Luhn_algorithm).
 
