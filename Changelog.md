@@ -1,6 +1,16 @@
+## 2.9.27 ##
+
+**Currently in development**
+
+* Implemented support for reading the card number from Myki (Melbourne, AU).
+* Last digit of Go Card (Brisbane, AU) is now read.
+* Improved handling of Mifare DESFire cards, including adding support for value files.
+* Fixed support for NETS Flashpay (Singapore) cards which are also credit cards (patch by @chrisplus).
+* Japanese translation improved greatly (thanks to @naofum).
+
 ## 2.9.26 ##
 
-**Google Play Store production push in progress**
+**Live in Google Play Store**
 
 * Update Google Play Services to a version just requiring the Maps component, significantly reducing size and permissions.
 
