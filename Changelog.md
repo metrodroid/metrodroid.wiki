@@ -2,6 +2,7 @@
 
 **Currently in development**
 
+* Farebot M is now Metrodroid.
 * Implemented support for reading the card number from Myki (Melbourne, AU).
 * Last digit of Go Card (Brisbane, AU) is now read.
 * Improved handling of Mifare DESFire cards, including adding support for value files.
