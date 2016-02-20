@@ -8,6 +8,7 @@
 * Improved handling of Mifare DESFire cards, including adding support for value files.
 * Fixed support for NETS Flashpay (Singapore) cards which are also credit cards (patch by @chrisplus).
 * Japanese translation improved greatly (thanks to @naofum).
+* Trips and Refills are now combined into History for all cards.
 
 ## 2.9.26 ##
 
