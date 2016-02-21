@@ -1,6 +1,6 @@
 ## 2.9.27 ##
 
-**Currently in development**
+**Live in Google Play Store**
 
 * Farebot M is now Metrodroid.
 * Implemented support for reading the card number from Myki (Melbourne, AU).
@@ -13,8 +13,6 @@
 * nfc-felica-lib no longer included as a static JAR, and is now a submodule.
 
 ## 2.9.26 ##
-
-**Live in Google Play Store**
 
 * Update Google Play Services to a version just requiring the Maps component, significantly reducing size and permissions.
 
