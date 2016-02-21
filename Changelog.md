@@ -9,6 +9,8 @@
 * Fixed support for NETS Flashpay (Singapore) cards which are also credit cards (patch by @chrisplus).
 * Japanese translation improved greatly (thanks to @naofum).
 * Trips and Refills are now combined into History for all cards.
+* Google Maps have been replaced by leaflet.
+* nfc-felica-lib no longer included as a static JAR.
 
 ## 2.9.26 ##
 
