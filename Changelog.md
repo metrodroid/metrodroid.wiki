@@ -1,3 +1,10 @@
+## 2.9.28 ##
+
+**Currently in development**
+
+* Added support for FeliCa to farebotxml_to_files.py
+* Added support for viewing raw FeliCa data to application.
+
 ## 2.9.27 ##
 
 **Live in Google Play Store**
