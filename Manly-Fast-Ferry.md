@@ -25,7 +25,7 @@ The key for each card is unique, but all protected sectors (1 - 15) on a single 
 
 The system was formerly used with credits based on a number of trips.  Since it's introduction, the fare structure has changed to a simple stored value card.  Fares vary based on time of day, and can be used to buy items from the on-board café.
 
-Because of this, it is not possible to know which purchases were a fare, and which were at the café.  Farebot M only supports the stored value transactions.
+Because of this, it is not possible to know which purchases were a fare, and which were at the café.  Metrodroid only supports the stored value transactions.
 
 There is no online system for accessing the transaction record on the card.  Information is available at the wharfs and on the ferries.
 
