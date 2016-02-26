@@ -40,6 +40,8 @@ In some rare circumstances, the public transit agency will document the card for
 
 If you are interested in reverse engineering cards, and want to write new providers, patches are happily accepted.  There are some useful tools to help in the "extra" folder in this source repository which will allow you to find the data's structure.
 
+You may also be interested in [[the reverse engineering tools I've developed|Reverse engineering]].
+
 ## Ultimatums will be met with apathy
 
 If you open a request for a new card, and the only information you provide is the name of it, this cannot not be worked on.  If you do not provide data, it will definitely not be worked on.  Please do some research first to find out if it is readable, and supply data.
