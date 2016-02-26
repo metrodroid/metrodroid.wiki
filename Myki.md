@@ -1,3 +1,5 @@
+![Myki card image](https://raw.githubusercontent.com/micolous/metrodroid/master/src/main/res/drawable-hdpi/myki_card.png)
+
 Myki is the smart-card ticketing system in use in the state of Victoria, Australia. It is operated by PTV.
 
 Myki are Mifare DESFire cards, with two applications, `0x11f2` and `0xf010f2`
@@ -8,7 +10,7 @@ For convenience, it is recommended to reverse the bytes in the file.  Farebot's 
 
 Offsets and lengths listed are measured in bits, and assume you have reversed the data.  Ranges listed do not include the end bit.
 
-Metrodroid adds support for this card in v2.9.27.
+Metrodroid adds support for this card in v2.9.27.  Only reading the card number is supported.
 
 ## About this card
 
