@@ -18,14 +18,13 @@ I have a number of branches for Australian and New Zealander public transit smar
 
 My priority is to support cards which are easy to implement.
 
-**Current focus:** [[Go card (South-east Queensland)|Go (SEQ)]]
+**Current focus:** [[Metrocard (Adelaide)]]
 
 Card             | Branch  | Needs keys? | Identifiable? | Card Number   | Balance                    | Transaction History | Subscriptions
 -----------------|---------|-------------|---------------|---------------|----------------------------|---------------------|---
 [[AT HOP]]         | none yet | unknown | :ok: :unlock:  | unknown       | unknown                    | unknown             | unknown
 [[Metrocard (Adelaide)]] | none yet | :unlock:    | :ok: :unlock: | unknown       | unknown                    | unknown             | unknown
 [[Metrocard (Christchurch)]] | none yet | :lock: easy | needs work :unlock: | :ok: :unlock: | unknown | unknown | unknown
-[[Myki]]       | myki    | :unlock: limited data | :ok: :unlock: | partial :unlock:       | restricted | restricted | restricted
 
 Key:
 
