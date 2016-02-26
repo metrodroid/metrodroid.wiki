@@ -10,8 +10,8 @@
 **Live in Google Play Store**
 
 * Farebot M is now Metrodroid.
-* Implemented support for reading the card number from Myki (Melbourne, AU).
-* Last digit of Go Card (Brisbane, AU) is now read.
+* Implemented support for reading the card number from [[Myki]] (Melbourne, AU).
+* Last digit of [[Go Card|Go (SEQ)]] (Brisbane, AU) is now read.
 * Improved handling of Mifare DESFire cards, including adding support for value files.
 * Fixed support for NETS Flashpay (Singapore) cards which are also credit cards (patch by @chrisplus).
 * Japanese translation improved greatly (thanks to @naofum).
