@@ -8,6 +8,8 @@ For convenience, it is recommended to reverse the bytes in the file.  Farebot's 
 
 Offsets and lengths listed are measured in bits, and assume you have reversed the data.  Ranges listed do not include the end bit.
 
+Metrodroid adds support for this card in v2.9.27.
+
 ## About this card
 
 **Further work on this is pretty much a dead end.**  While it is trivial to identify the cards, the configuration of keys on the cards doesn't show any signs of useful data (like trips or balances) being easily readable.  In future, I'll probably pull the patches to read the card number into Farebot M, and then have it reference a page saying that there's not much more that can be read.
