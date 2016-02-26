@@ -1,3 +1,5 @@
+![Opal card image](https://raw.githubusercontent.com/micolous/metrodroid/master/src/main/res/drawable-hdpi/opal_card.png)
+
 Opal is the public transport smartcard ticketing system in Sydney, Australia.
 The [official Android app](https://play.google.com/store/apps/details?id=au.com.opal.travel) can read these cards.
 
