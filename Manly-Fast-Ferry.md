@@ -1,3 +1,5 @@
+![Manly Fast Ferry smartcard image](https://raw.githubusercontent.com/micolous/metrodroid/master/src/main/res/drawable-hdpi/manly_fast_ferry_card.png)
+
 Manly Fast Ferry has a smart-card ticketing system in use in Sydney, Australia.  It is a private operator ferry ticket (different to [[Opal]]).
 
 The system was developed by ERG (the same ERG who made the defunct T-card system in Sydney), now part of [Vix Technology](https://en.wikipedia.org/wiki/Vix_Technology).  Early cards [had an ERG logo on the reverse side](http://www.robx1.net/nswtkt/private/manlyff/manlyff.htm).  It is probable that other networks also use this data format.
