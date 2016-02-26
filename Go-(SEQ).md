@@ -1,16 +1,20 @@
-Go card is the smart-card ticketing system in use in South-East Queensland (Brisbane), Australia. The system is designed by Cubic, and it is used on Translink services.  Basic support for this will be available in Farebot M v2.9.24.
+![Go card image](https://raw.githubusercontent.com/micolous/metrodroid/master/src/main/res/drawable-hdpi/seqgo_card.png)
+
+Go card is the smart-card ticketing system in use in South-East Queensland (Brisbane), Australia. The system is designed by Cubic, and it is used on Translink services.
+
+Basic support for this card was added in Farebot M v2.9.24.
 
 Go cards are Mifare Classic 1K cards, with newer cards (~2014) being Mifare Plus in MFC emulation mode.
 
 There are no freely readable sectors on this card.  Every card has a _different_ set of keys, and these are different for each sector.  You will need to crack the keys for your card in order to get access to the data within -- this cannot be done with your phone.
+
+Metrodroid can't even identify a Go card without encryption keys.
 
 Newer cards appear to be resistant to cracking the key.  If your card has a "light rail" (G:link) icon on the lower left corner reverse side (in addition to the "bus", "train" and "citycat" icons), it is probably a newer series (issued since mid-2015).
 
 There are also **Go Access**, **Go Explore** and **SEEQ** variants of Go card.  These have travel passes which give unlimited travel for a number of days.  The format of those cards is not yet known, as no samples have been acquired.
 
 Field values are shown in bytes, and little endian unless otherwise specified.
-
-This is being worked on in the `gocard` branch.
 
 Python script which decodes some values: https://gist.github.com/micolous/5884e82a5ea7aff6c1df
 
