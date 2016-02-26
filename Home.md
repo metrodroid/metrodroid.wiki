@@ -1,4 +1,4 @@
-Welcome to the Farebot M wiki!
+Welcome to the Metrodroid wiki (formerly known as Farebot M)!
 
 # Project information
 
