@@ -7,6 +7,7 @@ Welcome to the Metrodroid wiki (formerly known as Farebot M)!
 * [[Changelog]]
 * [[Security Notes]]
 * [[Cracking keys]]
+* [[Reverse engineering]]
 
 # Card data formats
 
