@@ -6,9 +6,7 @@ Basic support for this card was added in Farebot M v2.9.24.
 
 Go cards are Mifare Classic 1K cards, with newer cards (~2014) being Mifare Plus in MFC emulation mode.
 
-There are no freely readable sectors on this card.  Every card has a _different_ set of keys, and these are different for each sector.  You will need to crack the keys for your card in order to get access to the data within -- this cannot be done with your phone.
-
-Metrodroid can't even identify a Go card without encryption keys.
+There are [[no freely readable sectors on this card|MFC Fully Locked Card]].  Every card has a _different_ set of keys, and these are different for each sector.
 
 Newer cards appear to be resistant to cracking the key.  If your card has a "light rail" (G:link) icon on the lower left corner reverse side (in addition to the "bus", "train" and "citycat" icons), it is probably a newer series (issued since mid-2015).
 
