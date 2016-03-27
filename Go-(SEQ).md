@@ -4,17 +4,25 @@ Go card is the smart-card ticketing system in use in South-East Queensland (Bris
 
 Basic support for this card was added in Farebot M v2.9.24.
 
-Go cards are Mifare Classic 1K cards, with newer cards (~2014) being Mifare Plus in MFC emulation mode.
+Go cards are Mifare Classic 1K cards, with newer cards being Mifare Plus in MFC emulation mode.
 
 There are [[no freely readable sectors on this card|MFC Fully Locked Card]].  Every card has a _different_ set of keys, and these are different for each sector.
-
-Newer cards appear to be resistant to cracking the key.  If your card has a "light rail" (G:link) icon on the lower left corner reverse side (in addition to the "bus", "train" and "citycat" icons), it is probably a newer series (issued since mid-2015).
-
-There are also **Go Access**, **Go Explore** and **SEEQ** variants of Go card.  These have travel passes which give unlimited travel for a number of days.  The format of those cards is not yet known, as no samples have been acquired.
 
 Field values are shown in bytes, and little endian unless otherwise specified.
 
 Python script which decodes some values: https://gist.github.com/micolous/5884e82a5ea7aff6c1df
+
+## Card series ##
+
+The card series is printed on the back of the card at the top, to the left of the card number.  This has two letters and two 2 digit numbers.  The letters indicate the card's model, and the first pair digits are the year of issue (plus 2000).
+
+Series | Offline crackable  | Card model
+------ | ------------------ | --------------------
+AK     | :no_entry_sign:    | Mifare Plus in MFC emulation mode (card number printed in grey)
+GD     | :white_check_mark: | Mifare Classic 1K (card number printed in black)
+
+There are also **Go Access**, **Go Explore** and **SEEQ** variants of Go card.  These have travel passes which give unlimited travel for a number of days.  The format of those cards is not yet known, as no samples have been acquired.
+
 
 ## Sector 0 / Block 0 ##
 
