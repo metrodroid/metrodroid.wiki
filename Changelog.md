@@ -2,8 +2,10 @@
 
 **Currently in development**
 
-* Added support for FeliCa to farebotxml_to_files.py
 * Added support for viewing raw FeliCa data to application.
+* Fixed an issue where 2 trips in the same month 7 days apart would not show the date header on the earlier trip ([Issue #15](https://github.com/micolous/metrodroid/issues/15))
+* *Go card:* Added 11 extra stops, thanks to data donations from [Brisbane Coder Club](http://www.meetup.com/Brisbane-Coder-Club/).
+* Added support for FeliCa to farebotxml_to_files.py
 
 ## 2.9.27 ##
 
