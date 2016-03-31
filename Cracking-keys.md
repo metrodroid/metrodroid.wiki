@@ -17,7 +17,7 @@ In order to read Mifare Classic cards with your phone, you'll also need a phone 
 ### PN532 Adafruit version (57.90 USD)
 
 * 1 x [FTDI Serial TTL-232 USB Cable](http://adafru.it/70) = 17.95 USD
-* 1 x [PN532 NFC/RFID controller breakout board](http://adafru.it/364) [ID:364] = 39.95 USD
+* 1 x [PN532 NFC/RFID controller breakout board](http://adafru.it/364) = 39.95 USD
 
 To assemble, you'll need to solder the headers onto the `FTDICABLE` part of the board.  The cable will simply work after that (black wire is ground). There's no need to solder other jumpers for the headers.
 
