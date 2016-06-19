@@ -5,10 +5,11 @@ The [official Android app](https://play.google.com/store/apps/details?id=au.com.
 
 **Standard Opal cards** are MIFARE DESFire EV1 cards, with the application ID `0x314553`.  All files are restricted except for file `0x7`, which is freely readable.
 
-Farebot M implements support for this card format in v2.9.21.
+Metrodroid implements support for this card format in v2.9.21.
 
 **[School Opal cards (SSTS)](https://www.opal.com.au/en/about-opal/opal-for-school-students/)** are Mifare Ultralight C cards.  No sectors are freely readable.  This isn't to be confused with the Child Opal Card, which acts like a regular Opal card.
 
+The official Opal App, as well as Metrodroid, cannot read School Opal cards.
 
 ## File `0x7` Format
 
