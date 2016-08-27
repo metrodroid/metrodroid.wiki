@@ -7,7 +7,8 @@ The [official Android app](https://play.google.com/store/apps/details?id=au.com.
 
 Metrodroid implements support for this card format in v2.9.21.
 
-**[School Opal cards (SSTS)](https://www.opal.com.au/en/about-opal/opal-for-school-students/)** are Mifare Ultralight C cards.  No sectors are freely readable.  This isn't to be confused with the Child Opal Card, which acts like a regular Opal card.
+Free travel cards (including**[School Opal cards (SSTS)](https://www.opal.com.au/en/about-opal/opal-for-school-students/)**, Veterans, Vision Impaired Persons, and Employees) are Plastic Mifare Ultralight C cards.
+**[Opal single trip tickets](https://www.opal.com.au/en/get-an-opal-card/opal-single-tickets/)** are paper Mifare Ultralight C cards.  No sectors are freely readable.  This isn't to be confused with the Child/Youth Opal Card, which acts like a regular Opal card.
 
 The official Opal App, as well as Metrodroid, cannot read School Opal cards.
 
