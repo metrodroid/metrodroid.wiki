@@ -4,6 +4,8 @@ This information is intended to help give some pointers about the actual crackin
 
 **Please don't file GitHub issues about this.  I can't give email support about this process either, or do a crack-by-mail service.**
 
+**It is not possible to crack a card with just your Android phone, as it does not permit low level access to the NFC hardware.**
+
 # Mifare Classic
 
 Mifare Classic is used by many older public transit smartcard systems.
