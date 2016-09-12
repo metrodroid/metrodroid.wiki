@@ -2,6 +2,7 @@
 
 **Currently in development**
 
+* Now requires Android 4.1 (API Level 16). Map display was broken on earlier versions.
 * Added support for viewing raw FeliCa data.
 * Added support for Mifare Ultralight, including raw data.
 * Fixed an issue where 2 trips in the same month, different days, but same day of week, with no other trips between them, would not show the date header on the earlier trip ([Issue #15](https://github.com/micolous/metrodroid/issues/15))
