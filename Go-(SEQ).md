@@ -8,9 +8,9 @@ Go cards are Mifare Classic 1K cards, with newer cards being Mifare Plus in MFC 
 
 There are [[no freely readable sectors on this card|MFC Fully Locked Card]].  Every card has a _different_ set of keys, and these are different for each sector.
 
-Field values are shown in bytes, and little endian unless otherwise specified.
+Field values are shown in bytes, and little endian unless otherwise specified. Ranges are shown inclusive of the first and last bit or byte.
 
-Python script which decodes some values: https://gist.github.com/micolous/5884e82a5ea7aff6c1df
+Python script which decodes some values (old): https://gist.github.com/micolous/5884e82a5ea7aff6c1df
 
 ## Card series ##
 
@@ -26,18 +26,18 @@ There are also **Go Access**, **Go Explore** and **SEEQ** variants of Go card.  
 
 ## Sector 0 / Block 0 ##
 
-Start | End | Length | Field description
------:|----:|-------:|------------------------------------------------------------------
-0     | 4   | 4      | Serial number of card (digits 4-15) (this is also the card's UID)
+First | Last | Length | Field description
+-----:|-----:|-------:|------------------------------------------------------------------
+0     | 3    | 4      | Serial number of card (digits 4-15) (this is also the card's UID)
 
 Digits 1-3 are always `016`.  Digit 16 is a [Luhn check digit](https://en.wikipedia.org/wiki/Luhn_algorithm).
 
 
 ## Sector 0 / Block 1 ##
 
-Start | End | Length | Field description
------:|----:|-------:|------------------------------------
-1     | 9   | 8      | Magic: `16 18 1A 1B 1C 1D 1E 1F`
+First | Last | Length | Field description
+-----:|-----:|-------:|------------------------------------
+1     | 8    | 8      | Magic: `16 18 1A 1B 1C 1D 1E 1F`
 
 ## Other blocks ##
 
@@ -67,47 +67,48 @@ Byte 1 specifies the subtype of standard record:
 
 More than one balance record may be one the card, generally at most two.
 
-Start | End | Length | Field description
------:|----:|-------:|------------------------------------
-0     | 1   | 1      | Meta record type (always `0x01`)
-1     | 1   | 1      | Meta record subtype (never `0x00` or `0x01`)
-2     | 4   | 2      | Balance in cents
-13    | 14  | 1      | Balance sequence number. The higher of multiple balance records has precedence.
-14    | 16  | 2      | Checksum
+First | Last | Length | Field description
+-----:|-----:|-------:|------------------------------------
+0     | 1    | 1      | Meta record type (always `0x01`)
+1     | 1    | 1      | Meta record subtype (never `0x00` or `0x01`)
+2     | 3    | 2      | Balance in cents
+13    | 13   | 1      | Balance sequence number. The higher of multiple balance records has precedence.
+14    | 15   | 2      | Checksum
 
 ### Top-up record type ###
 
-Start | End | Length | Field description
------:|----:|-------:|------------------------------------
-0     | 1   | 1      | Record type (`0x01` for manual top-ups, `0x31` for automatic top-ups)
-1     | 1   | 1      | Record subtype (always `0x01`)
-2     | 6   | 4      | Timestamp (see below)
-6     | 8   | 2      | Credit amount, in cents
-12    | 14  | 2      | Terminal ID. This uses different station numbering to tap-on/off events.
-14    | 16  | 2      | Checksum
+First | Last | Length | Field description
+-----:|-----:|-------:|------------------------------------
+0     | 0    | 1      | Record type (`0x01` for manual top-ups, `0x31` for automatic top-ups)
+1     | 1    | 1      | Record subtype (always `0x01`)
+2     | 5    | 4      | Timestamp (see below)
+6     | 8    | 2      | Credit amount, in cents
+12    | 14   | 2      | Terminal ID. This uses different station numbering to tap-on/off events.
+14    | 16   | 2      | Checksum
 
 ### Tap record type ###
 
-Start | End | Length | Field description
------:|----:|-------:|------------------------------------
-0     | 1   | 1      | Record type (always `0x31`)
-1     | 1   | 1      | Vehicle type (see below)
-2     | 6   | 4      | Timestamp (see below)
-5     | 7   | 2      | Journey ID. Lower 3 bits of byte 5 are not used (they are part of the timestamp)
-12    | 14  | 2      | Station ID
-14    | 16  | 2      | Checksum
+First | Last | Length | Field description
+-----:|-----:|-------:|------------------------------------
+0     | 0    | 1      | Record type (always `0x31`)
+1     | 1    | 1      | Vehicle type (see below)
+2     | 5    | 4      | Timestamp (see below)
+5     | 5    | 1      | Transfer / Continuation (bit 5 only)
+5     | 6    | 2      | Journey ID. Lower 5 bits of byte 5 are not used
+12    | 13   | 2      | Station ID
+14    | 15   | 2      | Checksum
 
 ### Timestamps ###
 
 Timestamps are built as follows, in bits (shown byte-reversed):
 
-Start | End | Length | Field description
------:|----:|-------:|------------------------------------
-0     | 5   | 5      | Not used for timestamps, belongs to adjacent field
-5     | 16  | 11     | Minutes since midnight
-16    | 23  | 7      | Number of years since 2000
-23    | 27  | 4      | Month, 1 is January
-27    | 32  | 5      | Day of month, 1 is the first day of the month
+First | Last | Length | Field description
+-----:|-----:|-------:|------------------------------------
+0     | 5    | 5      | Not used for timestamps, belongs to adjacent field
+5     | 15   | 11     | Minutes since midnight
+16    | 22   | 7      | Number of years since 2000
+23    | 26   | 4      | Month, 1 is January
+27    | 31   | 5      | Day of month, 1 is the first day of the month
 
 ### Station IDs ###
 
