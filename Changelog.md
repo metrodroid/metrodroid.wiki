@@ -6,8 +6,9 @@
 * Added support for Mifare Ultralight, including raw data.
 * Fixed an issue where 2 trips in the same month, different days, but same day of week, with no other trips between them, would not show the date header on the earlier trip ([Issue #15](https://github.com/micolous/metrodroid/issues/15))
 * *Go card:* Added 11 extra stops, thanks to data donations from [Brisbane Coder Club](http://www.meetup.com/Brisbane-Coder-Club/).
-* Added support for FeliCa to farebotxml_to_files.py
+* *Go card:* Implement fare calculation, with [some limitations](https://micolous.github.io/metrodroid/seqgo.html).
 * Added option for custom tile server URLs on map displays.
+* Added support for FeliCa to farebotxml_to_files.py
 
 ## 2.9.27 ##
 
