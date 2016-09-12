@@ -54,7 +54,7 @@ Comments like this will be met with apathy:
 
 * I will give you 1-star reviews if you don't!
 
-* I live in [[Melbourne|Myki]], [which is the most liveable city in the world for 36 years in a row](http://www.theage.com.au/victoria/melbourne-named-worlds-most-liveable-city-for-fifth-year-running-20150818-gj1he8.html), [[our public transit card|Myki]] cost more than [Burj Khalifa](https://en.wikipedia.org/wiki/Burj_Khalifa), so you must add support for it!!11one
+* I live in [[Melbourne|Myki]], [which is the most liveable city in the world for 37 years in a row](http://www.abc.net.au/news/2016-08-18/melbourne-ranked-worlds-most-liveable-city-for-sixth-year/7761642), [[our public transit card|Myki]] cost more than [Burj Khalifa](https://en.wikipedia.org/wiki/Burj_Khalifa), so you must add support for it!!11one
 
 ## Looking online is cheating
 
