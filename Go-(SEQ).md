@@ -77,26 +77,26 @@ First | Last | Length | Field description
 
 ### Top-up record type ###
 
-First | Last | Length | Field description
------:|-----:|-------:|------------------------------------
-0     | 0    | 1      | Record type (`0x01` for manual top-ups, `0x31` for automatic top-ups)
-1     | 1    | 1      | Record subtype (always `0x01`)
-2     | 5    | 4      | Timestamp (see below)
-6     | 8    | 2      | Credit amount, in cents
-12    | 14   | 2      | Terminal ID. This uses different station numbering to tap-on/off events.
-14    | 16   | 2      | Checksum
+First | Last | Length  | Field description
+-----:|-----:|--------:|------------------------------------
+0     | 0    | 1       | Record type (`0x01` for manual top-ups, `0x31` for automatic top-ups)
+1     | 1    | 1       | Record subtype (always `0x01`)
+2     | 5    | 27 bits | Timestamp (see below)
+6     | 8    | 2       | Credit amount, in cents
+12    | 14   | 2       | Terminal ID. This uses different station numbering to tap-on/off events.
+14    | 16   | 2       | Checksum
 
 ### Tap record type ###
 
-First | Last | Length | Field description
------:|-----:|-------:|------------------------------------
-0     | 0    | 1      | Record type (always `0x31`)
-1     | 1    | 1      | Vehicle type (see below)
-2     | 5    | 4      | Timestamp (see below)
-5     | 5    | 1      | Transfer / Continuation (bit 5 only)
-5     | 6    | 2      | Journey ID. Lower 5 bits of byte 5 are not used
-12    | 13   | 2      | Station ID
-14    | 15   | 2      | Checksum
+First | Last | Length  | Field description
+-----:|-----:|--------:|------------------------------------
+0     | 0    | 1       | Record type (always `0x31`)
+1     | 1    | 1       | Vehicle type (see below)
+2     | 5    | 27 bits | Timestamp (see below)
+5     | 5    | 1 bit   | Transfer / Continuation (bit 5/`0x10` only)
+5     | 6    | 11 bits | Journey ID. Lower 5 bits of byte 5 are another field
+12    | 13   | 2       | Station ID
+14    | 15   | 2       | Checksum
 
 ### Timestamps ###
 
