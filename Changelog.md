@@ -1,3 +1,8 @@
+## 2.9.29 ##
+
+**Currently in development**
+
+
 ## 2.9.28 ##
 
 [**Currently in Play Store beta channel**](https://play.google.com/apps/testing/au.id.micolous.farebot)
