@@ -38,7 +38,7 @@ Digits 1-3 are always `016`.  Digit 16 is a [Luhn check digit](https://en.wikipe
 First | Last | Length | Field description
 -----:|-----:|-------:|------------------------------------
 1     | 8    | 8      | Magic: `16 18 1A 1B 1C 1D 1E 1F`
-8     | 15   | 6      | Magic: `5A 5B 20 21 22 23` or `20 21 22 23 01 01` on old cards
+9     | 15   | 6      | Magic: `5A 5B 20 21 22 23` or `20 21 22 23 01 01` on old cards
 
 ## Other blocks ##
 
@@ -70,7 +70,7 @@ More than one balance record may be one the card, generally at most two.
 
 First | Last | Length | Field description
 -----:|-----:|-------:|------------------------------------
-0     | 1    | 1      | Meta record type (always `0x01`)
+0     | 0    | 1      | Meta record type (always `0x01`)
 1     | 1    | 1      | Meta record subtype (never `0x00` or `0x01`)
 2     | 3    | 2      | Balance in cents
 13    | 13   | 1      | Balance sequence number. The higher of multiple balance records has precedence.
