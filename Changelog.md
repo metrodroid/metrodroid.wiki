@@ -1,6 +1,6 @@
 ## 2.9.28 ##
 
-**Currently in development**
+[**Currently in Play Store beta channel**](https://play.google.com/apps/testing/au.id.micolous.farebot)
 
 * Now requires Android 4.1 (API Level 16). Map display was broken on earlier versions.
 * Added support for viewing raw FeliCa data.
