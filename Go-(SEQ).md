@@ -38,6 +38,7 @@ Digits 1-3 are always `016`.  Digit 16 is a [Luhn check digit](https://en.wikipe
 First | Last | Length | Field description
 -----:|-----:|-------:|------------------------------------
 1     | 8    | 8      | Magic: `16 18 1A 1B 1C 1D 1E 1F`
+8     | 15   | 6      | Magic: `5A 5B 20 21 22 23` or `20 21 22 23 01 01` on old cards
 
 ## Other blocks ##
 
