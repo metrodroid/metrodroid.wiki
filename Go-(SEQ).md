@@ -84,8 +84,8 @@ First | Last | Length  | Field description
 1     | 1    | 1       | Record subtype (always `0x01`)
 2     | 5    | 27 bits | Timestamp (see below)
 6     | 8    | 2       | Credit amount, in cents
-12    | 14   | 2       | Terminal ID. This uses different station numbering to tap-on/off events.
-14    | 16   | 2       | Checksum
+12    | 13   | 2       | Terminal ID. This uses different station numbering to tap-on/off events.
+14    | 15   | 2       | Checksum
 
 ### Tap record type ###
 
