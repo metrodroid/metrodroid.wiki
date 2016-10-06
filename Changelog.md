@@ -2,10 +2,12 @@
 
 **Currently in development**
 
+* Improve reliability authenticating with Mifare Classic cards.
+* *Go card:* Added 5 extra stations, add data licensing info.
 
 ## 2.9.28 ##
 
-[**Currently in Play Store beta channel**](https://play.google.com/apps/testing/au.id.micolous.farebot)
+**Live in Google Play Store**
 
 * Now requires Android 4.1 (API Level 16). Map display was broken on earlier versions.
 * Added support for viewing raw FeliCa data.
@@ -17,8 +19,6 @@
 * Added support for FeliCa to farebotxml_to_files.py
 
 ## 2.9.27 ##
-
-**Live in Google Play Store**
 
 * Farebot M is now Metrodroid.
 * Implemented support for reading the card number from [[Myki]] (Melbourne, AU).
