@@ -59,7 +59,7 @@ First | Last | Length  | Field description
 -----:|-----:|--------:|------------------------------------
 0     | 0    | 1       | Record type (`0x31` for automatic top-ups)
 2     | 5    | 27 bits | Timestamp (see below)
-6     | 8    | 2       | Credit amount, in cents
+6     | 8    | 31 bits | Credit amount, in cents. Drop highest bit (`& 0x7FFF`).
 12    | 13   | 2       | Terminal ID
 14    | 15   | 2       | Checksum
 
