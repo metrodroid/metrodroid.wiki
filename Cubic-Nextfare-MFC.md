@@ -2,11 +2,13 @@
 
 This is in use for the [[Go card in SE Queensland, Australia|Go (SEQ)]] and the Los Angeles TAP card.
 
+Generic support for cards on the Cubic Nextfare platform is added in Metrodroid 2.9.29.
+
 These cards use Mifare Classic 1K for older versions, and Mifare Plus 1K (SL1) for newer cards.  The older MFC cards have the card number printed in black on the card.  The newer MFP cards have the number engraved in brown.
 
 All numbers on the card are stored as little-endian.
 
-The block layout is as follows:
+## Block layout ##
 
 Sector | Block | Content
 ------ | ----- | --------------------
