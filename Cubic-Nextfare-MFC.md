@@ -1,0 +1,96 @@
+**Cubic Nextfare** is a ticketing platform.  This document describes the format used by systems on Mifare Classic.
+
+This is in use for the [[Go card in SE Queensland, Australia|Go (SEQ)]] and the Los Angeles TAP card.
+
+These cards use Mifare Classic 1K for older versions, and Mifare Plus 1K (SL1) for newer cards.  The older MFC cards have the card number printed in black on the card.  The newer MFP cards have the number engraved in brown.
+
+All numbers on the card are stored as little-endian.
+
+The block layout is as follows:
+
+Sector | Block | Content
+------ | ----- | --------------------
+0      | 1     | Card magic identifier
+0      | 2     | Empty
+1      | 0-1   | Balance
+1      | 2     |
+2      | 0-2   | Top-up
+3      | 0-2   | Travel Pass
+5-8    | 0-2   | Tap record
+
+## Card magic identifier ##
+
+First | Last | Length | Field description
+-----:|-----:|-------:|------------------------------------
+1     | 8    | 8      | Magic: `16 18 1A 1B 1C 1D 1E 1F`
+9     | 15   | 6      | System Identifier
+
+### System Identifiers ###
+
+Identifier          | System
+------------------- | -----------------------------------------
+`01 01 01 01 01 01` | Los Angeles TAP card
+`20 21 22 23 01 01` | [[Go card SEQ, AU|Go (SEQ)]] (old cards)
+`5A 5B 20 21 22 23` | [[Go card SEQ, AU|Go (SEQ)]]
+
+## Serial number ##
+
+The card serial number is 16 digits, typically printed in groups of 4 digits.
+
+First | Last | Length | Field description
+-----:|-----:|-------:|------------------------------------------------------------------
+1     | 3    | 3      | Always `016`
+4     | 15   | 12     | Mifare UID, printed as 32-bit little-endian integer
+16    | 16   | 1      | [Luhn check digit](https://en.wikipedia.org/wiki/Luhn_algorithm).
+
+## Balance ##
+
+First | Last | Length | Field description
+-----:|-----:|-------:|------------------------------------
+2     | 3    | 2      | Balance in cents
+13    | 13   | 1      | Balance sequence number. The higher of multiple balance records has precedence.
+14    | 15   | 2      | Checksum
+
+## Top-up ##
+
+First | Last | Length  | Field description
+-----:|-----:|--------:|------------------------------------
+0     | 0    | 1       | Record type (`0x31` for automatic top-ups)
+2     | 5    | 27 bits | Timestamp (see below)
+6     | 8    | 2       | Credit amount, in cents
+12    | 13   | 2       | Terminal ID
+14    | 15   | 2       | Checksum
+
+## Travel pass ##
+
+First | Last | Length  | Field description
+-----:|-----:|--------:|------------------------------------
+0     | 0    | 1       | Record type (`0x31` for automatic top-ups)
+2     | 5    | 27 bits | Expiry timestamp (see below)
+12    | 13   | 2       | Terminal ID
+14    | 15   | 2       | Checksum
+
+## Tap record ##
+
+First | Last | Length  | Field description
+-----:|-----:|--------:|------------------------------------
+1     | 1    | 1       | Vehicle type (varies based on system)
+2     | 5    | 27 bits | Timestamp (see below)
+5     | 5    | 1 bit   | Transfer / Continuation (bit 5/`0x10` only)
+5     | 6    | 11 bits | Journey ID. Lower 5 bits of byte 5 are another field
+12    | 13   | 2       | Station ID
+14    | 15   | 2       | Checksum
+
+### Timestamps ###
+
+Timestamps are built as follows, in bits (shown byte-reversed):
+
+First | Last | Length | Field description
+-----:|-----:|-------:|------------------------------------
+0     | 5    | 5      | Not used for timestamps, belongs to adjacent field
+5     | 15   | 11     | Minutes since midnight
+16    | 22   | 7      | Number of years since 2000
+23    | 26   | 4      | Month, 1 is January
+27    | 31   | 5      | Day of month, 1 is the first day of the month
+
+All timestamps are local time of the operator.
