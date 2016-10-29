@@ -8,7 +8,7 @@ I'm currently in the process of:
 So far, I have:
 
 * Added support for Sydney's [[Opal]] and [[Manly Fast Ferry]] cards.
-* Added support for Brisbane's [[Go card|Go (SEQ)]].
+* Added support for Brisbane's [[Go card|Go (SEQ)]] and other [[Cubic Nextfare MFC]] cards.
 * Added very limited support for Melbourne's [[Myki]] card.
 * Made it build on Android Studio with the current SDK.
 * Built more tools to aid in reverse engineering new cards.
@@ -25,7 +25,7 @@ I have a number of branches for Australian and New Zealander public transit smar
 
 My priority is to support cards which are easy to implement.
 
-**Current focus:** [[Metrocard (Adelaide)]]
+**Current focus:** [[Cubic Nextfare MFC]]
 
 Card             | Branch  | Needs keys? | Identifiable? | Card Number   | Balance                    | Transaction History | Subscriptions
 -----------------|---------|-------------|---------------|---------------|----------------------------|---------------------|---
