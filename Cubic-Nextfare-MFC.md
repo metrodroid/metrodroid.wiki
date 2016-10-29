@@ -15,7 +15,7 @@ Sector | Block | Content
 0      | 1     | Card magic identifier
 0      | 2     | Empty
 1      | 0-1   | Balance
-1      | 2     |
+1      | 2     | Configuration
 2      | 0-2   | Top-up
 3      | 0-2   | Travel Pass
 5-8    | 0-2   | Tap record
@@ -52,6 +52,12 @@ First | Last | Length | Field description
 2     | 3    | 2      | Balance in cents
 13    | 13   | 1      | Balance sequence number. The higher of multiple balance records has precedence.
 14    | 15   | 2      | Checksum
+
+## Configuration ##
+
+First | Last | Length | Field description
+-----:|-----:|-------:|------------------------------------
+8     | 10   | 2      | Ticket type??
 
 ## Top-up ##
 
