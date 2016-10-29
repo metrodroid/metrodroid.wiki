@@ -31,6 +31,16 @@ Station IDs are unique and do not match published stop IDs.
 
 ## Vehicle types ##
 
-* `0x04`: Bus
-* `0x05`: Rail
-* `0x12`: Ferry
+Code   | Vehicle Type
+------:|-----------------------------------------
+`0x04` | :bus: Bus
+`0x05` | :train: Rail
+`0x12` | :ferry: Ferry
+
+## Ticket types ##
+
+Code     | Ticket type
+--------:|-----------------------------------------
+`0x0C01` | Regular (2015-2016)
+`0x0801` | Regular (~2011)
+`0x08A5` | Concession (~2016)
