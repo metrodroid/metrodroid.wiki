@@ -36,6 +36,7 @@ Code   | Vehicle Type
 `0x04` | :bus: Bus
 `0x05` | :train: Rail
 `0x12` | :ferry: Ferry
+????   | :light_rail: Light Rail
 
 ## Ticket types ##
 
