@@ -82,8 +82,8 @@ First | Last | Length  | Field description
 
 First | Last | Length  | Field description
 -----:|-----:|--------:|------------------------------------
-0     | 1    | 1       | Tap type (see below)
-1     | 2    | 1       | Vehicle type (varies based on system)
+0     | 0    | 1       | Tap type (see below)
+1     | 1    | 1       | Vehicle type (varies based on system)
 2     | 5    | 27 bits | Timestamp (see below)
 5     | 5    | 1 bit   | Transfer / Continuation (bit 5/`0x10` only)
 5     | 6    | 11 bits | Journey ID. Lower 5 bits of byte 5 are another field
@@ -111,7 +111,7 @@ Timestamps are built as follows, in bits (shown byte-reversed):
 
 First | Last | Length | Field description
 -----:|-----:|-------:|------------------------------------
-0     | 5    | 5      | Not used for timestamps, belongs to adjacent field
+0     | 4    | 5      | Not used for timestamps, belongs to adjacent field
 5     | 15   | 11     | Minutes since midnight
 16    | 22   | 7      | Number of years since 2000
 23    | 26   | 4      | Month, 1 is January
