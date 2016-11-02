@@ -82,12 +82,28 @@ First | Last | Length  | Field description
 
 First | Last | Length  | Field description
 -----:|-----:|--------:|------------------------------------
+0     | 1    | 1       | Tap type (see below)
 1     | 1    | 1       | Vehicle type (varies based on system)
 2     | 5    | 27 bits | Timestamp (see below)
 5     | 5    | 1 bit   | Transfer / Continuation (bit 5/`0x10` only)
 5     | 6    | 11 bits | Journey ID. Lower 5 bits of byte 5 are another field
+7     | 9    | 2       | Cost. If (value > 0x8000), then this is a "debit", otherwise it is a credit.
 12    | 13   | 2       | Station ID
 14    | 15   | 2       | Checksum
+
+For a transit provider that has "tap on" and "tap off", the "tap on" typically debits the default / maximum fare, then the "tap off" will adjust for the difference in cost between that fare and the actual fare.
+
+So if a provider has a default fare of 500 cents, but the actual fare is 300 cents, then there will be:
+
+* A tap record debiting for 500 cents
+* A tap record crediting for 200 cents
+
+### Tap types ###
+
+* `0x05`: Travel pass trips (LAX)
+* `0x31`: Stored value trips (SEQ, LAX)
+* `0x41`: Travel pass sale (LAX)
+* `0x71`, `0x79`: Stored value top-up (SEQ, LAX)
 
 ### Timestamps ###
 
