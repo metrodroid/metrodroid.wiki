@@ -3,7 +3,7 @@
 **Currently in development**
 
 * Improve reliability authenticating with Mifare Classic cards.
-* *Go card:* Added 5 extra stations, add data licensing info.
+* *Go card:* Added 7 extra stations, add data licensing info.
 * *Nextfare, Go card:* Refactored Go card reader into generic Cubic Nextfare reader. This should make it easier to support other systems based on the Cubic Nextfare MIFARE Classic platform.
 * *Go card:* Fares are now retrieved from the card, rather than calculated, so should work with all stations.
 
