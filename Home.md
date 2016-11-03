@@ -28,6 +28,9 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 * [[Transit Access Pass]] (Los Angeles, CA)
 
 ## Asia
+### Hong Kong
+* [[Octopus]]
+
 ### Japan
 * [[Suica]] (as well as ICOCA, PiTaPa, PASMO and TOICA)
 
