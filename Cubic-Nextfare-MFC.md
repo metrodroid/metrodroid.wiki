@@ -50,6 +50,9 @@ First | Last | Length | Field description
 First | Last | Length | Field description
 -----:|-----:|-------:|------------------------------------
 2     | 3    | 2      | Balance in cents
+5     | 6    | 2      | ?? gets cleared when travel pass added, gets set when travel pass in use
+7     | 7    | 1      | `0xff` pass unused, `0x00` pass used
+8     | 8    | 1      | `0xff` pass used, `0x00` pass unused
 13    | 13   | 1      | Balance sequence number. The higher of multiple balance records has precedence.
 14    | 15   | 2      | Checksum
 
