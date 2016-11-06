@@ -1,5 +1,8 @@
-# Transit Access Pass (LAX TAP) #
-This is a Mifare Classic card based on [[Cubic Nextfare MFC]]
+![TAP card image](https://raw.githubusercontent.com/micolous/metrodroid/master/src/main/res/drawable-hdpi/laxtap_card.png)
+
+Transit Access Pass (TAP) is the smart-card ticketing system used in Los Angeles, CA, USA.
+
+This is a Mifare Classic 1K card based on [[Cubic Nextfare MFC]].  These cards require encryption keys, see the Cubic Nextfare page for detail on which ones are offline crackable.
 
 
 ## Travel modes / Agencies ##
