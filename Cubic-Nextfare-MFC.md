@@ -1,6 +1,6 @@
 **Cubic Nextfare** is a ticketing platform.  This document describes the format used by systems on Mifare Classic.
 
-This is in use for the [[Go card in SE Queensland, Australia|Go (SEQ)]] and the Los Angeles TAP card.
+This is in use for the [[Go card in SE Queensland, Australia|Go (SEQ)]] and the Los Angeles [[Transit Access Pass]].
 
 Generic support for cards on the Cubic Nextfare platform is added in Metrodroid 2.9.29.
 
