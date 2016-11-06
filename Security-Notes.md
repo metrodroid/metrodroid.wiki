@@ -1,8 +1,8 @@
-Farebot M respects the need for security of public transport ticketing systems, even if the systems in question have their own security flaws.
+Metrodroid respects the need for security of public transport ticketing systems, even if the systems in question have their own security flaws.
 
 This software will only ever **read** data, and never attempt to write to cards.  However, there is a lot of information in the wiki and in the source code of the program that has the potential to be used fraudulently.
 
-Where a card does not have open access to data, Farebot M will not ship with keys.  It is still possible to load keys in to the software, which will allow access to data.
+Where a card does not have open access to data, Metrodroid will not ship with keys.  It is still possible to load keys in to the software, which will allow access to data stored on the card.
 
 The authors of this software do not condone fraudulent activities.
 
