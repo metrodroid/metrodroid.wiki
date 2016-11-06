@@ -58,9 +58,11 @@ It won't require any soldering unless you want to make it permanent.
 
 proxmark3 is a RFID Swiss Army knife.  It can also be used for cracking Mifare Classic keys. This doesn't use any of the instructions described here, instead [see the proxmark3 wiki page for more information](https://github.com/Proxmark/proxmark3/wiki/Mifare%20HowTo).
 
-The price quoted is for the [bare board](https://store.ryscc.com/collections/proxmark-3/products/naked-proxmark-3) and the [HF antenna](https://store.ryscc.com/collections/proxmark-3/products/high-frequency-pcb-antenna) at the time of writing.  You'll need both in order to work with Mifare Classic.  Getting a case costs extra.
+The price quoted is for the [bare board](https://store.ryscc.com/collections/proxmark-3/products/naked-proxmark-3) and the [HF antenna](https://store.ryscc.com/collections/proxmark-3/products/high-frequency-pcb-antenna) at the time of writing from Ryscc.  You'll need both in order to work with Mifare Classic.  Getting a case costs extra.
 
-It is more expensive, however the cracking process is _very_ reliable and quick, taking typically around 5 minutes to fully crack and dump the card (compared to up to an hour for the method below).  It is also very easy to build the software for, and you can use mainline versions of their tools.
+There are other sellers of this hardware which may offer a better price.  proxmark3 is open hardware, so various parties have modified the design and do their own production runs of the board.
+
+It is more expensive, however the cracking process is _very_ reliable and quick, taking typically around 5 minutes to fully crack and dump the card (compared to around an hour for the PN532).  It is also very easy to build the software for, and you can use mainline versions of their tools.
 
 If you're interested in more experimentation with RFID, then this is the tool for you, as this device has many features.
 
@@ -100,7 +102,7 @@ LD_LIBRARY_PATH=$HOME/nfc/prefix/lib/ ~/mfcuk/src/mfcuk -C -R 3:A -o mycard.mfc 
 
 There should be a lot of output given to stdout.  You want the `diff Nt` value to stay below about 300, and `auths <= diff Nt * 256`.  If the numbers stay about the same, or the number of `diff Nt` increases above 300, then there is either an issue with your reader, or you have a Mifare Plus card.
 
-This process should not take more than an hour.
+This process should not take more than an hour, though if the card and/or isn't reliable you'll want to tweak the delay options (`-s` and `-S` to make it run slower).
 
 Once this is complete, you will get output with a 6 byte key (represented as 10 hex digits; ie: base16 encoded) for one of the sectors.  From here you can proceed with the instructions for "At least 1 known key"
 
