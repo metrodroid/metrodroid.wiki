@@ -122,6 +122,14 @@ This should take no more than an hour.
 
 After this is complete, you will have a complete (binary) dump of the card in `mycard.mfc`, as well as a list of keys.
 
+## Cracking with the Proxmark3
+
+See https://github.com/proxmark/proxmark3/wiki/Mifare%20HowTo
+
+`dumpkeys.bin` can be loaded straight into Metrodroid if you rename it to have a `.farebotkeys` extension.
+
+`dumpdata.bin` is a raw memory dump of the card, and is the same as files with `.mfc` and `.mfd` extension.
+
 ## Importing keys for Metrodroid
 
 You only need one of the sets of keys (either the A key or the B key) in order to read the data on the card.  You don't need to specify it many times.
