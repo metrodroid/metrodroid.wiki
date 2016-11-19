@@ -45,7 +45,7 @@ First | Last | Length | Field description
 4     | 15   | 12     | Mifare UID, printed as 32-bit little-endian integer
 16    | 16   | 1      | [Luhn check digit](https://en.wikipedia.org/wiki/Luhn_algorithm).
 
-## Balance ##
+## Balance (`NextfareBalanceRecord`) ##
 
 First | Last | Length | Field description
 -----:|-----:|-------:|------------------------------------
@@ -56,13 +56,13 @@ First | Last | Length | Field description
 13    | 13   | 1      | Balance sequence number. The higher of multiple balance records has precedence.
 14    | 15   | 2      | Checksum
 
-## Configuration ##
+## Configuration (`NextfareConfigRecord`) ##
 
 First | Last | Length | Field description
 -----:|-----:|-------:|------------------------------------
 8     | 10   | 2      | Ticket type??
 
-## Top-up ##
+## Top-up (`NextfareTopupRecord`) ##
 
 First | Last | Length  | Field description
 -----:|-----:|--------:|------------------------------------
@@ -72,7 +72,7 @@ First | Last | Length  | Field description
 12    | 13   | 2       | Terminal ID
 14    | 15   | 2       | Checksum
 
-## Travel pass ##
+## Travel pass (`NextfareTravelPassRecord`) ##
 
 First | Last | Length  | Field description
 -----:|-----:|--------:|------------------------------------
@@ -81,7 +81,7 @@ First | Last | Length  | Field description
 12    | 13   | 2       | Terminal ID
 14    | 15   | 2       | Checksum
 
-## Tap record ##
+## Transaction record (`NextfareTransactionRecord`) ##
 
 First | Last | Length  | Field description
 -----:|-----:|--------:|------------------------------------
@@ -101,7 +101,7 @@ So if a provider has a default fare of 500 cents, but the actual fare is 300 cen
 * A tap record debiting for 500 cents
 * A tap record crediting for 200 cents
 
-### Tap types ###
+### Transaction types ###
 
 * `0x05`: Travel pass trips (LAX)
 * `0x31`: Stored value trips (SEQ, LAX)
