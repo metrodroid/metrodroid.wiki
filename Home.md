@@ -28,6 +28,9 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 * [[Transit Access Pass]] (Los Angeles, CA)
 
 ## Asia
+### China (People's Republic of)
+* [[Shenzhen Tong|Octopus] (Shenzhen, Guangdong Province)
+
 ### Hong Kong
 * [[Octopus]]
 
