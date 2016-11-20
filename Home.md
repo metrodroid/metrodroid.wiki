@@ -16,7 +16,7 @@ This contains information about smart card formats.  This is *not* a list of sup
 See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_of_smart_cards)
 
 ## General systems
-* [[Cubic Nextfare MFC]], used by [[Go card|Go (SEQ)]] and others.
+* [[Cubic Nextfare MFC]], used by [[Go card|Go (SEQ)]], [[Transit Access Pass]] and others.
 
 ## Americas
 ### Brazil
