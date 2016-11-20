@@ -29,7 +29,7 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 
 ## Asia
 ### China (People's Republic of)
-* [[Shenzhen Tong|Octopus] (Shenzhen, Guangdong Province)
+* [[Shenzhen Tong|Octopus]] (Shenzhen, Guangdong Province)
 
 ### Hong Kong
 * [[Octopus]]
