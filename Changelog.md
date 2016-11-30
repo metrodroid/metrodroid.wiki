@@ -3,10 +3,10 @@
 **Currently in development**
 
 * Improve reliability authenticating with Mifare Classic cards.
-* Adds support for [[Octopus]] (Hong Kong) and [[Transit Access Pass]] (Los Angeles, CA, US).
+* Adds support for [[Octopus]] (Hong Kong), Shenzhen Tong and [[Transit Access Pass]] (Los Angeles, CA, US).
 * Adds a generic reader for [[Cubic Nextfare MFC]] (based on Go card reader).
 * *Export to USB Storage* now allows you to pick a location on Android 4.4 (KitKat) and later.
-* *Go card:* Fares are now retrieved from the card, rather than calculated, so should work with all stations. Added 7 extra stations. Now detects Adult and Concession cards.
+* *Go card:* Fares are now retrieved from the card, so should work with all stations. Added 7 extra stations. Now detects Adult and Concession cards.
 * `compile_stops_from_gtfs.py` can now work when `feed_info.txt` is missing from the archive.
 * `mfcdump_to_farebotxml.py` now emits a per-card `label` attribute, which Metrodroid handles, to make differential card analysis much easier.
 
