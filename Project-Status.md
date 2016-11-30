@@ -1,4 +1,4 @@
-This is a fork of the [original farebot project](https://github.com/codebutler/farebot), as upstream appears unmaintained.
+This is a fork of the [original farebot project](https://github.com/codebutler/farebot), as upstream was (2015) unmaintained.
 
 I'm currently in the process of:
 
@@ -9,12 +9,15 @@ So far, I have:
 
 * Added support for Sydney's [[Opal]] and [[Manly Fast Ferry]] cards.
 * Added support for Brisbane's [[Go card|Go (SEQ)]] and other [[Cubic Nextfare MFC]] cards.
+* Added support for Hong Kong's [[Octopus]], Shenzhen Tong cards.
+* Added support for Los Angeles' [[Transit Access Pass]].
 * Added very limited support for Melbourne's [[Myki]] card.
 * Made it build on Android Studio with the current SDK.
 * Built more tools to aid in reverse engineering new cards.
 * Fixed a lot of licensing problems with the upstream project.
 * Removed all non-free components (Crashlytics and Google Maps).
 * Significant improvements to handling of Mifare Classic and FeliCa cards.
+* Added support for Mifare Ultralight.
 * Opened up support for [easy translation](https://hosted.weblate.org/engage/metrodroid/), which has lead to the improvement of Japanese language support. :jp:
 
 There's a lot more changes in my version.  The full story is in the [[Changelog]].
