@@ -1,6 +1,6 @@
 ## 2.9.29 ##
 
-**Currently in development**
+**Live in Google Play Store**
 
 * Improve reliability authenticating with Mifare Classic cards.
 * Adds support for [[Octopus]] (Hong Kong), Shenzhen Tong and [[Transit Access Pass]] (Los Angeles, CA, US).
@@ -12,8 +12,6 @@
 * `mfcdump_to_farebotxml.py` now emits a per-card `label` attribute, which Metrodroid handles, to make differential card analysis much easier.
 
 ## 2.9.28 ##
-
-**Live in Google Play Store**
 
 * Now requires Android 4.1 (API Level 16). Map display was broken on earlier versions.
 * Added support for viewing raw FeliCa data.
