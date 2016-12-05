@@ -6,6 +6,8 @@ Generic support for cards on the Cubic Nextfare platform is added in Metrodroid 
 
 These cards use Mifare Classic 1K for older versions, and Mifare Plus 1K (SL1) for newer cards.  The older MFC cards have the card number printed in black on the card.  The newer MFP cards have the number engraved in brown.
 
+Encryption keys are unique for each sector and each individual card. Two cards on the same operator will have different keys.
+
 All numbers on the card are stored as little-endian.
 
 ## Block layout ##
