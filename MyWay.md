@@ -1,0 +1,35 @@
+**MyWay** is the public transit card in use in the Australian Capital Territory.  It is (supposedly) a similar system to [[SmartRider]] (used in Perth, WA, AU).
+
+The cards a Mifare Classic 1K, and do not have any freely readable sectors.
+
+Currently only have 1 sample of this card -- need some more samples in order to understand the format.
+
+Metrodroid does not currently read this card format.
+
+All numbers on the card are stored as little-endian.
+
+## Block layout
+
+Sector | Block | Content
+------ | ----- | --------------------
+2-3    | 0-2   | Latest transactions / balance
+4-9    | 0-2   | Empty
+10-12  | 0-2   | Transaction records
+
+
+## Latest transactions
+
+### Block 2
+
+First | Last | Length | Field description
+-----:|-----:|-------:|------------------------------------
+7     | 8    | 2      | Balance (in cents)
+
+## Transaction records
+
+First | Last | Length | Field description
+-----:|-----:|-------:|------------------------------------
+3     | 6    | 4      | Timestamp, stored in seconds since 2000-01-01 00:00
+7     | 7    | 1      | Tap on: `0x10`, Tap off: `0x00`
+8     | 11   | 4      | Route number, stored as ASCII. Route numbers less than 4 characters are stuffed with NULLs
+13    | 14   | 2      | Trip cost (in cents)
