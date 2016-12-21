@@ -8,6 +8,8 @@ Metrodroid does not currently read this card format.
 
 All numbers on the card are stored as little-endian.
 
+Prototype reader (Python): https://gist.github.com/micolous/123ac1b7c3e9fb389e259ccd63df7992
+
 ## Block layout
 
 Sector | Block | Content
