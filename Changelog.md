@@ -4,6 +4,7 @@
 
 * Implement card expiry date for [[Cubic Nextfare MFC]] (fixes #24).
 * Work around an issue with reading Mifare Classic cards present on HTC One M7/M8 and Sony Xperia Z with Android 5.x, as well as Galaxy Nexus with CyanogenMod.
+* Clean up and improvement of `extras` Python scripts.
 
 ## 2.9.29 ##
 
