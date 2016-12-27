@@ -14,7 +14,7 @@ Metrodroid adds support for this card in v2.9.27.  Only reading the card number 
 
 ## About this card
 
-**Further work on this is pretty much a dead end.**  While it is trivial to identify the cards, the configuration of keys on the cards doesn't show any signs of useful data (like trips or balances) being easily readable.  In future, I'll probably pull the patches to read the card number into Farebot M, and then have it reference a page saying that there's not much more that can be read.
+**Further work on this is pretty much a dead end.**  While it is trivial to identify the cards, the configuration of keys on the cards doesn't show any signs of useful data (like trips or balances) being easily readable.
 
 Other applications which "read" Myki cards on Android, like [Myki Plus](http://mykiplus.com.au/), actually just read the card number from the card, and then uses screen-scraping to get the trips from Myki's website.  While this could be a viable strategy for Farebot M, all the other card readers *only read data using the card itself*.  I consider poking a third-party web service as ultimately a failure to read the data on the card, so I won't implement a patch to do this for Myki.
 
