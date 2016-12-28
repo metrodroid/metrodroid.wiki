@@ -14,10 +14,19 @@ Prototype reader (Python): https://gist.github.com/micolous/123ac1b7c3e9fb389e25
 
 Sector | Block | Content
 ------ | ----- | --------------------
+0      | 1-2   | Card header
 2-3    | 0-2   | Latest transactions / balance
 4-9    | 0-2   | Empty
 10-12  | 0-2   | Transaction records
 
+
+## Header (Sector 0)
+
+### Block 1
+
+First | Last | Length | Field description
+-----:|-----:|-------:|------------------------------------
+6     | 10   | 5      | Serial number (hex-encoded)
 
 ## Latest transactions
 
