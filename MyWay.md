@@ -2,9 +2,7 @@
 
 The cards a Mifare Classic 1K, and do not have any freely readable sectors.
 
-Currently only have 1 sample of this card -- need some more samples in order to understand the format.
-
-Metrodroid does not currently read this card format.
+Metrodroid 2.9.30 reads this card format, but only as a [[Mifare Classic Fallback Reader]]. More samples are needed to make this reader more reliable and possibly implement without requiring the fallback reader.
 
 All numbers on the card are stored as little-endian.
 
