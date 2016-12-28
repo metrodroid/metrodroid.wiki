@@ -3,7 +3,7 @@
 **Currently in development**
 
 * [[Cubic Nextfare MFC]]: Implement card expiry date (fixes #24).
-* [[Bilhete Único]]: disable by default to avoid false positives with other agencies using Fudan Microelectronics FM11RF08 cards (#27).
+* [[Bilhete Único]]: Disable by default to avoid false positives with other agencies using Fudan Microelectronics FM11RF08 cards (#27).
 * Work around an issue with reading MIFARE Classic cards present on HTC One M7, M8 and Sony Xperia Z with Android 5.x, as well as Galaxy Nexus with CyanogenMod 13.
 * Improves detection of MIFARE Classic support to work around some vendor bugs.
 * Fix a permissions issue affecting some new installs on Android 6 and later.
