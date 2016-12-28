@@ -25,6 +25,7 @@ Sector | Block | Content
 
 First | Last | Length | Field description
 -----:|-----:|-------:|------------------------------------
+5     | 6    | 2      | Last fare charged (in cents)
 7     | 8    | 2      | Balance (in cents)
 
 ## Transaction records
