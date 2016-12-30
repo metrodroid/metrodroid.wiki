@@ -1,6 +1,6 @@
 ## 2.9.30 ##
 
-**Currently in development**
+**Currently on 10% Play Store rollout**
 
 * [[Cubic Nextfare MFC]]: Implement card expiry date (fixes #24), fixes subscription parser issue (fixes #28).
 * [[Bilhete Único]]: Disable by default to avoid false positives with other agencies using Fudan Microelectronics FM11RF08 cards (#27).
