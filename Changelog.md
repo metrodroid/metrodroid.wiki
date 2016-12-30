@@ -2,7 +2,7 @@
 
 **Currently in development**
 
-* [[Cubic Nextfare MFC]]: Implement card expiry date (fixes #24).
+* [[Cubic Nextfare MFC]]: Implement card expiry date (fixes #24), subscription parser issue (fixes #28).
 * [[Bilhete Único]]: Disable by default to avoid false positives with other agencies using Fudan Microelectronics FM11RF08 cards (#27).
 * Adds support for [[MyWay]] (ACT, Australia), can be enabled in preferences.
 * Work around an issue with reading MIFARE Classic cards present on HTC One M7, M8 and Sony Xperia Z with Android 5.x, as well as Galaxy Nexus with CyanogenMod 13.
