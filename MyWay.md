@@ -10,6 +10,20 @@ All numbers on the card are stored as little-endian.
 
 Prototype reader (Python): https://gist.github.com/micolous/123ac1b7c3e9fb389e259ccd63df7992
 
+## Key diversification
+
+There are two keys that are always the same on _every_ card:
+
+* Sector 0 Key A: Standard Key 1
+* Sector 4-9 Key A and B: Standard Key 2
+
+There are other keys used on other sectors of the card, which are unique to each card:
+
+* Sector 1-3, 10-15 Key A: Unique Key 1
+* Sector 0-3, 10-15 Key B: Unique Key 2
+
+In order to read useful data from the card, you will need to crack either all Key A or all Key B.
+
 ## Block layout
 
 Sector | Block | Content
