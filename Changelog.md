@@ -2,6 +2,9 @@
 
 **Currently in development**
 
+* [[MyWay]]: Auto-detect card by common key, which works on cards scanned with 2.9.31+.
+* MFC: Make key available in `ClassicSector`.
+
 ## 2.9.30 ##
 
 **Currently on 10% Play Store rollout**
