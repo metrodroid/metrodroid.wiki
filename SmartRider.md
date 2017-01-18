@@ -1,8 +1,27 @@
-SmartRider is the smart-card ticketing system in use in Perth, Australia. It is also used in some major towns in Western Australia.  [[MyWay]] (used in Australian Capital Territory) is based on this card format, with some minor differences.
+SmartRider is the smart-card ticketing system in use in Perth, Australia. It is also used in some major towns in Western Australia.
 
-SmartRider cards are Mifare Classic cards.
+[[MyWay]] (used in Australian Capital Territory) is based on this card format, with some minor differences.
+
+SmartRider cards are Mifare Classic cards, and encryption keys are required to read the card.
 
 Parking fees do not appear to be stored anywhere on the card.
+
+## Key Diversification
+
+**TODO:** Check this properly -- this is based on [[MyWay]] observations
+
+There are three keys that are the same on all SmartRider cards:
+
+* Sector 0 Key A: Standard Key 1
+* Sector 6-9 Key A: Standard Key 2
+* Sector 6-9 Key B: Standard Key 3
+
+There are other keys used on other sectors of the card, which are unique to each card:
+
+* Sector 1-5, 10-15 Key A: Unique Key 1
+* Sector 0-5, 10-15 Key B: Unique Key 2
+
+In order to read useful data from the card, you will need to crack either all Key A or all Key B.
 
 ## Block layout
 
@@ -11,9 +30,13 @@ Sector | Block | Content
 0      | 1-2   | Card header
 2-3    | 0-2   | Latest transactions / balance
 4-9    | 0-2   | Empty
-10-13  | 0-2   | Transaction records*
-
-* = [[MyWay]] only uses sectors 10-12 for transactions.
+10-13  | 0-2   | Transaction records (SmartRider only)
+10-12  | 0-2   | Transaction records ([[MyWay]] only)
+13     | 0-2   | Empty ([[MyWay]] only)
+14     | 0-2   | Unknown
+15     | 0     | All `0xff`
+15     | 1-2   | Unknown (SmartRider only)
+15     | 1-2   | Empty ([[MyWay]] only)
 
 ## Header (Sector 0)
 
