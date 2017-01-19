@@ -60,6 +60,14 @@ First | Last | Length | Field description
 First | Last | Length | Field description
 -----:|-----:|-------:|------------------------------------
 3     | 6    | 4      | Timestamp, stored in seconds since 2000-01-01 00:00
-7     | 7    | 1      | Tap on: `0x10`, Tap off: `0x00`
+7     | 7    | 1      | Bitfield (described below)
 8     | 11   | 4      | Route number, stored as ASCII. Route numbers less than 4 characters are stuffed with NULLs
 13    | 14   | 2      | Trip cost (in cents)
+
+### Transaction bitfield
+
+Bit    | If high       | If low
+------:|---------------|---------------------
+`0x10` | Tag on        | Tag off
+
+`0x01` and `0x08` are sometimes set on SmartRider cards, but not MyWay.  Meaning unknown.
