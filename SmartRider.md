@@ -8,8 +8,6 @@ Parking fees do not appear to be stored anywhere on the card.
 
 ## Key Diversification
 
-**TODO:** Check this properly -- this is based on [[MyWay]] observations
-
 There are three keys that are the same on all SmartRider cards:
 
 * Sector 0 Key A: Standard Key 1
