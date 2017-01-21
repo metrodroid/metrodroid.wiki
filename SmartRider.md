@@ -1,4 +1,4 @@
-SmartRider is the smart-card ticketing system in use in Perth, Australia. It is also used in some major towns in Western Australia.
+SmartRider is the smart-card ticketing system in use in Perth, Australia. It is also used in some major towns in Western Australia.  It is likely a Parkeon Merit/WayFarerer system.
 
 [[MyWay]] (used in Australian Capital Territory) is based on this card format, with some minor differences.
 
