@@ -50,7 +50,7 @@ First | Last | Length | Field description
 
 First | Last | Length | Field description
 -----:|-----:|-------:|------------------------------------
-5     | 6    | 2      | Last fare charged (in cents)
+5     | 6    | 2      | Last fare charged (in cents) (MyWay only)
 7     | 8    | 2      | Balance (in cents)
 
 ## Transaction records
