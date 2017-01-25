@@ -9,7 +9,7 @@
 
 ## 2.9.30 ##
 
-**Currently on 10% Play Store rollout**
+**Live in Google Play Store**
 
 * [[Cubic Nextfare MFC]]: Implement card expiry date (fixes #24), fixes subscription parser issue (fixes #28).
 * [[Bilhete Único]]: Disable by default to avoid false positives with other agencies using Fudan Microelectronics FM11RF08 cards (#27).
@@ -22,8 +22,6 @@
 * Clean up and improvement of `extras` Python scripts.
 
 ## 2.9.29 ##
-
-**Live in Google Play Store**
 
 * Improve reliability authenticating with Mifare Classic cards.
 * Adds support for [[Octopus]] (Hong Kong), Shenzhen Tong and [[Transit Access Pass]] (Los Angeles, CA, US).
