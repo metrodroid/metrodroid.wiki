@@ -27,6 +27,11 @@ Instead of just reading byte-aligned integers, this will also search in bitfield
 
 This is useful for locating known values within the data which is accessible on the card, such as the card number or the balance.
 
+### multi_crc.py
+
+Reads in an input file, and runs a bunch of different CRC16 checksums on its content, at user-specified offsets/lengths.
+
+This was an attempt to understand which parts of a format were checksums and which were actual data.
 
 ## Working with Mifare Classic keys
 ### mfcdump_keys.py
@@ -43,3 +48,8 @@ This takes a newline seperated, base-16 encoded list of keys, and converts it to
 This tool allows you to create a stops database, based on mapping station IDs from the card to station IDs from the agency's GTFS data feed.
 
 This is used to place pins on the maps shown in the application.
+
+## Working with dumps
+### base16_to_bin.py
+
+This parses a hexdump (base16 encoding) and makes a binary file out of it.
