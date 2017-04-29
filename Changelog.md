@@ -1,6 +1,11 @@
+## 2.9.32 ##
+
+* CEPAS: Fix a crash with some unknown card format (likely from France).
+* Mifare Classic: Fix a crash when viewing raw details when the card has been moved out of the field.
+
 ## 2.9.31 ##
 
-**Available in Play Store beta channel**
+**5% rollout on Play Store**
 
 * Adds support for [[SmartRider]] (WA, Australia).
 * Adds translations in Dutch thanks to @Vistaus, French thanks to @Albirew, Hebrew thanks to @steets250
