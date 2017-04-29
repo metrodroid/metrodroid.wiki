@@ -1,6 +1,6 @@
 ## 2.9.31 ##
 
-**Currently in development**
+**Available in Play Store beta channel**
 
 * Adds support for [[SmartRider]] (WA, Australia).
 * Adds translations in Dutch thanks to @Vistaus, French thanks to @Albirew, Hebrew thanks to @steets250
