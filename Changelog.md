@@ -3,8 +3,8 @@
 **Currently in development**
 
 * Adds support for [[SmartRider]] (WA, Australia).
-* Adds translations in Dutch thanks to @Vistaus, and French thanks to @Albirew.
-* [[MyWay]]: Auto-detect card by common key, which works on cards scanned with 2.9.31+.
+* Adds translations in Dutch thanks to @Vistaus, French thanks to @Albirew, Hebrew thanks to @steets250
+* [[MyWay]]: Auto-detect card by common key, which works on cards scanned with v2.9.31 and later.
 * MFC: Make key available in `ClassicSector`.
 
 ## 2.9.30 ##
