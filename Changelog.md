@@ -5,7 +5,7 @@
 
 ## 2.9.31 ##
 
-**5% rollout on Play Store**
+**Live in Google Play Store**
 
 * Adds support for [[SmartRider]] (WA, Australia).
 * Adds translations in Dutch thanks to @Vistaus, French thanks to @Albirew, Hebrew thanks to @steets250
@@ -13,8 +13,6 @@
 * MFC: Make key available in `ClassicSector`.
 
 ## 2.9.30 ##
-
-**Live in Google Play Store**
 
 * [[Cubic Nextfare MFC]]: Implement card expiry date (fixes #24), fixes subscription parser issue (fixes #28).
 * [[Bilhete Único]]: Disable by default to avoid false positives with other agencies using Fudan Microelectronics FM11RF08 cards (#27).
