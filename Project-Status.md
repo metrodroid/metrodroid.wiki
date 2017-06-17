@@ -9,6 +9,7 @@ So far, I have:
 
 * Added support for Sydney's [[Opal]] and [[Manly Fast Ferry]] cards.
 * Added support for Brisbane's [[Go card|Go (SEQ)]] and other [[Cubic Nextfare MFC]] cards.
+* Added support for Perth's [[Smartrider]] and Canberra's [[MyWay]] cards.
 * Added support for Hong Kong's [[Octopus]], Shenzhen Tong cards.
 * Added support for Los Angeles' [[Transit Access Pass]].
 * Added very limited support for Melbourne's [[Myki]] card.
