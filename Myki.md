@@ -16,12 +16,11 @@ Metrodroid adds support for this card in v2.9.27.  Only reading the card number 
 
 **Further work on this is pretty much a dead end.**  While it is trivial to identify the cards, the configuration of keys on the cards doesn't show any signs of useful data (like trips or balances) being easily readable.
 
-Other applications which "read" Myki cards on Android, like [Myki Plus](http://mykiplus.com.au/), actually just read the card number from the card, and then uses screen-scraping to get the trips from Myki's website.  While this could be a viable strategy for Farebot M, all the other card readers *only read data using the card itself*.  I consider poking a third-party web service as ultimately a failure to read the data on the card, so I won't implement a patch to do this for Myki.
+Other applications which "read" Myki cards on Android, like [Myki Plus](http://mykiplus.com.au/), actually just read the card number from the card, and then uses screen-scraping to get the trips from Myki's website.  While this could be a viable strategy for Metrodroid, all the other card readers *only read data using the card itself*.  I consider poking a third-party web service as ultimately a failure to read the data on the card, so I won't implement a patch to do this for Myki.
 
 Further reading about the format of the cards can be found at: https://matt.bionicmessage.net/blog/2013/02/17/Frequently%20asked%20questions%20about%20NFC%20and%20myki%20cards
 
-
-## Application `0x11f2` file `0xf` format
+## Application `0x11f2` file `0xf`
 
 The file is 16 bytes long, and is the "metadata" file
 
@@ -32,7 +31,11 @@ Start | End | Length | Field description
 
 The final (15th) digit is a [Luhn check digit](https://en.wikipedia.org/wiki/Luhn_algorithm).
 
-## Application `0xf010f2` file `0xf` format
+## Application `0xf010f2` file `0x2`
+
+Transaction journal.  Appears to increase size whenever the card is topped up or used.
+
+## Application `0xf010f2` file `0xf`
 
 This file is 16 bytes long.
 
