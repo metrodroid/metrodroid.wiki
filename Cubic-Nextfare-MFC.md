@@ -1,7 +1,5 @@
 **Cubic Nextfare** is a ticketing platform.  This document describes the format used by systems on Mifare Classic.
 
-This is in use for the [[Go card in SE Queensland, Australia|Go (SEQ)]] and the Los Angeles [[Transit Access Pass]].
-
 Generic support for cards on the Cubic Nextfare platform is added in Metrodroid 2.9.29.
 
 These cards use Mifare Classic 1K for older versions, and Mifare Plus 1K (SL1) for newer cards.  The older MFC cards have the card number printed in black on the card.  The newer MFP cards have the number engraved in brown.
@@ -9,6 +7,25 @@ These cards use Mifare Classic 1K for older versions, and Mifare Plus 1K (SL1) f
 Encryption keys are unique for each sector and each individual card. Two cards on the same operator will have different keys.
 
 All numbers on the card are stored as little-endian.
+
+## Deployments (cities) ##
+
+* [[Go card|Go (SEQ)]] (Brisbane / South East QLD, AU)
+* [[Transit Access Pass]] (Los Angeles, CA, US)
+
+### Unconfirmed, possible deployments ###
+
+From Page 3 of [Introducing Cubic](https://www.cubic.com/Portals/0/Publications/IntroducingCubic-NorthAmerica.pdf):
+
+* Compass Card (San Diego)
+* MARTA Breeze (Atlanta)
+* Miami Easy Card
+* Minneapolis Go-To Card
+* Modena, Italy
+
+These all appear to have similar Value-Add machines to other Nextfare deployments.
+
+> **Note:** Clipper (San Francisco), [[Opal]] (Sydney) and second-generation Oyster cards are a different, DESFire-based system.
 
 ## Block layout ##
 
