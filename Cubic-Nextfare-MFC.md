@@ -68,6 +68,7 @@ First | Last | Length | Field description
 
 First | Last | Length | Field description
 -----:|-----:|-------:|------------------------------------
+1     | 1    | 1      | Balance is negative (in debt) if bit `0x80` is set
 2     | 3    | 2      | Balance in cents
 5     | 6    | 2      | ?? gets cleared when travel pass added, gets set when travel pass in use
 7     | 7    | 1      | `0xff` pass unused, `0x00` pass used
