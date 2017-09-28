@@ -1,5 +1,7 @@
 ## 2.9.32 ##
 
+Not released yet.
+
 * CEPAS: Fix a crash with some unknown card format (likely from France).
 * Mifare Classic: Fix a crash when viewing raw details when the card has been moved out of the field.
 
