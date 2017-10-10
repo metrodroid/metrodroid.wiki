@@ -2,10 +2,10 @@
 
 Not released yet.
 
-* CEPAS: Fix a crash with some unknown card format (likely from France).
-* Mifare Classic: Fix a crash when viewing raw details when the card has been moved out of the field.
+* *CEPAS:* Fix a crash with some unknown card format (likely from France).
+* *Mifare Classic:* Fix a crash when viewing raw details when the card has been moved out of the field.
 * [[Cubic Nextfare MFC]]: Support negative balances.
-* **Go card**: Add new stop IDs.
+* *Go card:* Add new stop IDs.
 
 ## 2.9.31 ##
 
