@@ -45,6 +45,9 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 ### Finland
 * [[HSL]] (Helsinki)
 
+## Ireland (Republic of)
+* [[Leap]]
+
 ### Netherlands
 * [[OV-chipkaart]]
 
