@@ -25,7 +25,7 @@ From Page 3 of [Introducing Cubic](https://www.cubic.com/Portals/0/Publications/
 
 These all appear to have similar Value-Add machines to other Nextfare deployments.
 
-> **Note:** Clipper (San Francisco), [[Opal]] (Sydney) and second-generation Oyster cards are a different, DESFire-based system.
+> **Note:** [[Clipper]] (San Francisco), [[Opal]] (Sydney) and second-generation [[Oyster]] cards are a different, DESFire-based system.
 
 ## Block layout ##
 
