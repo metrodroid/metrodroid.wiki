@@ -48,6 +48,10 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 ### Netherlands
 * [[OV-chipkaart]]
 
+### United Kingdom
+* [[ITSO]] (national system)
+* [[Oyster]] (London)
+
 ## Oceania
 ### Australia
 * [[Go card|Go (SEQ)]] (South-east QLD)
