@@ -9,3 +9,5 @@ Specifications are available here, but some sections are only available under ND
 This makes it quite difficult to implement "completely" in Metrodroid, because all the different card media needs to be handled, and the support for EMV interfaces needs to be added to Metrodroid (which is not available at present).
 
 There's an incomplete PR on Farebot here, that only supports reading the serial number, last trips, and a name from the card on DESFire media: https://github.com/codebutler/farebot/pull/56/files
+
+Other notes here: https://github.com/micolous/metrodroid/issues/30
