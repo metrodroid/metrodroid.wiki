@@ -12,6 +12,8 @@ There are five options available in the Preferences screen:
 
 * `Obfuscate fares`: This will change a fare by a random amount.
 
+These are useful for when taking screenshots of Metrodroid that are to be shared with the general public, or for doing live demos.
+
 ## Implementing support for obfuscation modes
 
 Each `TransitData` implementation (each card) needs a little bit of glue to make it work with the obfuscation options.
