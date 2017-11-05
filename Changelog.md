@@ -2,10 +2,12 @@
 
 Not released yet.
 
+* Adds [[Obfuscation Mode]].
 * *CEPAS:* Fix a crash with some unknown card format (likely from France).
 * *Mifare Classic:* Fix a crash when viewing raw details when the card has been moved out of the field.
 * [[Cubic Nextfare MFC]]: Support negative balances.
 * *Go card:* Add new stop IDs.
+* Updates Leaflet to 1.2.0.
 
 ## 2.9.31 ##
 
