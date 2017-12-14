@@ -43,7 +43,7 @@ Sector | Block | Content
 
 First | Last | Length | Field description
 -----:|-----:|-------:|------------------------------------
-1     | 8    | 8      | Magic: `16 18 1A 1B 1C 1D 1E 1F`
+1     | 8    | 8      | Magic: `16 18 1A 1B 1C 1D 1E 1F`
 9     | 15   | 6      | System Identifier
 
 ### System Identifiers ###
@@ -80,6 +80,7 @@ First | Last | Length | Field description
 
 First | Last | Length | Field description
 -----:|-----:|-------:|------------------------------------
+4     | 8    | 27 bits | Expiry timestamp (see below)
 8     | 10   | 2      | Ticket type??
 
 ## Top-up (`NextfareTopupRecord`) ##
