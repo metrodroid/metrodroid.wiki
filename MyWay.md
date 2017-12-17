@@ -1,10 +1,10 @@
 ![MyWay](https://github.com/micolous/metrodroid/raw/master/src/main/res/drawable-hdpi/myway_card.png)
 
-**MyWay** is the public transit card in use in the Australian Capital Territory.  It is (supposedly) a similar system to [[SmartRider]] (used in Perth, WA, AU).
+**MyWay** is the public transit card in use in the Australian Capital Territory.  It is nearly identical to [[SmartRider]] (used in Perth, WA, AU).
 
 The cards a Mifare Classic 1K, and do not have any freely readable sectors.  You will need to crack the encryption keys to read this card.
 
-Metrodroid 2.9.30 reads this card format, but only as a [[Mifare Classic Fallback Reader]]. More samples are needed to make this reader more reliable and possibly implement without requiring the fallback reader.
+Metrodroid 2.9.30 reads this card format, but only as a [[Mifare Classic Fallback Reader]]. Metrodroid 2.9.31 detects the card format by which keys are in use, which is only possible with scans made by this version and later.
 
 All numbers on the card are stored as little-endian.
 
