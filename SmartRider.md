@@ -4,6 +4,8 @@ SmartRider is the smart-card ticketing system in use in Perth, Australia. It is 
 
 SmartRider cards are Mifare Classic cards, and encryption keys are required to read the card.
 
+Metrodroid 2.9.31 and later can read this card.  It detects the card format by which keys are in use, which is only possible with scans made by this version and later.
+
 Parking fees do not appear to be stored anywhere on the card.
 
 ## Key Diversification
