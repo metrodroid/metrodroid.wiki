@@ -8,6 +8,8 @@ Metrodroid 2.9.31 and later can read this card.  It detects the card format by w
 
 Parking fees do not appear to be stored anywhere on the card.
 
+Values are little-endian unless otherwise stated.
+
 ## Key Diversification
 
 There are three keys that are the same on all SmartRider cards:
