@@ -15,13 +15,15 @@ All numbers on the card are stored as little-endian.
 
 ### Unconfirmed, possible deployments ###
 
-From Page 3 of [Introducing Cubic](https://www.cubic.com/Portals/0/Publications/IntroducingCubic-NorthAmerica.pdf):
+From Page 3 of [Introducing Cubic](https://www.cubic.com/Portals/0/Publications/IntroducingCubic-NorthAmerica.pdf), [Cubic Corporation Overview Dec 2014](https://www.cubic.com/Portals/0/Files/Investor-Relations/Cubic_CS_December_FinalC.pdf)
 
 * Compass Card (San Diego)
 * MARTA Breeze (Atlanta)
 * Miami Easy Card
 * Minneapolis Go-To Card
 * Modena, Italy
+* SmarTrip (Washington, DC, installed 1999)
+* Charmcard (Baltimore, MA)
 
 These all appear to have similar Value-Add machines to other Nextfare deployments.
 
