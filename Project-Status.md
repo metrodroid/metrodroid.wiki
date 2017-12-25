@@ -29,8 +29,6 @@ I have a number of branches for Australian and New Zealander public transit smar
 
 My priority is to support cards which are easy to implement.
 
-**Current focus:** [[SmartRider]]
-
 Card             | Branch  | Needs keys? | Identifiable? | Card Number   | Balance                    | Transaction History | Subscriptions
 -----------------|---------|-------------|---------------|---------------|----------------------------|---------------------|---
 [[AT HOP]]         | none yet | unknown | :ok: :unlock:  | unknown       | unknown                    | unknown             | unknown
