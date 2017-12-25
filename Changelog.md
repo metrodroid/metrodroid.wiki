@@ -5,8 +5,10 @@ Not released yet.
 * Adds [[Obfuscation Mode]].
 * *CEPAS:* Fix a crash with some unknown card format (likely from France).
 * *Mifare Classic:* Fix a crash when viewing raw details when the card has been moved out of the field.
-* [[Cubic Nextfare MFC]]: Support negative balances.
+* [[Cubic Nextfare MFC]]: Support negative balances, handle balances better when version field overflows, hide null records.
 * *Go card:* Add new stop IDs.
+* Allows more mime types in card importer.
+* Removes "Save to USB Storage" (which saves to a fixed location) option, which has been replaced with "Save to File" (which uses a file browser) for some time now.
 * Updates Leaflet to 1.2.0.
 
 ## 2.9.31 ##
