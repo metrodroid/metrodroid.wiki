@@ -1,6 +1,6 @@
 ## 2.9.32 ##
 
-Not released yet.
+**10% production rollout in Google Play Store, beta rollout in Google Play Store**
 
 * Adds [[Obfuscation Mode]].
 * *CEPAS:* Fix a crash with some unknown card format (likely from France).
@@ -13,7 +13,7 @@ Not released yet.
 
 ## 2.9.31 ##
 
-**Live in Google Play Store**
+**Old version in Google Play Store**
 
 * Adds support for [[SmartRider]] (WA, Australia).
 * Adds translations in Dutch thanks to @Vistaus, French thanks to @Albirew, Hebrew thanks to @steets250
