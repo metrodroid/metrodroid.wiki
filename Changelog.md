@@ -1,10 +1,13 @@
 ## 2.9.33 ##
 
-Nothing yet.
+**Not released yet**
+
+* _Mifare Ultralight:_ Fixes "IOException" message when viewing locked cards.
+* [[Opal]]: Handle unknown status `0xc` (tap on rejected).
 
 ## 2.9.32 ##
 
-**10% production rollout in Google Play Store, beta rollout in Google Play Store**
+**Full rollout in Google Play Store**
 
 * Adds [[Obfuscation Mode]].
 * *CEPAS:* Fix a crash with some unknown card format (likely from France).
@@ -16,8 +19,6 @@ Nothing yet.
 * Updates Leaflet to 1.2.0.
 
 ## 2.9.31 ##
-
-**Old version in Google Play Store**
 
 * Adds support for [[SmartRider]] (WA, Australia).
 * Adds translations in Dutch thanks to @Vistaus, French thanks to @Albirew, Hebrew thanks to @steets250
