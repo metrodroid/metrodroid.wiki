@@ -3,14 +3,19 @@
 Opal is the public transport smartcard ticketing system in Sydney, Australia.
 The [official Android app](https://play.google.com/store/apps/details?id=au.com.opal.travel) can read these cards.
 
+### DESFire-based (standard) cards
+
 **Standard Opal cards** are MIFARE DESFire EV1 cards, with the application ID `0x314553`.  All files are restricted except for file `0x7`, which is freely readable.
 
 Metrodroid implements support for this card format in v2.9.21.
 
-Free travel cards (including **[School Opal cards (SSTS)](https://www.opal.com.au/en/about-opal/opal-for-school-students/)**, Veterans, Vision Impaired Persons, and Employees) are Plastic Mifare Ultralight C cards.
-**[Opal single trip tickets](https://www.opal.com.au/en/get-an-opal-card/opal-single-tickets/)** are paper Mifare Ultralight C cards.  No sectors are freely readable.  This isn't to be confused with the Child/Youth Opal Card, which acts like a regular Opal card.
+### Ultralight-based (free/single-use) cards
 
-The official Opal App, as well as Metrodroid, cannot read School Opal cards.
+**Free travel cards** (including [School Opal cards (SSTS)](https://www.opal.com.au/en/about-opal/opal-for-school-students/), Veterans, Vision Impaired Persons, and TfNSW Employees) are Plastic Mifare Ultralight C cards.
+
+**[Opal single trip tickets](https://www.opal.com.au/en/get-an-opal-card/opal-single-tickets/)** are paper Mifare Ultralight C cards.
+
+These are **not** readable either by Metrodroid or the official Opal App.
 
 ## File `0x7` Format
 
