@@ -7,7 +7,7 @@ The [official Android app](https://play.google.com/store/apps/details?id=au.com.
 
 **Standard Opal cards** are MIFARE DESFire EV1 cards, with the application ID `0x314553`.  All files are restricted except for file `0x7`, which is freely readable.
 
-Metrodroid implements support for this card format in v2.9.21.
+Metrodroid implements support for this card format in v2.9.21 and later.
 
 ### Ultralight-based (free/single-use) cards
 
