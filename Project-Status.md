@@ -1,4 +1,4 @@
-This is a fork of the [original farebot project](https://github.com/codebutler/farebot), as upstream was (2015) unmaintained.
+This is a fork of the [original farebot project](https://github.com/codebutler/farebot), as upstream was (in 2015) unmaintained.
 
 I'm currently in the process of:
 
@@ -19,7 +19,7 @@ So far, I have:
 * Removed all non-free components (Crashlytics and Google Maps).
 * Significant improvements to handling of Mifare Classic and FeliCa cards.
 * Added support for Mifare Ultralight.
-* Opened up support for [easy translation](https://hosted.weblate.org/engage/metrodroid/), which has lead to the improvement of Japanese language support. :jp:
+* Opened up support for [easy translation](https://hosted.weblate.org/engage/metrodroid/), which has lead to the addition of many translations.
 
 There's a lot more changes in my version.  The full story is in the [[Changelog]].
 
@@ -47,3 +47,13 @@ Key:
 * "Balance" means we can read the card's current balance.
 * "Transaction History" means we can read a journal of the transactions or trips made on the card.
 * "Subscriptions" means that we can read things like automatic top-up status, or a travel pass, loaded on the card.
+
+## Relationship to FareBot
+
+I started hacking on FareBot in 2015, initially adding support for [[Opal]], providing a pull request.  The project looked abandoned at that stage, so I started releasing "Farebot M" which contained my modifications to enable further testing.  At this point, there had been no release on the Play Store since around 2013.
+
+The upstream maintainer came back again in late 2015, refactored some of the code, and asked about merging again.  I obliged, and provided a new pull request.  This was then ignored for nearly a year.
+
+I during the wait, I decided to formally fork the project, and continue upstream releases.  I changed the name to "Metrodroid" in the process.
+
+Since 2016, some code from Metrodroid has been pulled into FareBot without action on my part.  FareBot has also since gotten a UI rewrite in Kotlin and major refactor of the codebase.
