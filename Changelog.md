@@ -2,7 +2,9 @@
 
 **Not released yet**
 
-* _Mifare Ultralight:_ Fixes "IOException" message when viewing locked cards.
+* _Mifare Ultralight C/EV1:_ Fixes "IOException" message when viewing (fully or partially) locked cards.
+* _Mifare Ultralight C/EV1:_ Cards are now read to their full length.
+* _Mifare Ultralight_: Fully locked cards now show a special message (like Mifare Classic).
 * [[Opal]]: Handle unknown status `0xc` (tap on rejected).
 
 ## 2.9.32 ##
