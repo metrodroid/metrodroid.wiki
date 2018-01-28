@@ -162,3 +162,11 @@ You can then copy this to your phone.  Then import it with "Scanned Cards" > "Im
 # Mifare Desfire / EV1
 
 Need more information here. Information suggests that this is difficult.
+
+# Mifare Ultralight C
+
+Needs more info -- Metrodroid can't authenticate with these cards yet.
+
+# Mifare Ultralight EV1
+
+Needs more info -- Metrodroid can't authenticate with these cards yet.
