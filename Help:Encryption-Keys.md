@@ -1,5 +1,3 @@
-# Help: Encryption Keys
-
 Some NFC smartcards require encryption keys to read useful data.  They are labelled with a warning in Metrodroid's "Supported Cards" screen:
 
 > "Encryption keys are required to read this card."
