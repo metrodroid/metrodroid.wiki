@@ -6,6 +6,7 @@
 * _Mifare Ultralight C/EV1:_ Cards are now read to their full length.
 * _Mifare DESFire, Mifare Ultralight_: Fully locked cards now show a special message (like Mifare Classic).
 * [[Opal]]: Handle unknown status `0xc` (tap on rejected).
+* `ReadingTagActivity`: The "reading card" screen now shows what it is doing. MIFARE Classic _really is that slow_.
 
 ## 2.9.32 ##
 
