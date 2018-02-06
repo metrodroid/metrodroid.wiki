@@ -7,7 +7,7 @@
 * _Mifare DESFire, Mifare Ultralight_: Fully locked cards now show a special message (like Mifare Classic).
 * [[Opal]]: Handle unknown status `0xc` (tap on rejected).
 * `ReadingTagActivity`: The "reading card" screen now shows what it is doing. MIFARE Classic _really is that slow_.
-* MIFARE Classic: Now tries the "other key" for a sector, in case you got Key A / Key B wrong. Now picking Key A or B only sets the priority with which it attempts first authentication (which is consistent with the behaviour when "other" keys are tried.  Eventually, the Key A/B setting may be phased out.
+* _MIFARE Classic_: Now tries the "other key" for a sector with a known key on file, in case you got Key A/B mixed up. Now picking Key A or B only sets the priority with which it attempts first authentication (which is consistent with the behaviour when "other" keys are tried.  The Key A/B setting is only really useful when permission bits locked down for one of the known keys ([see page 11 and 12 of the datasheet](https://www.nxp.com/docs/en/data-sheet/MF1S50YYX_V1.pdf)), and you get a successful authentication but permission bits say the sector or some of the blocks are not readable.
 
 ## 2.9.32 ##
 
