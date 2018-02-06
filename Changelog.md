@@ -7,7 +7,7 @@
 * _Mifare DESFire, Mifare Ultralight_: Fully locked cards now show a special message (like Mifare Classic).
 * [[Opal]]: Handle unknown status `0xc` (tap on rejected).
 * `ReadingTagActivity`: The "reading card" screen now shows what it is doing. MIFARE Classic _really is that slow_.
-* MIFARE Classic: Now tries the "other key" for a sector, in case you got Key A / Key B wrong. Now picking Key A or B only sets the priority with which it attempts first authentication.
+* MIFARE Classic: Now tries the "other key" for a sector, in case you got Key A / Key B wrong. Now picking Key A or B only sets the priority with which it attempts first authentication -- eventually this setting may be phased out.
 
 ## 2.9.32 ##
 
