@@ -4,7 +4,14 @@ There are a number of MIFARE Classic based ticketing systems built by ERG.
 
 Metrodroid implements support for [[Manly Fast Ferry]] in v2.9.22. There is a "generic" reader in v2.9.33, which also supports [[Metrocard (Christchurch)]].
 
-## Card Versions
+## Agency IDs / Deployments
+
+Agency ID | Name                         | Quirks
+----------|------------------------------|---------
+`0x0136`  | [[Metrocard (Christchurch)]] | Card number is printed in decimal
+`0x0227`  | [[Manly Fast Ferry]]         | Card number is printed in hexadecimal
+
+## Keying
 
 The card technology is MIFARE Classic.
 
@@ -28,13 +35,6 @@ Sector | Block | Content
 9      | all   | Purse record
 10     | all   | Unknown
 11-15  | all   | Empty
-
-## Agency IDs / Deployments
-
-Agency ID | Name | Quirks
-----------|------|---------
-0x0136    | [[Metrocard (Christchurch)]] | Card number is printed in decimal
-0x0227    | [[Manly Fast Ferry]] | Card number is printed in hexadecimal
 
 ## Records
 
