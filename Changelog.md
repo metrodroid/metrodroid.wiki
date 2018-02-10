@@ -6,11 +6,21 @@
 * Adds generic reader for [[ERG cards on MIFARE Classic|ERG MFC]], based on the [[Manly Fast Ferry]] reader.
 * [[Opal]]: Handle unknown status `0xc` (tap on rejected).
 * `ReadingTagActivity`: The "reading card" screen now shows what it is doing. MIFARE Classic _really is that slow_.
+* Fixes some internationalisation issues (hard-coded strings).
+
+Card reader changes:
+
+* _MIFARE Classic_: Now tries the "other key" for a sector with a known key on file, in case you got Key A/B mixed up. Now picking Key A or B only sets the priority with which it attempts first authentication (which is consistent with the behaviour when "other" keys are tried.  The Key A/B setting is only really useful when permission bits locked down for one of the known keys ([see page 11 and 12 of the datasheet](https://www.nxp.com/docs/en/data-sheet/MF1S50YYX_V1.pdf)), and you get a successful authentication but permission bits say the sector or some of the blocks are not readable.
+* _MIFARE Classic_: Use the standard Android check for MIFARE Classic on the about screen. The previous check incorrectly reported the Google Pixel 2 and Lenovo P2 as not supporting MIFARE Classic, but the cards would still work. [See Issue #40 for details.](https://github.com/micolous/metrodroid/issues/40)
 * _MIFARE DESFire, MIFARE Ultralight_: Fully locked cards now show a special message (like MIFARE Classic).
 * _MIFARE Ultralight C/EV1:_ Fixes "IOException" message when viewing (fully or partially) locked cards.
 * _MIFARE Ultralight C/EV1:_ Cards are now read to their full length.
-* _MIFARE Classic_: Now tries the "other key" for a sector with a known key on file, in case you got Key A/B mixed up. Now picking Key A or B only sets the priority with which it attempts first authentication (which is consistent with the behaviour when "other" keys are tried.  The Key A/B setting is only really useful when permission bits locked down for one of the known keys ([see page 11 and 12 of the datasheet](https://www.nxp.com/docs/en/data-sheet/MF1S50YYX_V1.pdf)), and you get a successful authentication but permission bits say the sector or some of the blocks are not readable.
-* _MIFARE Classic_: Use the standard Android check for MIFARE Classic on the about screen. The previous check incorrectly reported the Google Pixel 2 and Lenovo P2 as not supporting MIFARE Classic, but the cards would still work. [See Issue #40 for details.](https://github.com/micolous/metrodroid/issues/40)
+
+API changes:
+
+* Most classes have moved to the `au.id.micolous.metrodroid` namespace.
+* `Trip.getTimestamp` and `Trip.getExitTimestamp` have been replaced by `Trip.getStartTimestamp` and `Trip.getEndTimestamp`. `TripCompat` provides a workaround for providers that haven't yet been migrated.
+* `Trip.getRouteName`, `Trip.get{Start,End}Station{,Name}?`, and `Trip.get{,Short}AgencyName` now have stub implementations so providers that don't support these fields no longer need to explicitly stub it out.
 
 ## 2.9.32 ##
 
