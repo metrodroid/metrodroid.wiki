@@ -2,10 +2,12 @@
 
 **Not released yet**
 
+* Adds experimental support for [[Metrocard (Christchurch)]].
+* Adds generic reader for [[ERG cards on MIFARE Classic|ERG MFC]], based on the [[Manly Fast Ferry]] reader.
+* [[Opal]]: Handle unknown status `0xc` (tap on rejected).
 * _Mifare Ultralight C/EV1:_ Fixes "IOException" message when viewing (fully or partially) locked cards.
 * _Mifare Ultralight C/EV1:_ Cards are now read to their full length.
 * _Mifare DESFire, Mifare Ultralight_: Fully locked cards now show a special message (like Mifare Classic).
-* [[Opal]]: Handle unknown status `0xc` (tap on rejected).
 * `ReadingTagActivity`: The "reading card" screen now shows what it is doing. MIFARE Classic _really is that slow_.
 * _MIFARE Classic_: Now tries the "other key" for a sector with a known key on file, in case you got Key A/B mixed up. Now picking Key A or B only sets the priority with which it attempts first authentication (which is consistent with the behaviour when "other" keys are tried.  The Key A/B setting is only really useful when permission bits locked down for one of the known keys ([see page 11 and 12 of the datasheet](https://www.nxp.com/docs/en/data-sheet/MF1S50YYX_V1.pdf)), and you get a successful authentication but permission bits say the sector or some of the blocks are not readable.
 
