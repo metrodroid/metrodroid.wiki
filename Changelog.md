@@ -2,7 +2,7 @@
 
 **Not released yet**
 
-* Adds experimental support for [[Metrocard (Christchurch)]].
+* Adds experimental support for [[Metrocard (Christchurch)]] :new_zealand:
 * Adds generic reader for [[ERG cards on MIFARE Classic|ERG MFC]], based on the [[Manly Fast Ferry]] reader.
 * [[Opal]]: Handle unknown status `0xc` (tap on rejected).
 * _Mifare Ultralight C/EV1:_ Fixes "IOException" message when viewing (fully or partially) locked cards.
