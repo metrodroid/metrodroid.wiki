@@ -45,7 +45,8 @@ All data on the card is big endian.  Record lengths are shown in bytes, inclusiv
 First | Last | Length | Field description
 ------|------|--------|-------------------
 0     | 6    | 7      | Magic: `32 32 00 00 00 01 01`
-10    | 13   | 4      | Newer (2012+) cards have the serial number.
+10    | 13   | 4      | Card number; some older cards don't use this field, and have the first three bytes set to `0x00` instead.
+14    | 15   | 2      | `0F FF`
 
 ### Metadata record
 
