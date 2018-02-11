@@ -17,6 +17,7 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 
 ## General systems
 * [[Cubic Nextfare MFC]], used by [[Go card|Go (SEQ)]], [[Transit Access Pass]] and others.
+* [[ERG MFC]], used by [[Manly Fast Ferry]], [[Metrocard (Christchurch)]] and others.
 
 ## Americas
 ### Brazil
