@@ -1,12 +1,14 @@
 ## 2.9.33 ##
 
-**Not released yet**
+**Released to beta channel on Play Store**
 
 * Adds experimental support for [[Metrocard (Christchurch)]] :new_zealand:
 * Adds generic reader for [[ERG cards on MIFARE Classic|ERG MFC]], based on the [[Manly Fast Ferry]] reader.
 * [[Opal]]: Handle unknown status `0xc` (tap on rejected).
 * `ReadingTagActivity`: The "reading card" screen now shows what it is doing. MIFARE Classic _really is that slow_.
 * Fixes some internationalisation issues (hard-coded strings).
+* Fixes obfuscation flags not always updating.
+* Fixes button sizing issue on main screen.
 
 Card reader changes:
 
