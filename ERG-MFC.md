@@ -32,9 +32,8 @@ Sector | Block | Content
 4      | 2     | Purse record
 5-7    | all   | Purse record
 8      | all   | Empty
-9      | all   | Purse record
-10     | all   | Unknown
-11-15  | all   | Empty
+9-11   | all   | Purse record
+12-15  | all   | Empty
 
 ## Records
 
@@ -69,10 +68,19 @@ First | Last | Length | Field description
 
 First | Last | Length | Field description
 ------|------|--------|-------------------
-1     | 2    | 2      | Agency ID (might not be present on [[Metrocard (Christchurch)]])
-3     | 3    | 1      | `0x08` purse credit, `0x09` purse debit
+1     | 2    | 2      | Agency ID ([[Metrocard (Christchurch)]] may use this to refer to operators)
+3     | 3    | 1      | See _Purse record types_
 4     | 7    | 4      | Timestamp of transaction.
 8     | 11   | 4      | Value of the transaction, in cents.
+
+#### Purse record types
+
+Type   | Description
+-------|------------------
+`0x02` | Free transfer marker (Christchurch) ??
+`0x08` | Purse credit (Christchurch, Manly)
+`0x09` | Purse debit (Manly)
+`0x0D` | Purse debit (Christchurch)
 
 ### Timestamp format
 
