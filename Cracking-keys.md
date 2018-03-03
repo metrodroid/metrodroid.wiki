@@ -10,7 +10,7 @@ This information is intended to help give some pointers about the actual crackin
 
 Mifare Classic is used by many older public transit smartcard systems.
 
-There is a newer revision of the card, Mifare Plus, which can emulate Mifare Classic cards without the security flaws.  Unfortunately, there's not an easy way to tell what card you have, so at worst you may be out some money.
+There is a newer revision of the card, Mifare Plus, which can emulate Mifare Classic cards without the security flaws.  Unfortunately, there's not always an easy way to tell what card you have, so at worst you may be out some money.
 
 In order to continue, you'll need a Linux computer with a libnfc-compatible NFC device.  You'll also need to be familiar with compiling software on Linux, and fetching specific git versions of things.
 
