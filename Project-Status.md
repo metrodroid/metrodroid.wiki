@@ -10,6 +10,7 @@ So far, I have:
 * Added support for Sydney's [[Opal]] and [[Manly Fast Ferry]] cards.
 * Added support for Brisbane's [[Go card|Go (SEQ)]] and other [[Cubic Nextfare MFC]] cards.
 * Added support for Perth's [[Smartrider]] and Canberra's [[MyWay]] cards.
+* Added support for Christchurch's [[Metrocard|Metrocard (Christchurch)]], and other [[ERG MFC]] cards.
 * Added support for Hong Kong's [[Octopus]], Shenzhen Tong cards.
 * Added support for Los Angeles' [[Transit Access Pass]].
 * Added very limited support for Melbourne's [[Myki]] card.
@@ -33,7 +34,6 @@ Card             | Branch  | Needs keys? | Identifiable? | Card Number   | Balan
 -----------------|---------|-------------|---------------|---------------|----------------------------|---------------------|---
 [[AT HOP]]         | none yet | unknown | :ok: :unlock:  | unknown       | unknown                    | unknown             | unknown
 [[Metrocard (Adelaide)]] | none yet | :unlock:    | :ok: :unlock: | unknown       | unknown                    | unknown             | unknown
-[[Metrocard (Christchurch)]] | none yet | :lock: easy | needs work :unlock: | :ok: :unlock: | unknown | unknown | unknown
 
 Key:
 
@@ -54,6 +54,6 @@ I started hacking on FareBot in 2015, initially adding support for [[Opal]], pro
 
 The upstream maintainer came back again in late 2015, refactored some of the code, and asked about merging again.  I obliged, and provided a new pull request.  This was then ignored for nearly a year.
 
-I during the wait, I decided to formally fork the project, and continue upstream releases.  I changed the name to "Metrodroid" in the process.
+I during the wait, I decided to formally fork the project, and continue upstream releases.  I changed the name to "Metrodroid".
 
 Since 2016, some code from Metrodroid has been pulled into FareBot without action on my part.  FareBot has also since gotten a UI rewrite in Kotlin and major refactor of the codebase.
