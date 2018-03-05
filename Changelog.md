@@ -1,6 +1,6 @@
 ## 2.9.33 ##
 
-**Released to beta channel on Play Store**
+**Full rollout in Google Play Store**
 
 * Adds experimental support for [[Metrocard (Christchurch)]] :new_zealand:
 * Adds generic reader for [[ERG cards on MIFARE Classic|ERG MFC]], based on the [[Manly Fast Ferry]] reader.
@@ -9,6 +9,7 @@
 * Fixes some internationalisation issues (hard-coded strings).
 * Fixes obfuscation flags not always updating.
 * Fixes button sizing issue on main screen.
+* Fixes build issue for F-Droid.
 
 Card reader changes:
 
@@ -25,8 +26,6 @@ API changes:
 * `Trip.getRouteName`, `Trip.get{Start,End}Station{,Name}?`, and `Trip.get{,Short}AgencyName` now have stub implementations so providers that don't support these fields no longer need to explicitly stub it out.
 
 ## 2.9.32 ##
-
-**Full rollout in Google Play Store**
 
 * Adds [[Obfuscation Mode]].
 * *CEPAS:* Fix a crash with some unknown card format (likely from France).
