@@ -1,3 +1,9 @@
+## 2.9.34 ##
+
+**Currently in development**
+
+* New icon, which has [adaptive shapes on Android O and later](https://developer.android.com/guide/practices/ui_guidelines/icon_design_adaptive.html). The new icon will also display on older versions of Android, but won't adapt in shape.
+
 ## 2.9.33 ##
 
 **Full rollout in Google Play Store**
