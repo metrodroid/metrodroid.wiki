@@ -5,3 +5,5 @@
 This is an [[ERG MIFARE Classic card|ERG MFC]].
 
 Metrodroid implements support for it in v2.9.33.
+
+**Note:** Environment Canterbury also have a Timaru Metrocard. It is probably similar to the Christchurch Metrocard, but no samples of it have been obtained by the developers.
