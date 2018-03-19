@@ -4,7 +4,7 @@
 
 * New icon, which has [adaptive shapes on Android O and later](https://developer.android.com/guide/practices/ui_guidelines/icon_design_adaptive.html). The new icon will also display on older versions of Android, but won't adapt in shape.
 * New transport mode icons, from NotoEmoji.
-* When using a screen reader, Metrodroid can now provide hints to it about what language station names are written in. This improves the pronunciation of place names, particularly in Japanese.
+* When using a screen reader, Metrodroid can now provide hints to it about what language station names are written in using [LocaleSpan](https://developer.android.com/reference/android/text/style/LocaleSpan.html). This improves the pronunciation of place names, particularly in Japanese. This works with Google Talkback.
 * Many accessibility improvements.
 
 ## 2.9.33 ##
