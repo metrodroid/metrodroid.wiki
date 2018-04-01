@@ -49,7 +49,11 @@ All card numbers start with "308522". This is then concatenated with the serial 
 ### Tap date/time
 The epoch is 1 January 1980 (1980-01-01).
 
-It is believed that tap dates and times are stored in local time (Australia/NSW).
+Tap dates and times are always stored in local time (`Australia/Sydney`).
+
+Time-of-day is based on a 24 hour day, even in the case of daylight savings transitions. eg: 13:00 is _always_ the 780th minute of the day.
+
+It is not known how ambiguous times are handled (eg: 02:01 on the day DST ends).
 
 ### Modes of transport
 ID  | Description
