@@ -32,8 +32,9 @@ First | Last | Length | Field description
 
 ## Transactions
 
-The last two transactions are stored on the card, in sectors 2 and 3.  Both sectors have the same block layout. 
- Writes are alternated between the two sectors, according to the "latest transaction sector" (in Metadata).
+The last two transactions are stored on the card, in sectors 2 and 3.  Both sectors have the same block layout.
+ 
+Writes are alternated between the two sectors, according to the "latest transaction sector" (in Metadata).
 
 ### Block 0
 
