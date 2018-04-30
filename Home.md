@@ -42,6 +42,9 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 * [[EZ-Link]]
 * [[NETS FlashPay]]
 
+### Turkey
+* [[EsKart]] (Eskişehir, Turkey)
+
 ## Europe
 ### Finland
 * [[HSL]] (Helsinki)
