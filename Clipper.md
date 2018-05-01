@@ -1,3 +1,5 @@
+![Clipper card image](https://raw.githubusercontent.com/micolous/metrodroid/master/src/main/res/drawable-hdpi/clipper_card.png)
+
 **Clipper** is a MIFARE DESFire based public transit ticketing system in use by multiple agencies in San Francisco (and the greater Bay Area), CA, USA.
 
 The system was originally developed as _TransLink_ by ERG and Motorola (many fareboxes in use bare ERG logos), but since launch is administered by Cubic (value-add machines are of a standard Cubic design, similar to those in [[Los Angeles|Transit Access Pass]] and [[Brisbane|Go (SEQ)]]).
