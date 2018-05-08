@@ -2,8 +2,11 @@
 
 **Currently in development**
 
-* New icon, which has [adaptive shapes on Android O and later](https://developer.android.com/guide/practices/ui_guidelines/icon_design_adaptive.html). The new icon will also display on older versions of Android, but won't adapt in shape.
-* New transport mode icons, from NotoEmoji, which uses vectors.
+* Timezone support added for most cards. You can now optionally display the time of your trip in your local timezone.
+* [[Clipper]]: Fix issue where travel times were incorrect by 2.5 minutes.
+* [[Opal]]: Fix incorrect travel times on daylight savings time change days.
+* New icon, which has [adaptive shapes on Android O and later](https://developer.android.com/guide/practices/ui_guidelines/icon_design_adaptive.html). The new icon will also display on older versions of Android, but won't adapt in shape. 
+* New transport mode icons, from NotoEmoji, which use vectors.
 * [New station database format (MdST)](https://github.com/micolous/metrodroid/blob/master/extra/mdst/README.md), which reduces on-disk size and removes the need to copy the stop database into the cache.
 * Some larger card images have been converted to JPEG to reduce size.
 * Android Support Library now only includes needed components, to reduce size.
