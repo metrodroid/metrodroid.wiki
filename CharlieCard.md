@@ -6,7 +6,7 @@
 
 Serial number is printed on the card, in the form: `X-YYYYYYYYYY`.
 
-The `YYYYYYYYYY` section is the MIFARE UID, in little endian.
+The `YYYYYYYYYY` section is the MIFARE UID, in big endian.
 
 ## Identifying magic
 
