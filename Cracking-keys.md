@@ -10,7 +10,7 @@ This information is intended to help give some pointers about the actual crackin
 
 Mifare Classic is used by many older public transit smartcard systems.
 
-There is a newer revision of the card, Mifare Plus, which can emulate Mifare Classic cards without the security flaws.  Unfortunately, there's not always an easy way to tell what card you have, so at worst you may be out some money.
+There is a newer revision of the card, Mifare Plus, which can emulate Mifare Classic cards ~without the~ with less security flaws.  Unfortunately, there's not always an easy way to tell what card you have, so at worst you may be out some money.  On some of the transit card pages, there may be a way to check based on the appearance of the card -- but these are specific to each agency.
 
 In order to continue, you'll need a Linux computer with a libnfc-compatible NFC device.  You'll also need to be familiar with compiling software on Linux, and fetching specific git versions of things.
 
@@ -32,19 +32,23 @@ However, you can always still sideload card dumps onto your phone or the emulato
 
 I've personally bought all three of these devices, and after buying the Proxmark3 I don't use my PN532 kits much anymore.
 
+I'd recommend trying to build the software before committing to a hardware purchase. Then you will be less frustrated if you've made the "wrong choice".
+
 ### PN532 Adafruit version (57.90 USD)
 
 * 1 x [FTDI Serial TTL-232 USB Cable](http://adafru.it/70) = 17.95 USD
 * 1 x [PN532 NFC/RFID controller breakout board](http://adafru.it/364) = 39.95 USD
 
-To assemble, you'll need to solder the headers onto the `FTDICABLE` part of the board.  The cable will simply work after that (black wire is ground). There's no need to solder other jumpers for the headers.
+To assemble, you'll need to solder the headers for the `FTDICABLE` port of the board.  The cable will simply work after that (black wire is ground). There's no need to solder other jumpers for the headers.
 
-Optionally use a cable tie to secure the FTDI cable to the board.
+You may want to use a cable tie to secure the FTDI cable to the board.
 
 ### PN532 Dealextreme AU direct version (25.00 USD)
 
 * 1 x [DMDG 13.56MHz PN532 On-board Antenna NFC module](http://dx.com/961327954) = 20.58 USD
 * 1 x [3.3V ~ 5V USB to TTL FT232RL Module](http://dx.com/961340323) = 4.42 USD
+* Jumper wires
+* USB Mini-B cable
 
 This also will require some jumper wires and a USB mini-B cable.  You'll need to connect TX on the RFID board to RX on the FTDI module, and vice versa, as well as connect GND and 5v/VCC.
 
@@ -58,17 +62,19 @@ It won't require any soldering unless you want to make it permanent.
 
 proxmark3 is a RFID Swiss Army Knife.  It can also be used for cracking Mifare Classic keys. This doesn't use any of the instructions described here, instead [see the proxmark3 wiki page for more information](https://github.com/Proxmark/proxmark3/wiki/Mifare%20HowTo).
 
-The price quoted is for the [bare board](https://store.ryscc.com/collections/proxmark-3/products/naked-proxmark-3) and the [HF antenna](https://store.ryscc.com/collections/proxmark-3/products/high-frequency-pcb-antenna) at the time of writing from Ryscc.  You'll need both in order to work with Mifare Classic.  Getting a case costs extra, or you can print one (if you have access to a 3D printer).
+The price quoted is for the bare board and HF antenna from Ryscc (US).  As this is open hardware, [there are many manufacturers of equipment](https://github.com/Proxmark/proxmark3#obtaining-hardware), which have variations, such as different antenna connectors, in-built antennas, and operating from battery without a host.
 
-There are [other sellers of this hardware](http://proxmark.org/?order) which may offer a better price.  proxmark3 is open hardware, so there is no "official vendor".
+Wherever you source the hardware from, you will need to do a firmware upgrade of the device, which is fairly easy.  While the project started around 2007, it is still has active development from a small but dedicated community.
 
-It is more expensive, however the cracking process is _very_ reliable and quick, taking typically around 5 minutes to fully crack and dump the card (compared to around an hour for the PN532).  It is also very easy to build the software for, and you can use mainline versions of their tools.
+It is more expensive, however the cracking process is _very_ reliable and quick, taking typically around 5 minutes to fully crack and dump the card (compared to around an hour for the PN532).
 
 If you're interested in more experimentation with RFID, then this is the tool for you, as this device has many features.
 
-It still has the same limitations as the other tools in terms of Mifare Plus, because it uses the same attack vectors.  However, this also supports some different on-line (with-reader) based attacks.
+It supports Darkside, Nested and Hardnested attacks against MIFARE Classic (including hardened) cards, as well as sniffing RFID communication and extracting keys from a "legitimate" MIFARE Classic reader.
 
 The `dumpkeys.bin` file generated by the proxmark client can be renamed to have a `.farebotkeys` extension, and can be loaded straight into Metrodroid.  `dumpdata.bin` is a `mfc` file like described below.
+
+---------
 
 ## Cracking with the PN532
 
@@ -84,7 +90,7 @@ device.connstring = "pn532_uart:/dev/ttyUSB0:115200"
 
 This is for a PN532 NFC chipset connected via UART, with a USB-UART adapter on `/dev/ttyUSB0`.  You may need to be in the `dialout` group in order to write to the serial device.
 
-### Have no keys at all?
+### Have no keys at all? (darkside)
 
 You'll want to begin by using `mfcuk`.  This tool is basically unmaintained, and **does not** function against current libnfc.  The current `master` version of `mfcuk` does not work either.  You'll need current `libnfc` for the second tool, so this will walk through building it in a different prefix.
 
@@ -108,6 +114,8 @@ Once this is complete, you will get output with a 6 byte key (represented as 10 
 
 ### At least one known key?
 
+#### Old / weak card (nested)
+
 nfc-tools/mfoc works with the current version of libnfc.  You should be able to just clone the repository and build it against your system libnfc.
 
 You run the tool, specifying keys like the following:
@@ -122,6 +130,12 @@ This should take no more than an hour.
 
 After this is complete, you will have a complete (binary) dump of the card in `mycard.mfc`, as well as a list of keys.
 
+#### New card (hardnested)
+
+There are tools around to do this with libnfc compatible readers, but I haven't tried them.
+
+-------
+
 ## Cracking with the Proxmark3
 
 See https://github.com/proxmark/proxmark3/wiki/Mifare%20HowTo
@@ -130,7 +144,10 @@ See https://github.com/proxmark/proxmark3/wiki/Mifare%20HowTo
 
 `dumpdata.bin` is a raw memory dump of the card, and is the same as files with `.mfc` and `.mfd` extension.
 
-## Importing keys for Metrodroid
+
+-----
+
+## Importing keys into Metrodroid
 
 You only need one of the sets of keys (either the A key or the B key) in order to read the data on the card.  You don't need to specify it many times.
 
