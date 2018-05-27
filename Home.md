@@ -16,8 +16,14 @@ This contains information about smart card formats.  This is *not* a list of sup
 See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_of_smart_cards)
 
 ## General systems
+
 * [[Cubic Nextfare MFC]], used by [[Go card|Go (SEQ)]], [[Transit Access Pass]] and others.
+
+  Agencies that use this have a 16 digit serial number printed or engraved on the card starting with "0160".
+
 * [[ERG MFC]], used by [[Manly Fast Ferry]], [[Metrocard (Christchurch)]] and others.
+
+  Agencies that use these cards typically have ERG branding on ticket validators. [[Clipper]] has some ERG ticket validators in use, but is a different system.
 
 ## Americas
 ### Brazil
