@@ -8,6 +8,22 @@ Encryption keys are unique for each sector and each individual card. Two cards o
 
 All numbers on the card are stored as little-endian.
 
+## Identifying a Cubic installation
+
+### On the card itself
+
+* Card serial numbers start with "0160", and have 16 digits. (eg: `0160 1234 5678 9012`)
+* The card serial number can be printed (for older cards) or engraved (for newer cards).
+* The [card magic identifier](#card-magic-identifier) on the card.
+
+### Infrastructure
+
+Cubic often uses similar infrastructure for different deployments, with minor variations. Devices have Cubic branding.
+
+* Ticket validators: [BNE](https://commons.wikimedia.org/wiki/File:GoCard_Reader.jpeg) [LAX](https://commons.wikimedia.org/wiki/File:TAP_Machine.jpg)
+* Ticket / value-add machines: [BNE](https://flic.kr/p/78HeZY) [BNE](https://flic.kr/p/5ethwW) [LAX](https://flic.kr/p/24og7Y1)
+* Turnstiles: [BNE](https://flic.kr/p/47NAZA) [LON](https://flic.kr/p/PdDDmm) [SFO](https://flic.kr/p/DnF88p) [SFO](https://flic.kr/p/J62GVP)
+
 ## Deployments (cities) ##
 
 * [[Go card|Go (SEQ)]] (Brisbane / South East QLD, AU)
