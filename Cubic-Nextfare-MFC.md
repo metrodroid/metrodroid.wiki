@@ -16,6 +16,8 @@ All numbers on the card are stored as little-endian.
 * The card serial number can be printed (for older cards) or engraved (for newer cards).
 * The [card magic identifier](#card-magic-identifier) on the card.
 
+> **Note:** These only apply to Nextfare on MIFARE Classic. Newer systems use different numbering.
+
 ### Infrastructure
 
 Cubic often uses similar infrastructure for different deployments, with minor variations. Devices have Cubic branding.
@@ -23,6 +25,8 @@ Cubic often uses similar infrastructure for different deployments, with minor va
 * Ticket validators: [BNE](https://commons.wikimedia.org/wiki/File:GoCard_Reader.jpeg) [LAX](https://commons.wikimedia.org/wiki/File:TAP_Machine.jpg)
 * Ticket / value-add machines: [BNE](https://flic.kr/p/78HeZY) [BNE](https://flic.kr/p/5ethwW) [LAX](https://flic.kr/p/24og7Y1)
 * Turnstiles: [BNE](https://flic.kr/p/47NAZA) [LON](https://flic.kr/p/PdDDmm) [SFO](https://flic.kr/p/DnF88p) [SFO](https://flic.kr/p/J62GVP)
+
+> **Note:** This also applies to deployments where MIFARE Classic is _not_ used.
 
 ## Deployments (cities) ##
 
