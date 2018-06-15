@@ -1,6 +1,6 @@
 ## 2.9.34 ##
 
-**Currently in development**
+**Beta/10% rollout on Play Store**
 
 * Timezone support added for most cards. You can now optionally display the time of your trip in your local timezone.
 * [[Clipper]]: Fix issue where travel times were incorrect by 2.5 minutes.
