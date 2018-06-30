@@ -1,6 +1,6 @@
 ## 2.9.34 ##
 
-**Beta/10% rollout on Play Store**
+**Full rollout in Google Play Store**
 
 * Timezone support added for most cards. You can now optionally display the time of your trip in your local timezone.
 * [[Clipper]]: Fix issue where travel times were incorrect by 2.5 minutes.
@@ -14,8 +14,6 @@
 * Many accessibility improvements.
 
 ## 2.9.33 ##
-
-**Full rollout in Google Play Store**
 
 * Adds experimental support for [[Metrocard (Christchurch)]] :new_zealand:
 * Adds generic reader for [[ERG cards on MIFARE Classic|ERG MFC]], based on the [[Manly Fast Ferry]] reader.
