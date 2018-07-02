@@ -1,3 +1,10 @@
+## 2.9.35 ##
+
+**Currently in development**
+
+* Adds support for reading raw data from [[Calypso]] compatible cards. (Does not yet support interpreting this data.)
+
+
 ## 2.9.34 ##
 
 **Full rollout in Google Play Store**
