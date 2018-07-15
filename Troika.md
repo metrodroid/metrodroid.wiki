@@ -1,3 +1,5 @@
+![(Troika card image)](https://github.com/micolous/metrodroid/raw/master/src/main/res/drawable-hdpi/troika_card.jpeg)
+
 **Troika (Тройка)** is the ticketing system used in Moscow, Russia. It uses MIFARE Classic 4K cards, and some cards also act as [[Podorozhnik]].
 
 Support for this card is added in Metrodroid 2.9.35 (not yet released).
