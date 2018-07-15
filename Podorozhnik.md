@@ -4,7 +4,7 @@ Support for this card is added in Metrodroid 2.9.35 (not yet released).
 
 These cards store data in sector 4, which has a fixed key common to every card.  You will need to [[acquire this key|Cracking keys]] and install it into Metrodroid.  Metrodroid identifies these cards by the key.
 
-All numbers on the card are stored as little-endian.
+All numbers on the card are stored as little-endian. Record lengths are shown in bytes, inclusive of the first and last bytes, unless otherwise specified.
 
 ## Block layout
 
