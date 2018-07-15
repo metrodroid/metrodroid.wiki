@@ -1,3 +1,29 @@
+![iclogo](https://user-images.githubusercontent.com/246847/42729824-dc8c3824-8827-11e8-88aa-02bc1730242b.gif)
+
+**IC** is a [network of interoperable pre-paid transit cards used across Japan](https://www.jnto.go.jp/eng/arrange/transportation/ic_card.html), promoted by [Japan Railways Group (JR) companies](https://en.wikipedia.org/wiki/Japan_Railways_Group) and other local operators.  Complete interoperability started on 2013-03-23.  All cards use Sony FeliCa media.
+
+> **Note:** There are also [other Japanese cards](https://en.wikipedia.org/wiki/File:ICCard_Connection_en.svg) which cannot be used in the IC network (though since 2013, those networks have started to accept IC cards).  Metrodroid only supports IC cards.
+
+Metrodroid and many other projects refer to all of these as "Suica", but there are multiple, functionally equivalent cards:
+
+* **Hayakaken (はやかけん)**: Fukuoka City Transportation Bureau
+* **ICOCA (イコカ)**: JR West (Kansai region)
+* **Kitaca (キタカ)**: JR Hokkaidō
+* **manaca (マナカ)**: non-JR operators in Nagoya
+* **nimoka (ニモカ)**: Nishi-Nippon Railroad (Fukuoka)
+* **PASMO (パスモ)**: non-JR operators in Tokyo
+* **SUGOCA (スゴカ)**: JR Kyūshū
+* **Suica (スイカ)**: JR East (Tokyo and eastern Japan)
+* **TOICA (トイカ)**: JR Central
+
+**PiTaPa (ピタパ)** (Surutto Kansai Conference) is part of the IC network, but does not have an electronic money function.  Instead, it is a post-pay card where all transactions are deducted from a linked bank account at the end of each month.
+
+## Resources
+
+* [IC cards: Japan National Tourism Oragnization](https://www.jnto.go.jp/eng/arrange/transportation/ic_card.html) (English)
+
+## Detail
+
 This page was translated from Japanese. The original version is at http://sourceforge.jp/projects/felicalib/wiki/suica
 
 The following information is based on information from Dennosuke, and guisa's package (page3.nifty.com/slokar/pasori/gsuica).
