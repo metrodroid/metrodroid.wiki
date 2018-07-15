@@ -1,3 +1,5 @@
+![Podorozhnik card image](https://github.com/micolous/metrodroid/raw/master/src/main/res/drawable-hdpi/podorozhnik_card.jpeg)
+
 **Podorozhnik (Подоро́жник)** is the ticketing system used in Saint Petersburg, Russia.  It uses MIFARE Classic 4K cards, and some cards also act as [[Troika]].
 
 Support for this card is added in Metrodroid 2.9.35 (not yet released).
