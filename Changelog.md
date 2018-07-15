@@ -2,8 +2,8 @@
 
 **Currently in development**
 
+* Adds support for [[Podorozhnik]] and [[Troika]] :ru: 
 * Adds support for reading raw data from [[Calypso]] compatible cards. (Does not yet support interpreting this data.)
-
 
 ## 2.9.34 ##
 
