@@ -2,7 +2,7 @@
 
 **IC** is a [network of interoperable pre-paid transit cards used across Japan](https://www.jnto.go.jp/eng/arrange/transportation/ic_card.html), promoted by [Japan Railways Group (JR) companies](https://en.wikipedia.org/wiki/Japan_Railways_Group) and other local operators.  Complete interoperability started on 2013-03-23.  All cards use Sony FeliCa media.
 
-> **Note:** There are also [other Japanese cards](https://en.wikipedia.org/wiki/File:ICCard_Connection_en.svg) which cannot be used in the IC network (though since 2013, those networks have started to accept IC cards).  Metrodroid only supports IC cards.
+> **Note:** There are also [other Japanese cards](https://en.wikipedia.org/wiki/File:ICCard_Connection_en.svg) which cannot be used in the IC network, and are not supported by Metrodroid.
 
 Metrodroid and many other projects refer to all of these as "Suica", but there are multiple, functionally equivalent cards:
 
