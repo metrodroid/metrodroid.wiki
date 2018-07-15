@@ -25,49 +25,7 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 
   Agencies that use these cards typically have ERG branding on ticket validators. [[Clipper]] has some ERG ticket validators in use, but is a different system.
 
-## Americas
-### Brazil
-* [[Bilhete Único]] (São Paulo, BR)
-
-### United States
-* [[CharlieCard]] (Boston, MA)
-* [[Clipper]] (San Francisco Bay Area, CA)
-* [[ORCA]] (Seattle, WA)
-* [[Transit Access Pass]] (Los Angeles, CA)
-
-## Asia
-### China (People's Republic of)
-* [[Shenzhen Tong|Octopus]] (Shenzhen, Guangdong Province)
-
-### Hong Kong
-* [[Octopus]]
-
-### Japan
-* [[Suica]] (as well as ICOCA, PiTaPa, PASMO and TOICA)
-
-### Singapore
-* [[EZ-Link]]
-* [[NETS FlashPay]]
-
-### Turkey
-* [[EsKart]] (Eskişehir, Turkey)
-
-## Europe
-### Finland
-* [[HSL]] (Helsinki)
-
-### Ireland (Republic of)
-* [[Leap]]
-
-### Netherlands
-* [[OV-chipkaart]]
-
-### United Kingdom
-* [[ITSO]] (national system)
-* [[Oyster]] (London)
-
-## Oceania
-### Australia
+## :australia: Australia
 * [[Go card|Go (SEQ)]] (South-east QLD)
 * [[Greencard]] (TAS)
 * [[Manly Fast Ferry]] (Sydney, NSW)
@@ -77,7 +35,26 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 * [[Opal]] (Sydney, NSW)
 * [[SmartRider]] (Perth, WA)
 
-### New Zealand
+## :brazil: Brazil
+* [[Bilhete Único]] (São Paulo, BR)
+
+## :cn: China (People's Republic of)
+* [[Octopus]] (:hong_kong: Hong Kong)
+* [[Shenzhen Tong|Octopus]] (Shenzhen, Guangdong Province)
+
+## :finland: Finland
+* [[HSL]] (Helsinki)
+
+## :ireland: Ireland (Republic of)
+* [[Leap]]
+
+## :jp: Japan
+* [[IC (including Hayakaken, ICOCA, Kitaca, manaca, nimoka, PASMO, SUGOCA, Suica and TOICA)|IC (Japan)]]
+
+## :netherlands: Netherlands
+* [[OV-chipkaart]]
+
+## :new_zealand: New Zealand
 * [[AT HOP]] (Auckland)
 * [[BUSIT]] (Hamilton)
 * [[GO Card|Go (Otago)]] (Otago)
@@ -85,3 +62,27 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 * [[Metrocard|Metrocard (Christchurch)]] (Christchurch)
 * [[Snapper]] (Wellington)
 * [[Travelcard|Travelcard (Wellington)]] (Greater Wellington)
+
+## :ru: Russia
+* [[Podorozhnik]] (Saint Petersburg)
+* [[Troika]] (Moscow)
+
+## :singapore: Singapore
+* [[EZ-Link]]
+* [[NETS FlashPay]]
+
+## :kr: South Korea
+* [[T-Money]] (national system)
+
+## :tr: Turkey
+* [[EsKart]] (Eskişehir, Turkey)
+
+## :gb: United Kingdom
+* [[ITSO]] (national system)
+* [[Oyster]] (London)
+
+## :us: United States
+* [[CharlieCard]] (Boston, MA)
+* [[Clipper]] (San Francisco Bay Area, CA)
+* [[ORCA]] (Seattle, WA)
+* [[Transit Access Pass]] (Los Angeles, CA)
