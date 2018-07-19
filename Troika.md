@@ -17,11 +17,11 @@ Sector | Block | Content
 7      | 0     | Metadata (multi-ride)
 7      | 1     | Balance (multi-ride)
 7      | 2     | Balance (copy of block 1)
-7      | 3     | Magic (constant)
+7      | 3     | Block config
 8      | 0     | Metadata (e-purse)
 8      | 1     | Balance (e-purse)
 8      | 2     | Balance (copy of block 1)
-8      | 3     | Magic (constant)
+8      | 3     | Block config
 
 ### Metadata, e-purse (sector 8, block 0)
 
@@ -31,7 +31,7 @@ First | Last | Length | Field description
 20    | 51   | 32     | Serial number
 52    | 63   | 12     | ???
 64    | 79   | 15     | Expiry date of purse, not of ticket, in days since 1992-01-01
-80    | 88   | 9     | ???
+80    | 88   | 9      | ???
 89    | 96   | 8      | Original number of rides + 1
 97    | 112  | 16     | Validity start date of ticket, in days since 1992-01-01
 113   | 127  | 15     | ???
@@ -50,9 +50,6 @@ First | Last | Length | Field description
 96    | 127  | 32     | Some kind of checksum
 
 block 2 is verbatim copy of block 1
-
-### Magic (sector 7, block 3)
-Block 3 is the same constant on all available dumps
 
 ### Metadata, e-purse (sector 8, block 0)
 
@@ -78,6 +75,3 @@ First | Last | Length | Field description
 84    | 95   | 12     | Zero on all available dumps
 96    | 127  | 32     | Some kind of checksum
 block 2 is verbatim copy of block 1
-
-### Magic (sector 8, block 3)
-Block 3 is the same constant on all available dumps
