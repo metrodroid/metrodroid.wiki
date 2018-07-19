@@ -74,4 +74,5 @@ First | Last | Length | Field description
 82    | 83   | 2      | Applicable rate (Edinyj or 90 minutes)
 84    | 95   | 12     | Zero on all available dumps
 96    | 127  | 32     | Some kind of checksum
+
 block 2 is verbatim copy of block 1
