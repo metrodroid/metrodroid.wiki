@@ -74,6 +74,10 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 ## :kr: South Korea
 * [[T-Money]] (national system)
 
+## :sp: Spain
+
+* [[Public_Transport_Card]] (Madrid)
+
 ## :tr: Turkey
 * [[EsKart]] (Eskişehir, Turkey)
 
