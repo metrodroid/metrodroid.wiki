@@ -15,9 +15,11 @@ Sector | Block | Content
 4      | 0     | Balance data
 4      | 1     | Balance data (copy of block 0)
 4      | 2     | Topup data
+4      | 3     | Block config
 5      | 0     | Validation data
 5      | 1     | Transport data
 5      | 2     | Transport data (copy of block 1)
+5      | 3     | Block config
 8      | 0-2   | [[Troika]] (hybrid cards)
 
 ### Balance data (sector 4, blocks 0 and 1)
