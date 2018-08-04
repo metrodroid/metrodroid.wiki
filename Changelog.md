@@ -14,7 +14,7 @@
 Backend / API changes:
 
 * Adds support for reading ISO 7816 cards.
-* [Improves support for MIFARE Ultralight cards.](https://github.com/micolous/metrodroid/pull/47)
+* [Improves support for MIFARE Ultralight cards](https://github.com/micolous/metrodroid/pull/47), adds support for NTAG213, NTAG215, NTAG216.
 * CEPAS, HSL, [Orca](https://github.com/micolous/metrodroid/pull/60): Date and time handling clean-ups.
 * `CompatTrip`, `Refill` and `RefillTrip` have been removed.
 * New `TransitBalance` and `TransitCurrency` APIs (all readers have been migrated).
