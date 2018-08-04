@@ -2,8 +2,26 @@
 
 **Currently in development**
 
-* Adds support for [[Podorozhnik]] and [[Troika]] :ru: 
-* Adds support for reading raw data from [[Calypso]] compatible cards. (Does not yet support interpreting this data.)
+* Adds support for [[Podorozhnik]] and [[Troika]] :ru:
+* Adds support for reading raw data from [[Calypso]] compatible cards (Does not yet support interpreting this data)
+* [Multi-purse cards now display all purse balances on the balance screen](https://github.com/micolous/metrodroid/pull/59) (for hybrid [[Podorozhnik]]/[[Troika]] and [[Hu Tong Xing|Octopus]] cards)
+* [[Clipper]]: [Fixes a crash-bug](https://github.com/micolous/metrodroid/pull/49).
+* [New supported card list design based on Farebot](https://github.com/micolous/metrodroid/pull/57).
+* Single cards can now be saved to a file on Android 4.4+ from the Advanced Card Info screen.
+* [Storage permissions are no longer requested on Android 4.4+](https://github.com/micolous/metrodroid/pull/50)
+* [Card serial numbers are shown as a subtitle](https://github.com/micolous/metrodroid/pull/56)
+
+Backend / API changes:
+
+* Adds support for reading ISO 7816 cards.
+* [Improves support for MIFARE Ultralight cards.](https://github.com/micolous/metrodroid/pull/47)
+* CEPAS, HSL, [Orca](https://github.com/micolous/metrodroid/pull/60): Date and time handling clean-ups.
+* `CompatTrip`, `Refill` and `RefillTrip` have been removed.
+* New `TransitBalance` and `TransitCurrency` APIs (all readers have been migrated).
+* `TransitData` now supports multiple balances (`TransitData#getBalances`).
+* [Manufacturing information has been refactored.](https://github.com/micolous/metrodroid/pull/55)
+* [Sharing card data now uses the correct MIME type.](https://github.com/micolous/metrodroid/pull/52)
+
 
 ## 2.9.34 ##
 
