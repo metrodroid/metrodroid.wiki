@@ -6,7 +6,7 @@
 
 Metrodroid and many other projects refer to all of these as "Suica", but there are multiple, functionally equivalent cards:
 
-* **Hayakaken (はやかけん)**: Fukuoka City Transportation Bureau
+* **はやかけん (Hayakaken)**: Fukuoka City Transportation Bureau
 * **ICOCA (イコカ)**: JR West (Kansai region)
 * **Kitaca (キタカ)**: JR Hokkaidō
 * **manaca (マナカ)**: non-JR operators in Nagoya
@@ -17,6 +17,8 @@ Metrodroid and many other projects refer to all of these as "Suica", but there a
 * **TOICA (トイカ)**: JR Central
 
 **PiTaPa (ピタパ)** (Surutto Kansai Conference) is part of the IC network, but does not have an electronic money function.  Instead, it is a post-pay card where all transactions are deducted from a linked bank account at the end of each month.
+
+> **Note:** With the exception of _Hayakaken (はやかけん)_, all card names use Latin characters (rōmaji) when in Japanese text, and the name of the card is printed most prominently in Latin characters.
 
 ## Resources
 
