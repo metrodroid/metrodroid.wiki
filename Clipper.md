@@ -61,3 +61,87 @@ First | Last | Length | Field description
 28    | 29   | 2      | Route ID
 
 ## File `0xf`
+
+
+## BART station assignment
+
+It looks like the numbers were first assigned on year 2000 map of BART.
+
+See https://commons.wikimedia.org/wiki/File:Revised_BART_map.svg
+
+It starts with Colma and follows Yellow line to Pittsburg
+Number | Station
+0x01   | Colma
+0x02   | Daly City
+0x03   | Balboa Park
+0x04   | Glen Park
+0x05   | 24st/Mission
+0x06   | 16st/Mission
+0x07   | Civic Center
+0x08   | Powell St.
+0x09   | Montgomerry
+0x0a   | Embarcadero
+0x0b   | West Oakland
+0x0c   | 12st/Oakland city center
+0x0d   | 19st/Oakland
+0x0e   | MacArthur
+0x0f   | Rockridge
+0x10   | Orinda
+0x11   | Lafayette
+0x12   | Walnut Creek
+0x13   | Pleasant Hill
+0x14   | Concord
+0x15   | North Concord/Martinez
+0x16   | Pittsburg/Bay Point
+
+0x10, 0x13 and 0x16 are unconfirmed
+
+Then it continues at branching point of orange/red line from yellow line (Ashby) and continues to Richmond
+Number | Station
+0x17   | Ashby
+0x18   | Downtown Berkeley
+0x19   | North Berkeley
+0x1a   | El Cerrito Plaza
+0x1b   | El Cerrito del Norte
+0x1c   | Richmond
+
+Then it continues at branching point of orange/green line from yellow line (Lake Meritt) and continues to Fremont.
+Number | Station
+0x1d   | Lake Meritt
+0x1e   | Fruitvale
+0x1f   | Coliseum
+0x20   | San Leandro
+0x21   | Bay Fair
+0x22   | Hayward
+0x23   | South Hayward
+0x24   | Union City
+0x25   | Fremont
+
+However our database doesn't match it on 0x20 and 0x21 - likely an error in database
+
+Then it logically should continue with blue line to Dublin/Pleasanton
+Number | Station
+0x26   | Castro Valley
+0x27   | Dublin/Pleasanton
+
+However our database doesn't match it on 0x26 - likely an error in database
+Then it goes on to the other direction from Colma station following yellow line to SFO
+
+Number | Station
+0x28   | South San Francisco
+0x29   | San Bruno
+0x2a   | San Francisco International airport
+
+Then it goes on to blue/red line branching:
+Number | Station
+0x2b   | Millbrae
+
+Then it follows newer station added as they were constructed:
+Number | Station
+0x2c   | West Dublin/Pleasanton (February 2011)
+0x2d   | Oakland airport station (November 2014)
+0x2e   | Warm Springs/South Fremont (March 2017)
+0x2f   | Pittsburg Center (May 2018)
+0x30   | Antioch (May 2018)
+
+However 0x2e, 0x2f and 0x30 are unconfirmed
