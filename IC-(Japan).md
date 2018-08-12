@@ -20,6 +20,14 @@ Metrodroid and many other projects refer to all of these as "Suica", but there a
 
 > **Note:** With the exception of _Hayakaken (はやかけん)_, all card names use Latin characters (rōmaji) when in Japanese text, and the name of the card is printed most prominently in Latin characters.
 
+## Planned IC related work in Metrodroid
+
+* Remove unused functionality in nfc-felica-lib (in progress).
+* Merge nfc-felica-lib into Metrodroid's core.
+* Document nfc-felica-lib in English.
+* Document IC details in English.
+* [[Updating Suica database]]
+
 ## Resources
 
 * [IC cards: Japan National Tourism Oragnization](https://www.jnto.go.jp/eng/arrange/transportation/ic_card.html) (English)
