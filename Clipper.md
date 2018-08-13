@@ -96,7 +96,7 @@ Number | Station
 0x15   | North Concord/Martinez
 0x16   | Pittsburg/Bay Point
 
-0x10, 0x13 and 0x16 are unconfirmed
+0x10 and 0x16 are unconfirmed
 
 Then it continues at branching point of orange/red line from yellow line (Ashby) and continues to Richmond
 
