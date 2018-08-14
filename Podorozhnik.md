@@ -8,6 +8,18 @@ These cards store data in sector 4, which has a fixed key common to every card. 
 
 All numbers on the card are stored as little-endian. Record lengths are shown in bytes, inclusive of the first and last bytes, unless otherwise specified.
 
+## Serial number
+
+The serial number follows ISO7812. Its layout goes as follows
+
+Number of digits | Value
+-----------------|-------
+1                | 9 = assigned by national body
+3                | 643 = Russia
+4                | 3078 = Assignment for Podorozhnik
+17               | Little-endian of tag ID
+1                | Luhn checksum
+
 ## Block layout
 
 Sector | Block | Content
