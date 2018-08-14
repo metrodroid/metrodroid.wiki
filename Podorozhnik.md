@@ -24,9 +24,13 @@ Sector | Block | Content
 5      | 2     | Transport data (copy of block 1)
 6-7    | 0-2   | zero filled (non-hybrid cards)
 8      | 0-2   | key unknown (non-hybrid cards)
-9      | 0-2   | unknown (non-hybrid cards)
+9      | 0-1   | const (non-hybrid cards)
+9      | 2     | trip counters (non-hybrid cards)
 6-9    | 0-2   | [[Troika]] (hybrid cards)
-10-11  | 0-2   | Unknown
+10     | 0     | const
+10     | 1     | unknown
+10     | 2     | zero filled
+11     | 0-2   | const
 12     | 0-2   | key unknown
 13-15  | 0-2   | zero filled (non-hybrid cards) 
 13-15  | 0-2   | [[Troika]] (hybrid cards)
@@ -77,3 +81,15 @@ First | Last | Length | Field description
 
 block 2 is verbatim copy of block 1
 
+### Trip counters (9.2)
+
+Doesn't give any data other than already available in 5.1 and 5.2
+This block is not available on hybrid cards
+
+First | Last | Length | Field description
+------|------|--------|------------------------
+0     | 2    | 3      | Subway trips counter
+3     | 3    | 1      | const 68
+4     | 7    | 4      | not of 0-3
+8     | 11   | 4      | copy of 0-3
+12    | 15   | 4      | Const 00ff00ff
