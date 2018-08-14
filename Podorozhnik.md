@@ -39,19 +39,19 @@ First | Last | Length | Field description
 0     | 3    | 4      | Card balance, in kopeyka (0.01 RUB)
 4     | 7    | 4      | Binary-not of card balance
 8     | 11   | 4      | Card balance (copy)
-12    | 15   | 4      | ??? (constant on all available dumps)
+12    | 15   | 4      | Const 00ff00ff
 
 block 1 is verbatim copy of block 0
 
 ### Topup data (sector 4, blocks 2)
 First | Last | Length | Field description
 ------|------|--------|------------------------
-0     | 1    | 2      | ??? (constant on all available dumps)
+0     | 1    | 2      | Const fc00
 2     | 4    | 3      | Last topup timestamp, in minutes after 2010-01-01
 5     | 7    | 3      | ???
 8     | 10   | 3      | Last topup, in kopeyka (0.01 RUB)
-11    | 11   | 1      | ???
-12    | 15   | 4      | Hash
+11    | 11   | 1      | Const 01 if topup ever happened
+12    | 15   | 4      | ???
 
 ### Validation data (sector 5, blocks 0)
 
@@ -62,7 +62,7 @@ First | Last | Length | Field description
 4     | 5    | 2      | Last validator
 6     | 9    | 4      | Last spend, in kopeyka (0.01 RUB)
 10    | 13   | 4      | Always zero
-14    | 15   | 2      | Hash
+14    | 15   | 2      | ???
 
 ### Transport data (sector 5, blocks 1 and 2)
 
