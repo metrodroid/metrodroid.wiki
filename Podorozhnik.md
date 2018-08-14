@@ -64,7 +64,7 @@ First | Last | Length | Field description
 ------|------|--------|------------------------
 0     | 1    | 2      | Const fc00
 2     | 4    | 3      | Last topup timestamp, in minutes after 2010-01-01
-5     | 5    | 1      | Last topup valid (1=true, 0 = false)
+5     | 5    | 1      | Last topup valid (1=true, 0 = false). Or possibly last topup method
 6     | 7    | 2      | ???
 8     | 10   | 3      | Last topup, in kopeyka (0.01 RUB)
 11    | 11   | 1      | Const 01 if topup ever happened
