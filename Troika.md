@@ -12,16 +12,27 @@ All numbers on the card are stored as big-endian. Record lengths are shown in bi
 
 Sector | Block | Content
 -------|-------|--------
+0      | 0     | UID/manufacturing info
+0      | 1-2   | zero-filled
+1      | 0-2   | key unknown
+2      | 0     | unknown
+2      | 1-2   | unknown, usually ff-filled
+3      | 0-2   | unknown, usually ff-filled
 4      | 0-2   | [[Podorozhnik]] (hybrid cards)
+4      | 0-2   | Ticket block (alternative magic) (non-hybrid cards)
 5      | 0-2   | [[Podorozhnik]] (hybrid cards)
-7      | 0     | Metadata (multi-ride)
-7      | 1     | Balance (multi-ride)
-7      | 2     | Balance (copy of block 1)
-7      | 3     | Block config
-8      | 0     | Metadata (e-purse)
-8      | 1     | Balance (e-purse)
-8      | 2     | Balance (copy of block 1)
-8      | 3     | Block config
+5      | 0-2   | Key unknown (non-hybrid cards)
+6      | 0-2   | unknown, usually ff-filled
+7      | 0-2   | Ticket block (multi-ride pass)
+8      | 0-2   | Ticket block (balance, e-purse)
+9      | 0-2   | Key unknown
+10     | 0-2   | [[Podorozhnik]] (hybrid cards)
+11     | 0-2   | [[Podorozhnik]] (hybrid cards)
+10-11  | 0-2   | Key unknown (non-hybrid cards)
+12-14  | 0-2   | Key unknown
+15     | 0-2   | unknown, usually ff-filled
+
+### Ticket block
 
 ### Metadata, e-purse (sector 8, block 0)
 
