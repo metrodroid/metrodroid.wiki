@@ -33,6 +33,7 @@ Sector | Block | Content
 15     | 0-2   | unknown, usually 0xff-filled
 
 Ultralight variant (paper ticket) has following layout:
+
 Page  | Content
 ------|--------
 0-3   | UID/manufacturing info
@@ -63,6 +64,36 @@ Magic | Ticket
 0xd3  | 60 rides
 
 For alternative magic so far only ticket 0x35 (empty) is known
+
+### Empty? (Layout 0x2)
+
+This was seen only on empty slots. So it's not very well understood
+
+First | Last | Length | Field description
+------|------|--------|------------------------
+0     | 55   | 56     | Preamble
+56    | 71   | 16     | Expiry date, in days since 1992-01-01
+72    | end  |        | Unknown
+
+### New paper tickets (Layout 0xA)
+
+First | Last | Length | Field description
+------|------|--------|------------------------
+0     | 55   | 56     | Preamble
+56    | 66   | 11     | Unknown
+67    | 75   | 9      | Validity start, in days since 2016-01-01
+76    | 94   | 19     | Validity length, in minutes
+95    | 95   | 1      | Unknown
+96    | 114  | 19     | Last validation, in minutes since validity start
+115   | 118  | 4      | Unknown
+119   | 125  | 7      | Last transfer, in minutes after last validation
+126   | 127  | 2      | Encoded last transports, part 1
+128   | 135  | 8      | Remaining trips
+136   | 151  | 16     | Last validator
+152   | 159  | 8      | Encoded last transports, part 1
+160   | 191  | 32     | Always zero
+192   | 223  | 32     | Hash
+224   | 383  | 128    | Copy of 64-223
 
 ### Old paper tickets (Layout 0xD)
 
