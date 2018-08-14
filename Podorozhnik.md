@@ -12,15 +12,25 @@ All numbers on the card are stored as little-endian. Record lengths are shown in
 
 Sector | Block | Content
 -------|-------|--------
+0      | 0     | Manufacturing data/UID
+0      | 1-2   | zero-filled
+1-3    | 0-2   | zero filled (non-hybrid cards)
+1-3    | 0-2   | [[Troika]] (hybrid cards)
 4      | 0     | Balance data
 4      | 1     | Balance data (copy of block 0)
 4      | 2     | Topup data
-4      | 3     | Block config
 5      | 0     | Validation data
 5      | 1     | Transport data
 5      | 2     | Transport data (copy of block 1)
-5      | 3     | Block config
-8      | 0-2   | [[Troika]] (hybrid cards)
+6-7    | 0-2   | zero filled (non-hybrid cards)
+8      | 0-2   | key unknown (non-hybrid cards)
+9      | 0-2   | unknown (non-hybrid cards)
+6-9    | 0-2   | [[Troika]] (hybrid cards)
+10-11  | 0-2   | Unknown
+12     | 0-2   | key unknown
+13-15  | 0-2   | zero filled (non-hybrid cards) 
+13-15  | 0-2   | [[Troika]] (hybrid cards)
+16-39  | 0-2   | key unknown
 
 ### Balance data (sector 4, blocks 0 and 1)
 
@@ -40,28 +50,30 @@ First | Last | Length | Field description
 2     | 4    | 3      | Last topup timestamp, in minutes after 2010-01-01
 5     | 7    | 3      | ???
 8     | 10   | 3      | Last topup, in kopeyka (0.01 RUB)
-11    | 15   | 5      | ???
+11    | 11   | 1      | ???
+12    | 15   | 4      | Hash
 
 ### Validation data (sector 5, blocks 0)
 
 First | Last | Length | Field description
 ------|------|--------|------------------------
 0     | 2    | 3      | Last spend timestamp, in minutes after 2010-01-01
-3     | 3    | 1      | ???
+3     | 3    | 1      | Last transport (1 = subway, 4 = bus)
 4     | 5    | 2      | Last validator
 6     | 9    | 4      | Last spend, in kopeyka (0.01 RUB)
-10    | 13   | 4      | Zero on all available dumps
-14    | 15   | 2      | ???
+10    | 13   | 4      | Always zero
+14    | 15   | 2      | Hash
 
 ### Transport data (sector 5, blocks 1 and 2)
 
 First | Last | Length | Field description
 ------|------|--------|------------------------
-0     | 0    | 1      | Ground trips counter
-1     | 1    | 1      | Subway trips counter
+0     | 0    | 1      | Subway trips counter
+1     | 1    | 1      | Ground trips counter
 2     | 4    | 3      | Last trip timestamp, in minutes after 2010-01-01
-5     | 9    | 5      | ???
-10    | 15   | 6      | Zero on all available dumps
+5     | 5    | 1      | Always zero
+6     | 9    | 4      | Hash
+10    | 15   | 6      | Always zero
 
 block 2 is verbatim copy of block 1
 
