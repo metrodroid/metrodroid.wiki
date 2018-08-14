@@ -79,7 +79,7 @@ First | Last | Length | Field description
 4     | 5    | 2      | Last validator
 6     | 9    | 4      | Last spend, in kopeyka (0.01 RUB)
 10    | 13   | 4      | Always zero
-14    | 15   | 2      | ???
+14    | 15   | 2      | Hash
 
 ### Transport data (sector 5, blocks 1 and 2)
 
