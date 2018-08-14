@@ -65,10 +65,10 @@ First | Last | Length | Field description
 0     | 1    | 2      | Const fc00
 2     | 4    | 3      | Last topup timestamp, in minutes after 2010-01-01
 5     | 5    | 1      | Topup agency
-6     | 7    | 2      | ???
+6     | 7    | 2      | Topup machine ID
 8     | 10   | 3      | Last topup, in kopeyka (0.01 RUB)
 11    | 11   | 1      | Const 01 if topup ever happened
-12    | 15   | 4      | ???
+12    | 15   | 4      | Hash
 
 ### Validation data (sector 5, blocks 0)
 
