@@ -22,7 +22,7 @@ Sector | Block | Content
 4      | 0-2   | Ticket block (alternative magic) (non-hybrid cards)
 5      | 0-2   | [[Podorozhnik]] (hybrid cards)
 5      | 0-2   | Key unknown (non-hybrid cards)
-6      | 0-2   | unknown, usually ff-filled
+6      | 0-2   | unknown, usually 0xff-filled
 7      | 0-2   | Ticket block (multi-ride pass)
 8      | 0-2   | Ticket block (balance, e-purse)
 9      | 0-2   | Key unknown
@@ -30,60 +30,114 @@ Sector | Block | Content
 11     | 0-2   | [[Podorozhnik]] (hybrid cards)
 10-11  | 0-2   | Key unknown (non-hybrid cards)
 12-14  | 0-2   | Key unknown
-15     | 0-2   | unknown, usually ff-filled
+15     | 0-2   | unknown, usually 0xff-filled
+
+Ultralight variant (paper ticket) has following layout:
+Page  | Content
+------|--------
+0-3   | UID/manufacturing info
+4-15  | Ticket block
+
 
 ### Ticket block
 
-### Metadata, e-purse (sector 8, block 0)
+Every ticket block starts with the same preamble:
 
 First | Last | Length | Field description
 ------|------|--------|------------------------
-0     | 19   | 20     | Some kind of magic identifier
+0     | 11   | 12     | Magic. 0x45d (main) or 0x421 (alternate)
+12    | 19   |  8     | Ticket type
 20    | 51   | 32     | Serial number
-52    | 63   | 12     | ???
-64    | 79   | 15     | Expiry date of purse, not of ticket, in days since 1992-01-01
-80    | 88   | 9      | ???
-89    | 96   | 8      | Original number of rides + 1
-97    | 112  | 16     | Validity start date of ticket, in days since 1992-01-01
-113   | 127  | 15     | ???
+52    | 55   |  4     | Layout number
 
-### Balance data, multi-ride (sector 7, block 1 and 2)
+Known ticket types are
+for main magic:
 
-First | Last | Length | Field description
-------|------|--------|-----------------------
-0     | 22   | 23     | Validity length in minutes
-23    | 39   | 17     | ???
-40    | 48   | 9      | Number of remaining trips
-49    | 65   | 16     | Last validator
-66    | 71   | 6      | ???
-72    | 87   | 16     | Last trip timestamp. In minutes before validity end.
-88    | 95   | 8      | ???
-96    | 127  | 32     | Some kind of checksum
+Magic | Ticket
+------|-------
+0x3d  | Empty
+0x9b  | Single-ride
+0x9c  | Two-ride
+0xa0  | 20 rides
+0xb1  | purse (balance)
+0xd3  | 60 rides
 
-block 2 is verbatim copy of block 1
+For alternative magic so far only ticket 0x35 (empty) is known
 
-### Metadata, e-purse (sector 8, block 0)
+### Old paper tickets (Layout 0xD)
 
 First | Last | Length | Field description
 ------|------|--------|------------------------
-0     | 19   | 20     | Constant, probably magic number
-20    | 51   | 32     | Serial number
-52    | 60   | 9      | Constant on all available dumps. Supposedly card type (normal or concession)
-61    | 76   | 16     | Expiry date, in days since 1992-01-01
-77    | 87   | 11     | Constant on all available dumps. Supposedly card type (normal or concession)
-88    | 127  | 40     | Zero on all available dumps
+0     | 55   | 56     | Preamble
+56    | 63   | 8      | Always zero
+64    | 79   | 16     | Use before, in days since 1992-01-01
+80    | 95   | 16     | Always zero
+96    | 127  | 32     | Copy of 80-95
+128   | 143  | 16     | Validity start, in minutes since 1992-01-01
+144   | 151  | 8      | Validity length, in days
+152   | 154  | 3      | Unknown
+155   | 159  | 5      | Last transfer, in 5-minutes after last validation
+160   | 161  | 2      | Encoded last transports, part 1
+162   | 165  | 4      | Unknown
+166   | 175  | 10     | Remaining trips
+176   | 191  | 16     | Last validator
+192   | 223  | 32     | Unknown
+224   | 239  | 16     | Last validation date, in days since 1992-01-01
+240   | 250  | 11     | Last validation time, in minutes after midnight
+251   | 252  | 2      | Encoded last transports, part 2
+253   | 255  | 2      | Unknown
+256   | 383  | 128    | Copy of 128-255
 
-### Balance data, e-purse (sector 8, block 1 and 2)
+### Layout 0xE
+
+This is actually a meta-layout which just specifies sublayout
 
 First | Last | Length | Field description
-------|------|--------|-----------------------
-0     | 15   | 16     | Last validator
-16    | 38   | 23     | Last validation timestamp, in minutes after 1.1.2016
-39    | 49   | 11     | Last transfer timestamp, in minutes after last validation
-50    | 59   | 10     | Apparently transport type (0x140=metro) but more dumps are needed
-60    | 81   | 22     | Card balance, in kopeyka (0.01 RUB)
-82    | 83   | 2      | Applicable rate (Edinyj or 90 minutes)
-84    | 95   | 12     | Zero on all available dumps
-96    | 127  | 32     | Some kind of checksum
+------|------|--------|------------------------
+0     | 55   | 56     | Preamble
+56    | 60   | 5      | Sublayout number
 
-block 2 is verbatim copy of block 1
+### Multiride on MFC (sector 7, layout 0xE, sublayout 0x1)
+
+First | Last | Length | Field description
+------|------|--------|------------------------
+0     | 55   | 56     | Preamble
+56    | 60   | 5      | Sublayout number = 1
+61    | 69   | 10     | Always zero
+71    | 86   | 16     | Use before, in days since 1992-01-01
+87    | 96   | 10     | Always zero
+97    | 112  | 16     | Validity start, in days since 1992-01-01
+113   | 130  | 18     | Always zero
+131   | 150  | 20     | Validity length, in minutes
+151   | 153  | 3      | Always zero
+154   | 161  | 8      | Last transfer, in minutes after last validation time
+162   | 162  | 1      | Always zero
+163   | 164  | 2      | Last transport (1=subway, 2=monorail, 3= ground transportation)
+165   | 166  | 2      | Unknown
+167   | 176  | 10     | Remaining trips
+177   | 192  | 16     | Last validator
+193   | 195  | 3      | Unknown
+196   | 215  | 20     | Last validation, in minutes before the validity end
+216   | 223  | 8      | Always zero
+224   | 255  | 32     | Hash
+256   | 383  | 128    | Copy of 128-255
+
+### E-purse/balance (sector 8, layout 0xE, sublayout 0x3)
+
+First | Last | Length | Field description
+------|------|--------|------------------------
+0     | 55   | 56     | Preamble
+56    | 60   | 5      | Sublayout number = 3
+61    | 76   | 16     | Expiry date of purse, in days since 1992-01-01
+77    | 87   | 11     | unknown, looks like always 0x2a4. May be ticket type (normal or concession)
+88    | 127  | 40     | Always zero. May be RFU
+128   | 143  | 16     | Last validator
+144   | 166  | 23     | Last validation time, in minutes after 2016-01-01
+167   | 170  | 4      | Always zero.
+171   | 177  | 7      | Last transfer, in minutes after last validation time
+178   | 187  | 10     | Encoded last transports
+188   | 209  | 22     | Balance, in kopeyka (0.01 RUB)
+210   | 211  | 2      | Fare code (1=Edinyj, 2 = 90 minutes
+212   | 223  | 12     | Always zero.
+224   | 255  | 32     | Hash
+256   | 383  | 128    | Copy of 128-255
