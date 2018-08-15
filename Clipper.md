@@ -42,6 +42,10 @@ First | Last | Length | Field description
 
 ## File `0x8`
 
+First | Last | Length | Field description
+-----:|-----:|-------:|-------------------------------------------
+1     | 4    | 4      | Serial
+
 ## File `0xe` (Trips)
 
 Trip records are 32 bytes long.
