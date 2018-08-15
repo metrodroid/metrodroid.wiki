@@ -27,7 +27,8 @@ First bit | Last bit | Length | Field description
 272       | 287      | 16     | New balance
 
 
-## main app, File `0x3`
+## main app, File `0x3` (Topups)
+Follows the same format as trips
 ## main app, File `0x4` (Balance)
 
 Each record is 48 bytes
