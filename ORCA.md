@@ -16,14 +16,6 @@ First byte | Last byte | Length | Field description
 
 ## main app, File `0x0`
 ## main app, File `0x2` (Trips)
-Each record is 48 bytes
-
-First byte | Last byte | Length | Field description
-----------:|----------:|-------:|-------------------------------------------
-41         | 42        | 2      | Card balance (cents)
-
-## main app, File `0x3`
-## main app, File `0x4` (Balance)
 
 First bit | Last bit | Length | Field description
 ---------:|---------:|-------:|-------------------------------------------
@@ -33,6 +25,16 @@ First bit | Last bit | Length | Field description
 120       | 134      | 15     | Fare
 136       | 143      | 8      | Transaction type
 272       | 287      | 16     | New balance
+
+
+## main app, File `0x3`
+## main app, File `0x4` (Balance)
+
+Each record is 48 bytes
+
+First byte | Last byte | Length | Field description
+----------:|----------:|-------:|-------------------------------------------
+41         | 42        | 2      | Card balance (cents)
 
 ## main app, File `0x6`
 ## main app, File `0x7`
