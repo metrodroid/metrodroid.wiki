@@ -1,0 +1,33 @@
+Shenzhen Tong is a system used in Shenzhen. From examining source code of other projects it seems that it's similar to some other Chinese cities, however without a sample card it's impossible to implement other cities.
+
+Older Shenzhen Tong used same technology as [[Octopus]]. New ones are ISO7816-based cards. The application is called "PAY.SZT" with ISO7816 files and few own commands
+
+# Balance command
+
+Class: 80
+Command: 5c
+P1: purse number (only 0 is valid)
+P2: 2
+
+Returns 4 bytes representing balance in big-endian with most-significant bit having unknown function (looks like it's always set).
+
+All date/times are BCD-encoded YYYYMMDD[HHMMSS].
+
+# File :8
+
+# File :9
+# File :18
+This is record-file with trip data. Every entry has following layout:
+
+Start byte | End byte | Length | Meaning
+-----------|----------|--------|---------
+0          | 1        | 2      | Transaction counter
+2          | 4        | 3      | Always zero
+5          | 8        | 4      | Fare
+9          | 9        | 1      | Agency (3 = BUS, 6 = METRO)
+10         | 11       | 2      | Always zero
+12         | 15       | 4      | Station
+16         | 22       | 7      | Timestamp
+# File :19
+
+
