@@ -38,6 +38,10 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 ## :brazil: Brazil
 * [[Bilhete Único]] (São Paulo, BR)
 
+## 🇨🇦 Canada
+* [[Opus]] (Montreal, Quebec)
+* [[Compass]] (Vancouver, British Columbia)
+
 ## :cn: China (People's Republic of)
 * [[Octopus]] (:hong_kong: Hong Kong)
 * [[Shenzhen Tong|Octopus]] (Shenzhen, Guangdong Province)
@@ -47,6 +51,10 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 
 ## :ireland: Ireland (Republic of)
 * [[Leap]]
+
+## 🇮🇩 Indonesia
+
+* [[Kartu Multi-Trip]] (Jakarta, Indonesia)
 
 ## :jp: Japan
 * [[IC (including Hayakaken, ICOCA, Kitaca, manaca, nimoka, PASMO, SUGOCA, Suica and TOICA)|IC (Japan)]]
@@ -64,6 +72,7 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 * [[Travelcard|Travelcard (Wellington)]] (Greater Wellington)
 
 ## :ru: Russia
+* [[Ekarta]] (Ekaterinburg)
 * [[Podorozhnik]] (Saint Petersburg)
 * [[Troika]] (Moscow)
 
