@@ -12,6 +12,7 @@ P2: 2
 Returns 4 bytes representing balance in big-endian with most-significant bit having unknown function (looks like it's always set).
 
 All date/times are BCD-encoded YYYYMMDD[HHMMSS].
+Files :8, :9 and :19 don;t appear to provide any additional info compared to file :18
 
 # File :8
 
