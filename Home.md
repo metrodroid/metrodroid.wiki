@@ -44,7 +44,7 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 
 ## :cn: China (People's Republic of)
 * [[Octopus]] (:hong_kong: Hong Kong)
-* [[Shenzhen Tong|Octopus]] (Shenzhen, Guangdong Province)
+* [[Shenzhen Tong]] (Shenzhen, Guangdong Province)
 
 ## :finland: Finland
 * [[HSL]] (Helsinki)
