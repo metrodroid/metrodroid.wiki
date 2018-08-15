@@ -52,6 +52,9 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 ## :ireland: Ireland (Republic of)
 * [[Leap]]
 
+## 🇮🇱 Israel
+* [[Rav-Kav]]
+
 ## 🇮🇩 Indonesia
 
 * [[Kartu Multi-Trip]] (Jakarta, Indonesia)
