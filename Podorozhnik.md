@@ -50,6 +50,8 @@ Sector | Block | Content
 
 ### Balance data (sector 4, blocks 0 and 1)
 
+This block is MIFARE value block storing card balance
+
 First | Last | Length | Field description
 ------|------|--------|------------------------
 0     | 3    | 4      | Card balance, in kopeyka (0.01 RUB)
@@ -59,7 +61,7 @@ First | Last | Length | Field description
 
 block 1 is verbatim copy of block 0
 
-### Topup data (sector 4, blocks 2)
+### Topup data (sector 4, block 2)
 First | Last | Length | Field description
 ------|------|--------|------------------------
 0     | 1    | 2      | Const fc00
