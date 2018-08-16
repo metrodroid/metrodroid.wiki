@@ -22,31 +22,58 @@ Number of digits | Value
 
 ## Block layout
 
+For pure card:
+
 Sector | Block | Content
 -------|-------|--------
 0      | 0     | Manufacturing data/UID
 0      | 1-2   | zero-filled
-1-3    | 0-2   | zero filled (non-hybrid cards)
-1-3    | 0-2   | [[Troika]] (hybrid cards)
-4      | 0     | Balance data
-4      | 1     | Balance data (copy of block 0)
+1-3    | 0-2   | zero filled
+4      | 0     | Balance data (valueblock)
+4      | 1     | Balance data (valueblock copy of block 0)
 4      | 2     | Topup data
 5      | 0     | Validation data
 5      | 1     | Transport data
 5      | 2     | Transport data (copy of block 1)
-6-7    | 0-2   | zero filled (non-hybrid cards)
-8      | 0-2   | key unknown (non-hybrid cards)
-9      | 0-1   | const (non-hybrid cards)
-9      | 2     | trip counters (non-hybrid cards)
-6-9    | 0-2   | [[Troika]] (hybrid cards)
+6-7    | 0-2   | zero filled
+8      | 0-2   | key unknown
+9      | 0-2   | trip counters valueblock
 10     | 0     | const
 10     | 1     | unknown
 10     | 2     | zero filled
-11     | 0-2   | const
+11     | 0-1   | empty valueblock
+11     | 2     | zero-filled
 12     | 0-2   | key unknown
-13-15  | 0-2   | zero filled (non-hybrid cards) 
-13-15  | 0-2   | [[Troika]] (hybrid cards)
+13-15  | 0-2   | zero filled
 16-39  | 0-2   | key unknown
+
+For card combined with [[Troika]]
+
+Sector | Block | Content
+-------|-------|--------
+0      | 0     | Manufacturing data/UID
+0      | 1-2   | zero-filled
+1-3    | 0-2   | [[Troika]]
+4      | 0     | Balance data (valueblock)
+4      | 1     | Balance data (valueblock copy of block 0)
+4      | 2     | Topup data
+5      | 0     | Validation data
+5      | 1     | Transport data
+5      | 2     | Transport data (copy of block 1)
+6-9    | 0-2   | [[Troika]]
+10     | 0     | const
+10     | 1     | unknown
+10     | 2     | zero filled
+11     | 0-1   | empty valueblock
+11     | 2     | zero-filled
+12     | 0-2   | unknown
+13-15  | 0-2   | [[Troika]]
+16-29  | 0-2   | key unknown
+30     | 0-2   | unknown
+31     | 0-2   | Trip counter valueblock
+32-33  | 0-2   | key unknown
+34-35  | 0-2   | [[Troika]]
+36-39  | 0-2   | key unknown
 
 ### Balance data (sector 4, blocks 0 and 1)
 
@@ -96,7 +123,7 @@ First | Last | Length | Field description
 
 block 2 is verbatim copy of block 1
 
-### Trip counters (9.2)
+### Trip counters Value blocks (9.0-9.2 [pure] 31.0-31.2 [hybrid])
 
 Doesn't give any data other than already available in 5.1 and 5.2
 This block is not available on hybrid cards
