@@ -14,15 +14,15 @@ Sector | Block | Content
 -------|-------|--------
 0      | 0     | UID/manufacturing info
 0      | 1-2   | zero-filled
-1      | 0-2   | key unknown
+1      | 0-2   | zero-filled
 2      | 0     | unknown
-2      | 1-2   | unknown, usually ff-filled
-3      | 0-2   | unknown, usually ff-filled
+2      | 1-2   | 0xff-filled
+3      | 0-2   | 0xff-filled
 4      | 0-2   | [[Podorozhnik]] (hybrid cards)
 4      | 0-2   | Ticket block (alternative magic) (non-hybrid cards)
 5      | 0-2   | [[Podorozhnik]] (hybrid cards)
 5      | 0-2   | Key unknown (non-hybrid cards)
-6      | 0-2   | unknown, usually 0xff-filled
+6      | 0-2   | 0xff-filled
 7      | 0-2   | Ticket block (multi-ride pass)
 8      | 0-2   | Ticket block (balance, e-purse)
 9      | 0-2   | Key unknown
@@ -30,7 +30,7 @@ Sector | Block | Content
 11     | 0-2   | [[Podorozhnik]] (hybrid cards)
 10-11  | 0-2   | Key unknown (non-hybrid cards)
 12-14  | 0-2   | Key unknown
-15     | 0-2   | unknown, usually 0xff-filled
+15     | 0-2   | 0xff-filled
 
 Ultralight variant (paper ticket) has following layout:
 
