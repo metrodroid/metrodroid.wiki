@@ -34,7 +34,7 @@ Sector | Block | Content
 16-29  | 0-2   | Key unknown (hybrid cards)
 30-31  | 0-2   | [[Podorozhnik]] (hybrid cards)
 32-33  | all   | Key unknown (hybrid cards)
-34-35  | all   | [[Podorozhnik]] (hybrid cards)
+34-35  | all   | zero-filled (hybrid cards)
 36-39  | all   | Key unknown (hybrid cards)
 
 
