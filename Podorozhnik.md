@@ -36,7 +36,7 @@ Sector | Block | Content
 5      | 1     | Transport data
 5      | 2     | Transport data (copy of block 1)
 6-7    | 0-2   | zero filled
-8      | 0-2   | key unknown
+8      | 0-2   | unknown
 9      | 0-2   | trip counters valueblock
 10     | 0     | const
 10     | 1     | unknown
@@ -44,8 +44,9 @@ Sector | Block | Content
 11     | 0-1   | empty valueblock
 11     | 2     | zero-filled
 12     | 0-2   | key unknown
-13-15  | 0-2   | zero filled
-16-39  | 0-2   | key unknown
+13-24  | 0-2   | zero filled
+25-29  | 0-2   | key unknown
+30-39  | 0-2   | zero filled
 
 For card combined with [[Troika]]
 
