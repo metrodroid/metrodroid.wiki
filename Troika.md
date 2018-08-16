@@ -29,7 +29,8 @@ Sector | Block | Content
 10     | 0-2   | [[Podorozhnik]] (hybrid cards)
 11     | 0-2   | [[Podorozhnik]] (hybrid cards)
 10-11  | 0-2   | Key unknown (non-hybrid cards)
-12-14  | 0-2   | Key unknown
+12     | 0-2   | Zero-filled
+14     | 0-2   | Key unknown
 15     | 0-2   | 0xff-filled
 
 Ultralight variant (paper ticket) has following layout:
