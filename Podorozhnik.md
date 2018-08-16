@@ -43,8 +43,7 @@ Sector | Block | Content
 10     | 2     | zero filled
 11     | 0-1   | empty valueblock
 11     | 2     | zero-filled
-12     | 0-2   | key unknown
-13-24  | 0-2   | zero filled
+11-24  | 0-2   | zero filled
 25-29  | 0-2   | key unknown
 30-39  | 0-2   | zero filled
 
