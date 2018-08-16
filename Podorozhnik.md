@@ -100,11 +100,12 @@ block 2 is verbatim copy of block 1
 
 Doesn't give any data other than already available in 5.1 and 5.2
 This block is not available on hybrid cards
+This is a Mifare value block
 
 First | Last | Length | Field description
 ------|------|--------|------------------------
 0     | 2    | 3      | Subway trips counter
-3     | 3    | 1      | const 68
+3     | 3    | 1      | Month/Year
 4     | 7    | 4      | not of 0-3
 8     | 11   | 4      | copy of 0-3
 12    | 15   | 4      | Const 00ff00ff
