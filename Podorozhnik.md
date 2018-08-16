@@ -123,16 +123,18 @@ First | Last | Length | Field description
 
 block 2 is verbatim copy of block 1
 
-### Trip counters Value blocks (9.0-9.2 [pure] 31.0-31.2 [hybrid])
+### Trip counters Value blocks (sector 9 [pure] or 31 [hybrid])
 
 Doesn't give any data other than already available in 5.1 and 5.2
-This block is not available on hybrid cards
+This sector is relocated to 31 in hybrid cards
 This is a Mifare value block
+
+Block 2:
 
 First | Last | Length | Field description
 ------|------|--------|------------------------
 0     | 2    | 3      | Subway trips counter
-3     | 3    | 1      | Month/Year
+3     | 3    | 1      | Month/Year in months since January 2018
 4     | 7    | 4      | not of 0-3
 8     | 11   | 4      | copy of 0-3
 12    | 15   | 4      | Const 00ff00ff
