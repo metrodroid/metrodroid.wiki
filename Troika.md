@@ -26,12 +26,19 @@ Sector | Block | Content
 7      | 0-2   | Ticket block (multi-ride pass)
 8      | 0-2   | Ticket block (balance, e-purse)
 9      | 0-2   | Key unknown
-10     | 0-2   | [[Podorozhnik]] (hybrid cards)
-11     | 0-2   | [[Podorozhnik]] (hybrid cards)
+10-12  | 0-2   | [[Podorozhnik]] (hybrid cards)
 10-12  | 0-2   | Key unknown (non-hybrid cards)
 13     | 0-2   | Zero-filled
 14     | 0-2   | Key unknown
 15     | 0-2   | 0xff-filled
+16-29  | 0-2   | Key unknown (hybrid cards)
+30-31  | 0-2   | [[Podorozhnik]] (hybrid cards)
+32-33  | all   | Key unknown (hybrid cards)
+34-35  | all   | [[Podorozhnik]] (hybrid cards)
+36-39  | all   | Key unknown (hybrid cards)
+
+
+Pure cards have 16 sectors. Hybrid ones have 40 sectors
 
 Ultralight variant (paper ticket) has following layout:
 
