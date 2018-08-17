@@ -18,27 +18,24 @@ Sector | Block | Content
 2      | 0     | unknown
 2      | 1-2   | 0xff-filled
 3      | 0-2   | 0xff-filled
-4      | 0-2   | [[Podorozhnik]] (hybrid cards)
-4      | 0-2   | Ticket block (alternative magic) (non-hybrid cards)
-5      | 0-2   | [[Podorozhnik]] (hybrid cards)
-5      | 0-2   | Key unknown (non-hybrid cards)
+4      | 0-2   | Ticket block (alternative magic)
+5      | 0-2   | Key unknown
 6      | 0-2   | 0xff-filled
 7      | 0-2   | Ticket block (multi-ride pass)
 8      | 0-2   | Ticket block (balance, e-purse)
-9      | 0-2   | Key unknown
-10-12  | 0-2   | [[Podorozhnik]] (hybrid cards)
-10-12  | 0-2   | Key unknown (non-hybrid cards)
+9-12   | 0-2   | Key unknown
 13     | 0-2   | Zero-filled
 14     | 0-2   | Key unknown
 15     | 0-2   | 0xff-filled
-16-29  | 0-2   | Key unknown (hybrid cards)
-30-31  | 0-2   | [[Podorozhnik]] (hybrid cards)
-32-33  | all   | Key unknown (hybrid cards)
-34-35  | all   | zero-filled (hybrid cards)
-36-39  | all   | Key unknown (hybrid cards)
 
+For card combined with [[Podorozhnik]] there are following changes:
 
-Pure cards have 16 sectors. Hybrid ones have 40 sectors
+* 40 sectors instead of 16
+* Sectors 1-3,6-9,13-15 stay unchanged
+* Sectors 4-5, 10-12 are used for Podorozhnik, same way as normal [[Podorozhnik]]
+* [[Podorozhnik]] sectors 8 and 9 are relocated to sectors 30 and 31 respectively
+* Keys for sectors 16-29, 32-33 and 36-39 are unknown
+* Sectors 34-35 are additional sectors for Troika and look zero-filled
 
 Ultralight variant (paper ticket) has following layout:
 
