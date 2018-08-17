@@ -141,7 +141,7 @@ First | Last | Length | Field description
 56    | 60   | 5      | Sublayout number = 1
 61    | 69   | 10     | Always zero
 71    | 86   | 16     | Use before, in days since 1992-01-01
-87    | 96   | 10     | Always zero
+87    | 96   | 10     | Always 0x13d
 97    | 112  | 16     | Validity start, in days since 1992-01-01
 113   | 130  | 18     | Always zero
 131   | 150  | 20     | Validity length, in minutes
@@ -152,7 +152,7 @@ First | Last | Length | Field description
 165   | 166  | 2      | Unknown
 167   | 176  | 10     | Remaining trips
 177   | 192  | 16     | Last validator
-193   | 195  | 3      | Unknown
+193   | 195  | 3      | Always zero
 196   | 215  | 20     | Last validation, in minutes before the validity end
 216   | 223  | 8      | Always zero
 224   | 255  | 32     | Hash
