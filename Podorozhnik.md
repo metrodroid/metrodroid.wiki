@@ -22,20 +22,21 @@ Number of digits | Value
 
 ## Block layout
 
+Terminology: filler sector is sector filled with zeros and key being ffffffffffff, supposedly those are unused
 For pure card:
 
 Sector | Block | Content
 -------|-------|--------
 0      | 0     | Manufacturing data/UID
 0      | 1-2   | zero-filled
-1-3    | 0-2   | zero filled
+1-3    | 0-2   | filler
 4      | 0     | Balance data (valueblock)
 4      | 1     | Balance data (valueblock copy of block 0)
 4      | 2     | Topup data
 5      | 0     | Validation data
 5      | 1     | Transport data
 5      | 2     | Transport data (copy of block 1)
-6-7    | 0-2   | zero filled
+6-7    | 0-2   | filler
 8      | 0-2   | unknown
 9      | 0-2   | trip counters valueblock
 10     | 0     | const
@@ -43,37 +44,19 @@ Sector | Block | Content
 10     | 2     | zero filled
 11     | 0-1   | empty valueblock
 11     | 2     | zero-filled
-11-24  | 0-2   | zero filled
+12     | 0-2   | zero-filled
+13-15  | 0-2   | filler
+16-24  | 0-2   | zero filled
 25-29  | 0-2   | key unknown
 30-39  | 0-2   | zero filled
 
-For card combined with [[Troika]]
+For card combined with [[Troika]] there are following changes:
 
-Sector | Block | Content
--------|-------|--------
-0      | 0     | Manufacturing data/UID
-0      | 1-2   | zero-filled
-1-3    | 0-2   | [[Troika]]
-4      | 0     | Balance data (valueblock)
-4      | 1     | Balance data (valueblock copy of block 0)
-4      | 2     | Topup data
-5      | 0     | Validation data
-5      | 1     | Transport data
-5      | 2     | Transport data (copy of block 1)
-6-9    | 0-2   | [[Troika]]
-10     | 0     | const
-10     | 1     | unknown
-10     | 2     | zero filled
-11     | 0-1   | empty valueblock
-11     | 2     | zero-filled
-12     | 0-2   | unknown
-13-15  | 0-2   | [[Troika]]
-16-29  | 0-2   | key unknown
-30     | 0-2   | unknown
-31     | 0-2   | Trip counter valueblock
-32-33  | 0-2   | key unknown
-34-35  | 0-2   | [[Troika]]
-36-39  | 0-2   | key unknown
+* Sectors 1-3,6-9,13-15 are used for Troika, same way as normal [[Troika]]
+* Sectors 4-5`,10-12 stay the same
+* Sectors 8 and 9 are relocated to sectors 30 and 31 respectively
+* Keys for sectors 16-24, 32-33 and 36-39 are unknown
+* Sectors 34-35 are additional sectors for [[Troika]]
 
 ### Balance data (sector 4, blocks 0 and 1)
 
