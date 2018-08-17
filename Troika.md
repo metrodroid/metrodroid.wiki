@@ -78,19 +78,19 @@ First | Last | Length | Field description
 ------|------|--------|------------------------
 0     | 55   | 56     | Preamble
 56    | 71   | 16     | Expiry date, in days since 1992-01-01
-72    | end  |        | Unknown
+72    | end  |        | Always zero
 
 ### New paper tickets (Layout 0xA)
 
 First | Last | Length | Field description
 ------|------|--------|------------------------
 0     | 55   | 56     | Preamble
-56    | 66   | 11     | Unknown
+56    | 66   | 11     | Always zero
 67    | 75   | 9      | Validity start, in days since 2016-01-01
 76    | 94   | 19     | Validity length, in minutes
-95    | 95   | 1      | Unknown
+95    | 95   | 1      | Always zero
 96    | 114  | 19     | Last validation, in minutes since validity start
-115   | 118  | 4      | Unknown
+115   | 118  | 4      | Always zero
 119   | 125  | 7      | Last transfer, in minutes after last validation
 126   | 127  | 2      | Encoded last transports, part 1
 128   | 135  | 8      | Remaining trips
@@ -111,17 +111,17 @@ First | Last | Length | Field description
 96    | 127  | 32     | Copy of 80-95
 128   | 143  | 16     | Validity start, in minutes since 1992-01-01
 144   | 151  | 8      | Validity length, in days
-152   | 154  | 3      | Unknown
+152   | 154  | 3      | Always zero
 155   | 159  | 5      | Last transfer, in 5-minutes after last validation
 160   | 161  | 2      | Encoded last transports, part 1
-162   | 165  | 4      | Unknown
+162   | 165  | 4      | Always zero
 166   | 175  | 10     | Remaining trips
 176   | 191  | 16     | Last validator
-192   | 223  | 32     | Unknown
+192   | 223  | 32     | Hash
 224   | 239  | 16     | Last validation date, in days since 1992-01-01
 240   | 250  | 11     | Last validation time, in minutes after midnight
 251   | 252  | 2      | Encoded last transports, part 2
-253   | 255  | 2      | Unknown
+253   | 255  | 3      | Always zero
 256   | 383  | 128    | Copy of 128-255
 
 ### Layout 0xE
