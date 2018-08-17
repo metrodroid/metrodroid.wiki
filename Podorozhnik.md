@@ -55,7 +55,7 @@ For card combined with [[Troika]] there are following changes:
 * Sectors 1-3,6-9,13-15 are used for Troika, same way as normal [[Troika]]
 * Sectors 4-5`,10-12 stay the same
 * Sectors 8 and 9 are relocated to sectors 30 and 31 respectively
-* Keys for sectors 16-24, 32-33 and 36-39 are unknown
+* Keys for sectors 16-29, 32-33 and 36-39 are unknown
 * Sectors 34-35 are additional sectors for [[Troika]]
 
 ### Balance data (sector 4, blocks 0 and 1)
