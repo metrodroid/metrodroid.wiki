@@ -17,6 +17,10 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 
 ## General systems
 
+* [[Calypso]], an ISO 7816-based smartcard standard used by [[Mobib]], [[Opus]] and others.
+
+  Cards come in many different designs, but typically also have a contact interface.  May also have a mag-stripe.
+
 * [[Cubic Nextfare MFC]], used by [[Go card|Go (SEQ)]], [[Transit Access Pass]] and others.
 
   Agencies that use this have a 16 digit serial number printed or engraved on the card starting with "0160".
