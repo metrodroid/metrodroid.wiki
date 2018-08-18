@@ -21,6 +21,10 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 
   Agencies that use this have a 16 digit serial number printed or engraved on the card starting with "0160".
 
+* [[Cubic Nextfare MFU]], used by [[Compass]] (Vancouver), [[Ventra]] (Chicago) and others.
+
+  Agencies that use this have a 20 digit serial number printed on the ticket, starting with "0001".
+
 * [[ERG MFC]], used by [[Manly Fast Ferry]], [[Metrocard (Christchurch)]] and others.
 
   Agencies that use these cards typically have ERG branding on ticket validators. [[Clipper]] has some ERG ticket validators in use, but is a different system.
@@ -38,7 +42,7 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 ## :brazil: Brazil
 * [[Bilhete Único]] (São Paulo, BR)
 
-## 🇨🇦 Canada
+## :canada: Canada
 * [[Opus]] (Montreal, Quebec)
 * [[Compass]] (Vancouver, British Columbia)
 
@@ -52,11 +56,10 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 ## :ireland: Ireland (Republic of)
 * [[Leap]]
 
-## 🇮🇱 Israel
+## :israel:  Israel
 * [[Rav-Kav]]
 
-## 🇮🇩 Indonesia
-
+## :indonesia: Indonesia
 * [[Kartu Multi-Trip]] (Jakarta, Indonesia)
 
 ## :jp: Japan
@@ -86,8 +89,7 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 ## :kr: South Korea
 * [[T-Money]] (national system)
 
-## :es:  Spain
-
+## :es: Spain
 * [[Public_Transport_Card]] (Madrid)
 
 ## :tr: Turkey
