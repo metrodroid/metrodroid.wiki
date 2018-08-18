@@ -1,0 +1,26 @@
+**Cubic Nextfare** is a ticketing platform.  This document describes the format used by systems on MIFARE Ultralight, which are **exclusively used for single-use tickets**.
+
+Cubic Nextfare has multiple versions.  The most common (and oldest) is [MIFARE Classic|Cubic Nextfare MFC].
+
+All numbers on the card are stored as little-endian.
+
+## Identifying a Cubic installation
+
+### On the card itself
+
+* Card serial numbers start with "0001", and have 20 digits. (eg: `0001 1234 5678 9012 3456`)
+* The card is made of paper or cardboard.
+* The [card magic identifier](#card-magic-identifier) on the card.
+
+> **Note:** These only apply to Nextfare on MIFARE Ultralight. Other systems use different numbering.
+
+### Infrastructure
+
+[[Cubic use the same infrastructure as other Nextfare deployments|Cubic-Nextfare-MFC#infrastructure]].
+
+## Deployments (cities)
+
+* [[Compass]] (Vancouver, BC, CA)
+* Ventra (Chicago, IL, US)
+
+> **Note:** Single-use [[Opal]] (Sydney) cards use a different system.
