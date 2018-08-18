@@ -1,6 +1,6 @@
 **Cubic Nextfare** is a ticketing platform.  This document describes the format used by systems on MIFARE Ultralight, which are **exclusively used for single-use tickets**.
 
-Cubic Nextfare has multiple versions.  The most common (and oldest) is [MIFARE Classic|Cubic Nextfare MFC].
+Cubic Nextfare has multiple versions.  The most common (and oldest) is [[MIFARE Classic|Cubic Nextfare MFC]].
 
 All numbers on the card are stored as little-endian.
 
