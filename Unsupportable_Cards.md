@@ -7,6 +7,7 @@ Until we have a reliable way to crack DESFire or agency agrees to allow reading,
 * Oyster, London
 * Madrid Red Card
 * Compass multi-trip, Vancouver
+* Prague OpenCard/Litacka
 
 # Encrypted cards
 
