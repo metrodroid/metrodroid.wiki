@@ -4,8 +4,8 @@
 
 * Adds support for [[Podorozhnik]] and [[Troika]] :ru:
 * Adds support for new FeliCa-based [[Kartu Multi Trip]] cards :indonesia: 
-* Adds support for new ISO7816-based Shenzhen Tong cards :cn: 
-* Adds support for Opus and Ultralight-based Compass cards :canada:
+* Adds support for new ISO7816-based [[Shenzhen Tong]] cards :cn: 
+* Adds support for [[Opus]] and Ultralight-based [[Compass]] cards :canada:
 * Adds support for reading raw data from [[Calypso]] compatible cards (Does not yet support interpreting this data)
 * [Multi-purse cards now display all purse balances on the balance screen](https://github.com/micolous/metrodroid/pull/59) (for hybrid [[Podorozhnik]]/[[Troika]] and [[Hu Tong Xing|Octopus]] cards)
 * [[Clipper]]: [Fixes a crash-bug](https://github.com/micolous/metrodroid/pull/49).
