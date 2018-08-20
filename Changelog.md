@@ -6,18 +6,20 @@
 * Adds support for new FeliCa-based [[Kartu Multi Trip]] cards :indonesia: 
 * Adds support for new ISO7816-based [[Shenzhen Tong]] cards :cn: 
 * Adds support for [[Opus]] and Ultralight-based [[Compass]] cards :canada:
-* Adds support for reading raw data from [[Calypso]] compatible cards (Does not yet support interpreting this data)
+* Adds support for [[Rav-Kav]] :israel:
+* Adds support for [[T-Money]] :kr: 
 * [Multi-purse cards now display all purse balances on the balance screen](https://github.com/micolous/metrodroid/pull/59) (for hybrid [[Podorozhnik]]/[[Troika]] and [[Hu Tong Xing|Octopus]] cards)
-* [[Clipper]]: [Fixes a crash-bug](https://github.com/micolous/metrodroid/pull/49).
+* [[Clipper]]: [Fixes a crash-bug](https://github.com/micolous/metrodroid/pull/49), and adds some new station IDs.
 * [New supported card list design based on Farebot](https://github.com/micolous/metrodroid/pull/57).
 * Single cards can now be saved to a file on Android 4.4+ from the Advanced Card Info screen.
 * [Storage permissions are no longer requested on Android 4.4+](https://github.com/micolous/metrodroid/pull/50)
 * [Card serial numbers are shown as a subtitle](https://github.com/micolous/metrodroid/pull/56)
+* MIFARE Classic, Ultralight: Empty cards are now handled.
 
 
 Backend / API changes:
 
-* Adds support for reading ISO 7816 cards.
+* Adds support for reading ISO 7816 cards and from the [[Calypso]] application.
 * [Improves support for MIFARE Ultralight cards](https://github.com/micolous/metrodroid/pull/47), adds support for NTAG213, NTAG215, NTAG216.
 * CEPAS, HSL, [Orca](https://github.com/micolous/metrodroid/pull/60): Date and time handling clean-ups.
 * `CompatTrip`, `Refill` and `RefillTrip` have been removed.
