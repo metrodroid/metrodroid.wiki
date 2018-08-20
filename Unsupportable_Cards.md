@@ -8,7 +8,8 @@ Until we have a reliable way to crack DESFire or agency agrees to allow reading,
 * Madrid Red Card
 * Compass multi-trip, Vancouver
 * Prague OpenCard/Litacka
-* NY/NJ PATH SmartLink 
+* NY/NJ PATH SmartLink
+* Thailand Rabbitcard 
 
 # Encrypted cards
 
