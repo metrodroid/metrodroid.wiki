@@ -16,3 +16,4 @@ Following cards look like containing just a high-entropy blob:
 
 * Single-trip MRT cards
 * Single-trip Ekarta
+* Pittsburgh's "PortAuthority Connectix" 
