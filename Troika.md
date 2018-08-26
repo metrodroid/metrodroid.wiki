@@ -19,13 +19,11 @@ Sector | Block | Content
 2      | 1-2   | 0xff-filled
 3      | 0-2   | 0xff-filled
 4      | 0-2   | Ticket block (alternative magic)
-5      | 0-2   | Key unknown
+5      | 0-2   | Zero-filled
 6      | 0-2   | 0xff-filled
 7      | 0-2   | Ticket block (multi-ride pass)
 8      | 0-2   | Ticket block (balance, e-purse)
-9-12   | 0-2   | Key unknown
-13     | 0-2   | Zero-filled
-14     | 0-2   | Key unknown
+9-14   | 0-2   | Zero-filled
 15     | 0-2   | 0xff-filled
 
 For card combined with [[Podorozhnik]] there are following changes:
