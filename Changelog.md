@@ -14,7 +14,7 @@
 * Single cards can now be saved to a file on Android 4.4+ from the Advanced Card Info screen.
 * [Storage permissions are no longer requested on Android 4.4+](https://github.com/micolous/metrodroid/pull/50)
 * [Card serial numbers are shown as a subtitle](https://github.com/micolous/metrodroid/pull/56)
-* MIFARE Classic, Ultralight: Empty cards are now handled.
+* MIFARE Ultralight: Empty cards are now handled.
 
 
 Backend / API changes:
