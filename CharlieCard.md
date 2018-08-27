@@ -36,6 +36,27 @@ These sections are the same on every card:
 * Sector 0, Block 1: `4E 0F 04 10 04 10 04 10 04 10 04 10 04 10 04 10`
 * Sector 1, Block 0: `04 10 23 45 66 77 00 00 00 00 00 00 00 00 00 00`
 
+## Balance sector
+
+Block 0:
+
+Start | End | Len | Meaning                      |
+------|-----|-----|------------------------------|
+0     | 0   | 1   | Const                        |
+1     | 3   | 3   | Timestamp                    |
+4     | 9   | 6   | ????                         |
+10    | 11  | 2   | Transaction counter          |
+12    | 13  | 2   | ????                         |
+14    | 15  | 2   | Checksum                     |
+
+Block 0:
+
+Start | End | Len | Meaning                      |
+------|-----|-----|------------------------------|
+0     | 4   | 5   | ????                         |
+5     | 6   | 2   | Blance, in cents             |
+
+
 ## Transaction log block
 
 Warning: pure speculation
@@ -52,7 +73,7 @@ Start | End | Len | Meaning               |
 ------|-----|-----|-----------------------|
 0     | 2   | 3   | Timestamp             |
 3     | 4   | 2   | Location              |
-5     | 6   | 2   | Agency/Transaction type |
+5     | 6   | 2   | Fare, in cents        |
 
 
 ## Sector 8, block 0
