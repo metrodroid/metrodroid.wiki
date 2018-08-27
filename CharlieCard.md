@@ -22,7 +22,7 @@ Sector | Block | Contents             |
 1      | 2     | Unknown. Mostly zero |
 2-3    | 0-2   | Similar sectors. Sectors 2 and 3 look like alternating sectors for something. Presumably balance |
 4-5    | 0-2   | Unknown. Mostly zero |
-6-7    | 0-2   | Looks like transaction log, 1 entry per block
+6-7    | 0-2   | Looks like transaction log, 2 entries per block 7 bytes each and 2 bytes of checksum
 8      | 0     | Secondary serial     |
 8      | 1-2   | ff-filled            |
 9-15   | 0-2   | ff-filled            |
