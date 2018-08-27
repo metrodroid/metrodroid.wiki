@@ -49,12 +49,22 @@ Start | End | Len | Meaning                      |
 12    | 13  | 2   | ????                         |
 14    | 15  | 2   | Checksum                     |
 
-Block 0:
+Block 1:
 
 Start | End | Len | Meaning                      |
 ------|-----|-----|------------------------------|
-0     | 4   | 5   | ????                         |
+0     | 2   | 3   | Expiry date                  |
+3     | 4   | 2   | ????                         |
 5     | 6   | 2   | Blance, in cents             |
+12    | 13  | 2   | ????                         |
+14    | 15  | 2   | Checksum                     |
+
+Block 2:
+
+Start | End | Len | Meaning                      |
+------|-----|-----|------------------------------|
+0     | 13  | 14  | ????                         |
+14    | 15  | 2   | Checksum                     |
 
 
 ## Transaction log block
