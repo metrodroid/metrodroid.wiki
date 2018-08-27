@@ -72,7 +72,7 @@ Log entry layout:
 Start | End | Len | Meaning               |
 ------|-----|-----|-----------------------|
 0     | 2   | 3   | Timestamp             |
-3     | 4   | 2   | Location              |
+3     | 4   | 2   | Location, low 3 bits = transaction type              |
 5     | 6   | 2   | Fare, in cents        |
 
 
