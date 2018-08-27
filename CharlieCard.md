@@ -4,9 +4,28 @@
 
 ## Serial number
 
-Serial number is printed on the card, in the form: `X-YYYYYYYYYY`.
+Serial number is printed on the card, in the form: `5-YYYYYYYYYY`.
 
 The `YYYYYYYYYY` section is the MIFARE UID, in big endian.
+
+Secondary serial number (printed in small) is of form `LZZZZZZZZZZ` where `ZZZZZZZZZZ` is stored in sector 8 bytes 0-3, big endian
+
+## Block layout
+
+Sector | Block | Contents             |
+-------|-------|----------------------|
+0      | 0     | Manufacturer data    |
+0      | 1     | Magic                |
+0      | 2     | Zero-filled          |
+1      | 0     | Magic                |
+1      | 1     | Unknown. Mostly zero |
+1      | 2     | Unknown. Mostly zero |
+2-3    | 0-2   | Similar sectors. Sectors 2 and 3 look like alternating sectors for something. Presumably balance |
+4-5    | 0-2   | Unknown. Mostly zero |
+6-7    | 0-2   | Looks like transaction log, 1 entry per block
+8      | 0     | Secondary serial     |
+8      | 1-2   | ff-filled            |
+9-15   | 0-2   | ff-filled            |
 
 ## Identifying magic
 
@@ -14,6 +33,13 @@ These sections are the same on every card:
 
 * Sector 0, Block 1: `4E 0F 04 10 04 10 04 10 04 10 04 10 04 10 04 10`
 * Sector 1, Block 0: `04 10 23 45 66 77 00 00 00 00 00 00 00 00 00 00`
+
+## Sector 8, block 0
+
+Start | End | Len | Meaning                      |
+------|-----|-----|------------------------------|
+0     | 3   | 4   | Secondary serial, big-endian |
+4     | 15  | 12  | ff-filled                    |
 
 ## Keys
 
