@@ -12,6 +12,8 @@ Secondary serial number (printed in small) is of form `LZZZZZZZZZZ` where `ZZZZZ
 
 ## Block layout
 
+Warning: pure speculation
+
 Sector | Block | Contents             |
 -------|-------|----------------------|
 0      | 0     | Manufacturer data    |
@@ -21,8 +23,8 @@ Sector | Block | Contents             |
 1      | 1     | Unknown. Mostly zero |
 1      | 2     | Unknown. Mostly zero |
 2-3    | 0-2   | Similar sectors. Sectors 2 and 3 look like alternating sectors for something. Presumably balance |
-4-5    | 0-2   | Unknown. Mostly zero |
-6-7    | 0-2   | Looks like transaction log, 2 entries per block. 7 bytes each and 2 bytes of checksum
+4-5    | 0-2   | Unknown. Mostly zero. Doesn't seem to change |
+6-7    | 0-2   | Transaction log      |
 8      | 0     | Secondary serial     |
 8      | 1-2   | ff-filled            |
 9-15   | 0-2   | ff-filled            |
@@ -33,6 +35,25 @@ These sections are the same on every card:
 
 * Sector 0, Block 1: `4E 0F 04 10 04 10 04 10 04 10 04 10 04 10 04 10`
 * Sector 1, Block 0: `04 10 23 45 66 77 00 00 00 00 00 00 00 00 00 00`
+
+## Transaction log block
+
+Warning: pure speculation
+
+Start | End | Len | Meaning                      |
+------|-----|-----|------------------------------|
+0     | 6   | 7   | Log entry 1                  |
+7     | 13  | 7   | Log entry 2                  |
+14    | 15  | 2   | Checksum                     |
+
+Log entry layout:
+
+Start | End | Len | Meaning               |
+------|-----|-----|-----------------------|
+0     | 2   | 3   | Timestamp             |
+3     | 4   | 2   | Location              |
+5     | 6   | 2   | Agency/Transaction type |
+
 
 ## Sector 8, block 0
 
