@@ -22,7 +22,7 @@ Sector | Block | Contents             |
 1      | 0     | Magic                |
 1      | 1     | Unknown. Mostly zero |
 1      | 2     | Unknown. Mostly zero |
-2-3    | 0-2   | Similar sectors. Sectors 2 and 3 look like alternating sectors for something. Presumably balance |
+2-3    | 0-2   | Balance |
 4-5    | 0-2   | Unknown. Mostly zero. Doesn't seem to change |
 6-7    | 0-2   | Transaction log      |
 8      | 0     | Secondary serial     |
@@ -38,6 +38,7 @@ These sections are the same on every card:
 
 ## Balance sector
 
+Out of sectors 2 and a newer one needs to be chosen based on transaction counter or timestamp
 Block 0:
 
 Start | End | Len | Meaning                      |
