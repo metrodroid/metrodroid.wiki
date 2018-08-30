@@ -57,7 +57,7 @@ Start | End | Len | Meaning                      |
 0     | 2   | 3   | Expiry date                  |
 3     | 4   | 2   | ????                         |
 5     | 6   | 2   | Blance, in cents             |
-12    | 13  | 2   | ????                         |
+7     | 13  | 7   | ????                         |
 14    | 15  | 2   | Checksum                     |
 
 Block 2:
