@@ -68,6 +68,7 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 
 ## :jp: Japan
 * [[IC (including Hayakaken, ICOCA, Kitaca, manaca, nimoka, PASMO, SUGOCA, Suica and TOICA)|IC (Japan)]]
+* [[Edy|Edy]]
 
 ## :netherlands: Netherlands
 * [[OV-chipkaart]]
