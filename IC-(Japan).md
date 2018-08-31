@@ -44,7 +44,7 @@ Each entry is 16 bytes. The format is as follows.
 
 * 0: Terminal Type
 * 1: Processing
-* 2-3: ??
+* 2-3: ??. Looks like it's always zero
 * 4-5:  Date (first 7 bits are year, next 4 are month, remaining 5 are day)
 * 6 : Entered LineCode
 * 7 : Entered Station Order
