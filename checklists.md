@@ -3,6 +3,7 @@ Card     | Identify | Serial | Balance | Expiry  | Trips  | Refills | Subs | Sta
 ADL Metro| yes      | no     | no      | no      | no     | no      | no   | no       | none          | 
 AT Hop   | yes      | no     | no      | no      | no     | no      | no   | no       | none          |
 Bil.Unico| no       | no     | yes     | no      | no     | no      | no   | no       | none          |
+Charlie  | yes      | yes    | yes     | yes     | yes    | yes     | no   | numeric  | 2nd serial    |
 CHC metro| yes      | yes    | yes     | no      | yes    | yes     | no   | no       | tech.info     |
 Clipper  | yes      | yes    | yes     | yes     | yes    | yes     | no   | yes      | none          |
 CompassU | yes      | yes    | yes     | yes*    | yes    | yes     | yes  | yes      | Issuer, ticket type |
@@ -11,11 +12,14 @@ Edy      | yes      | yes    | yes     | no      | yes    | yes     | no   | no 
 ERG      | yes      | yes    | yes     | no      | yes    | yes     | no   | no       | tech.info     |
 EZ-Link  | yes      | yes    | yes     | no      | yes    | yes     | no   | yes      | none          |
 HSL      | yes      | yes    | yes     | no      | yes    | yes     | no   | no       | none          |
+Intercode| yes      | yes    | N/A     | yes     | yes    | yes     | yes  | partial  | plenty        |
 KMT      | yes      | yes    | yes     | no      | yes    | yes     | no   | yes      | none          |
 LAX TAP  | yes      | yes    | yes     | yes     | yes    | yes     | yes  | yes      | tech.info     |
 Leap     | yes      | yes    | yes     | yes     | yes    | yes     | no   | partial  | Issuer, Counters |
+Mobib    | yes      | yes    | N/A     | yes     | yes    | yes     | yes  | yes      | plenty        |
 Myki     | yes      | yes    | no      | no      | no     | no      | no   | no       | none          |
 Manly    | yes      | yes    | yes     | no      | yes    | yes     | no   | no       | tech.info     |
+MSP GoTo | yes      | yes    | yes     | yes     | yes    | yes     | yes  | yes      | tech.info     |
 Nextfare | yes      | yes    | yes     | yes     | yes    | yes     | yes  | ID only  | tech.info     |
 SZ Tong  | yes      | yes    | yes     | yes     | yes    | no      | no   | yes      | none          |
 Octopus  | yes      | no     | yes     | no      | no     | no      | no   | no       | none          |
