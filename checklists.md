@@ -13,6 +13,7 @@ ERG      | yes      | yes    | yes     | no      | yes    | yes     | no   | no 
 EZ-Link  | yes      | yes    | yes     | no      | yes    | yes     | no   | yes      | none          |
 HSL      | yes      | yes    | yes     | no      | yes    | yes     | no   | no       | none          |
 Intercode| yes      | yes    | N/A     | yes     | yes    | yes     | yes  | partial  | plenty        |
+IstanbulK| yes      | yes    | no      | no      | no     | no      | no   | no       | none          |
 KMT      | yes      | yes    | yes     | no      | yes    | yes     | no   | yes      | none          |
 LAX TAP  | yes      | yes    | yes     | yes     | yes    | yes     | yes  | yes      | tech.info     |
 Leap     | yes      | yes    | yes     | yes     | yes    | yes     | no   | partial  | Issuer, Counters |
