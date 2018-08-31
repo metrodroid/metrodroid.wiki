@@ -46,6 +46,9 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 ## :brazil: Brazil
 * [[Bilhete Único]] (São Paulo, BR)
 
+## 🇧🇪 Belgium
+* [[Mobib]]
+
 ## :canada: Canada
 * [[Opus]] (Montreal, Quebec)
 * [[Compass]] (Vancouver, British Columbia)
@@ -56,6 +59,10 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 
 ## :finland: Finland
 * [[HSL]] (Helsinki)
+
+## 🇫🇷 France
+
+* [[Intercode (including Navigo, Envibus and many others)|Intercode]]
 
 ## :ireland: Ireland (Republic of)
 * [[Leap]]
