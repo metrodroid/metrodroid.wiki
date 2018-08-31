@@ -32,7 +32,7 @@ Metrodroid and many other projects refer to all of these as "Suica", but there a
 
 * [IC cards: Japan National Tourism Oragnization](https://www.jnto.go.jp/eng/arrange/transportation/ic_card.html) (English)
 
-## Detail
+## History blocks
 
 This page was translated from Japanese. The original version is at http://sourceforge.jp/projects/felicalib/wiki/suica
 
@@ -114,6 +114,20 @@ Processing values are as follows
 * 203: Admission Goods and Cash (Purchase admission and goods with part cash)
 * 132: Payment (Third party payment)
 * 133: Payment (Third party admission payment)
+
+## Taps log
+
+This is in service code 108f. Typically 3 entries.
+
+byte 0, nibble 0: 2 = tap off, 0xa=tap on
+byte 0, nibble 1: unknown 
+byte 1: unknown. looks like zero 
+bytes 2,3: station (line/order)
+byte 4: 0x20=tap off, 0x10=tap on
+byte 5: unknown
+bytes 6,7: date
+bytes 8,9: time, in BCD as HHMM
+bytes 10,11: fare on tap off, zero on tap on
 
 ## Station Code/Store Code
 
