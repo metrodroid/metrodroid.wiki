@@ -105,6 +105,7 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 * [[Public_Transport_Card]] (Madrid)
 
 ## :tr: Turkey
+* [[IstanbulKart]] (Istanbul, Turkey)
 * [[EsKart]] (Eskişehir, Turkey)
 
 ## :gb: United Kingdom
