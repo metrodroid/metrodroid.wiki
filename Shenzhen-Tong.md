@@ -20,6 +20,7 @@ Note: "always" means that no available dump has different value. We understand t
 
 It has following BER-TLV:
 
+```
 6f32
    8407 "PAY.SZT"
    a527
@@ -32,6 +33,7 @@ It has following BER-TLV:
           4 bytes validity start
           4 bytes expiry
           4 bytes unknown
+```
 
 # File :8
 
