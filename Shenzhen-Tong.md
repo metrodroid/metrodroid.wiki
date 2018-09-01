@@ -14,9 +14,17 @@ Returns 4 bytes representing balance in big-endian with most-significant bit hav
 All date/times are BCD-encoded YYYYMMDD[HHMMSS].
 Files :8, :9 and :19 don;t appear to provide any additional info compared to file :18
 
+Note: "always" means that no available dump has different value. We understand that most likely it has some unknown purpose
+
 # File :8
 
 # File :9
+Start byte | End byte | Length | Meaning
+-----------|----------|--------|---------
+0          | 0        | 1      | Transaction counter
+1          | 1        | 1      | Always 0x1e
+2          | 15       | 14     | Always zero
+
 # File :18
 This is record-file with trip data. Every entry has following layout:
 
