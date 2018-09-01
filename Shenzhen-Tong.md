@@ -16,9 +16,27 @@ Files :8, :9 and :19 don;t appear to provide any additional info compared to fil
 
 Note: "always" means that no available dump has different value. We understand that most likely it has some unknown purpose
 
+# App FCI (AppData)
+
+It has following BER-TLV:
+
+6f32
+   8407 "PAY.SZT"
+   a527
+     9f 08 01
+        02
+     9f 0c 20
+        info 32 bytes. Following layout:
+          16 bytes unknown
+          4 bytes serial
+          4 bytes validity start
+          4 bytes expiry
+          4 bytes unknown
+
 # File :8
 
 Entry 1
+
 Start byte | End byte | Length | Meaning
 -----------|----------|--------|---------
 0          | 0        | 1      | Entry number (2 or 3)
@@ -28,6 +46,7 @@ Start byte | End byte | Length | Meaning
 16         | 31       | 16     | Always zero
 
 Entry 2 and 3
+
 Start byte | End byte | Length | Meaning
 -----------|----------|--------|---------
 0          | 0        | 1      | Entry number (2 or 3)
@@ -35,6 +54,7 @@ Start byte | End byte | Length | Meaning
 2          | 31       | 30     | Always zero
 
 # File :9
+
 Start byte | End byte | Length | Meaning
 -----------|----------|--------|---------
 0          | 0        | 1      | Entry number
@@ -56,6 +76,7 @@ Start byte | End byte | Length | Meaning
 # File :19
 
 Entry 1
+
 Start byte | End byte | Length | Meaning
 -----------|----------|--------|---------
 0          | 0        | 1      | Entry number (1)
@@ -68,6 +89,7 @@ Start byte | End byte | Length | Meaning
 27         | 31       | 5      | Always zero
 
 Entry 2
+
 Start byte | End byte | Length | Meaning
 -----------|----------|--------|---------
 0          | 0        | 1      | Entry number (2)
@@ -75,6 +97,7 @@ Start byte | End byte | Length | Meaning
 2          | 31       | 30     | Always zero
 
 Entry 3
+
 Start byte | End byte | Length | Meaning
 -----------|----------|--------|---------
 0          | 0        | 1      | Entry number (3)
