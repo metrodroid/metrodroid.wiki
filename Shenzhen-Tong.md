@@ -39,4 +39,15 @@ Start byte | End byte | Length | Meaning
 16         | 22       | 7      | Timestamp
 # File :19
 
+Start byte | End byte | Length | Meaning
+-----------|----------|--------|---------
+0          | 0        | 1      | Entry number
+1          | 1        | 1      | Always 0x1e
+2          | 4        | 3      | Looks const
+5          | 8        | 4      | Date of last trip
+9          | 15       | 7      | ASCII number. Looks const
+16         | 19       | 4      | Looks const
+20         | 26       | 7      | Last trip timestamp
+27         | 31       | 5      | Always zero
 
+entries 2 and 3 share first 2 bytes but are otherwise zero-filled
