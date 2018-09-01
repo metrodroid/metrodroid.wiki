@@ -18,12 +18,28 @@ Note: "always" means that no available dump has different value. We understand t
 
 # File :8
 
+Entry 1
+Start byte | End byte | Length | Meaning
+-----------|----------|--------|---------
+0          | 0        | 1      | Entry number (2 or 3)
+1          | 1        | 1      | Entry size without header (0x1e)
+2          | 3        | 2      | Always zero
+4          | 15       | 12     | ?????
+16         | 31       | 16     | Always zero
+
+Entry 2 and 3
+Start byte | End byte | Length | Meaning
+-----------|----------|--------|---------
+0          | 0        | 1      | Entry number (2 or 3)
+1          | 1        | 1      | Entry size without header (0x1e)
+2          | 31       | 30     | Always zero
+
 # File :9
 Start byte | End byte | Length | Meaning
 -----------|----------|--------|---------
-0          | 0        | 1      | Transaction counter
-1          | 1        | 1      | Always 0x1e
-2          | 15       | 14     | Always zero
+0          | 0        | 1      | Entry number
+1          | 1        | 1      | Entry size without header (0x1e)
+2          | 31       | 30     | Always zero
 
 # File :18
 This is record-file with trip data. Every entry has following layout:
@@ -39,15 +55,30 @@ Start byte | End byte | Length | Meaning
 16         | 22       | 7      | Timestamp
 # File :19
 
+Entry 1
 Start byte | End byte | Length | Meaning
 -----------|----------|--------|---------
-0          | 0        | 1      | Entry number
-1          | 1        | 1      | Always 0x1e
+0          | 0        | 1      | Entry number (1)
+1          | 1        | 1      | Entry size without header (0x1e)
 2          | 4        | 3      | Looks const
 5          | 8        | 4      | Date of last trip
 9          | 15       | 7      | ASCII number. Looks const
 16         | 19       | 4      | Looks const
 20         | 26       | 7      | Last trip timestamp
 27         | 31       | 5      | Always zero
+
+Entry 2
+Start byte | End byte | Length | Meaning
+-----------|----------|--------|---------
+0          | 0        | 1      | Entry number (2)
+1          | 1        | 1      | Entry size without header (0x1e)
+2          | 31       | 30     | Always zero
+
+Entry 3
+Start byte | End byte | Length | Meaning
+-----------|----------|--------|---------
+0          | 0        | 1      | Entry number (3)
+1          | 1        | 1      | Entry size without header (0x3e)
+2          | 63       | 62     | Always zero
 
 entries 2 and 3 share first 2 bytes but are otherwise zero-filled
