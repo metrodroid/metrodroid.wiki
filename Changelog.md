@@ -14,8 +14,10 @@
 * Single cards can now be saved to a file on Android 4.4+ from the Advanced Card Info screen.
 * [Storage permissions are no longer requested on Android 4.4+](https://github.com/micolous/metrodroid/pull/50)
 * [Card serial numbers are shown as a subtitle](https://github.com/micolous/metrodroid/pull/56)
+* [Saving files to Google Drive no longer results in empty files](https://github.com/micolous/metrodroid/pull/155)
+* Suica: [Fix a crash when opening the map](https://github.com/micolous/metrodroid/pull/154)
+* EZ-Link: [Various fixes](https://github.com/micolous/metrodroid/pull/152), station list updates
 * MIFARE Ultralight: Empty cards are now handled.
-
 
 Backend / API changes:
 
