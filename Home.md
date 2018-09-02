@@ -46,7 +46,7 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 ## :brazil: Brazil
 * [[Bilhete Único]] (São Paulo, BR)
 
-## 🇧🇪 Belgium
+## :belgium:  Belgium
 * [[Mobib]]
 
 ## :canada: Canada
@@ -60,7 +60,7 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 ## :finland: Finland
 * [[HSL]] (Helsinki)
 
-## 🇫🇷 France
+## :fr: France
 
 * [[Intercode (including Navigo, Envibus and many others)|Intercode]]
 
