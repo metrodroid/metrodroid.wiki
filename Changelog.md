@@ -7,7 +7,8 @@
 * Adds support for new ISO7816-based [[Shenzhen Tong]] cards :cn: 
 * Adds support for [[Opus]] and Ultralight-based [[Compass]] cards :canada:
 * Adds support for [[Rav-Kav]] :israel:
-* Adds support for [[T-Money]] :kr: 
+* Adds support for [[T-Money]] :kr:
+* Adds Indonesian and Russian translations.
 * [Multi-purse cards now display all purse balances on the balance screen](https://github.com/micolous/metrodroid/pull/59) (for hybrid [[Podorozhnik]]/[[Troika]] and [[Hu Tong Xing|Octopus]] cards)
 * [[Clipper]]: [Fixes a crash-bug](https://github.com/micolous/metrodroid/pull/49), and adds some new station IDs.
 * [New supported card list design based on Farebot](https://github.com/micolous/metrodroid/pull/57).
