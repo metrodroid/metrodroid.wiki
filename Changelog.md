@@ -1,6 +1,6 @@
 ## 2.9.35 ##
 
-**Currently in development**
+**25% Production rollout in Google Play Store**, **100% Beta rollout in Google Play Store**
 
 * Adds support for [[Podorozhnik]] and [[Troika]] :ru:
 * Adds support for new FeliCa-based [[Kartu Multi Trip]] cards :indonesia: 
@@ -32,8 +32,6 @@ Backend / API changes:
 * [Sharing card data now uses the correct MIME type.](https://github.com/micolous/metrodroid/pull/52)
 
 ## 2.9.34 ##
-
-**Full rollout in Google Play Store**
 
 * Timezone support added for most cards. You can now optionally display the time of your trip in your local timezone.
 * [[Clipper]]: Fix issue where travel times were incorrect by 2.5 minutes.
