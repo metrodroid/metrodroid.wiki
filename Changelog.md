@@ -6,7 +6,7 @@
 
 ## 2.9.35 ##
 
-**25% Production rollout in Google Play Store**, **100% Beta rollout in Google Play Store**
+**100% Production rollout in Google Play Store**, **100% Beta rollout in Google Play Store**
 
 * Adds support for [[Podorozhnik]] and [[Troika]] :ru:
 * Adds support for new FeliCa-based [[Kartu Multi Trip]] cards :indonesia: 
