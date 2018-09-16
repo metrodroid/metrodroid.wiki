@@ -2,6 +2,63 @@ Bilhete Único is the public transit smartcard system in use in São Paulo, Braz
 
 This card is supported in all versions of Metrodroid.
 
+# Layout
+
+Card layout (excluding trailers)
+
+|Sector | Block | Contents
+|-------|-------|----------
+| 0     | 0     | Manufacturer block
+| 0     | 1-2   | Zero-filled
+| 1     | 0-2   | Zero-filled
+| 2     | 0-2   | Constant per card. Block 1 and 2 are identical
+| 3-4   | 0-2   | Last trip sectors. Sectors 3 and 4 are normally identical
+| 5     | 0     | Const per card
+| 5     | 1-2   | Value blocks with addr 0x15, value = 0
+| 6     | 0-2   | Copy of sector 5
+| 7     | 0     | Const per card
+| 7     | 1-2   | Value blocks with addr 0x19, value = ??
+| 8     | 0     | ??
+| 8     | 1     | Value block with current money and addr 0x1d
+| 8     | 2     | Value block with previous money and addr 0x1d
+| 9     | 0-1   | Zero-filled
+| 9     | 2     | ??
+| 10-end| *     | Zero-filled
+
+## Trip sectors
+
+Block 0. In bits. All is BE.
+
+|Start| End   | Length | Meaning             |
+|-----|-------|--------|---------------------|
+| 0   | 48    | 47     | ???                 |
+| 48  | 61    | 14     | Transaction counter |
+| 62  | 63    | 2      | ???                 |
+| 64  | 127   | 64     | Hash                |
+
+Block 1. In bits. All is BE.
+
+|Start| End   | Length | Meaning                               |
+|-----|-------|--------|---------------------------------------|
+| 0   | 75    | 76     | ???                                   |
+| 76  | 89    | 14     | Day. In days since 2001-1-1           |
+| 90  | 100   | 11     | Time. In minutes since local midnight |
+| 101 | 103   | 2      | ???. 0 or 2. Const per card           |
+| 104 | 111   | 8      | Zero                                  |
+| 112 | 127   | 16     | ???
+
+Block 1. In bits. All is BE.
+
+|Start| End   | Length | Meaning                                         |
+|-----|-------|--------|-------------------------------------------------|
+| 0   | 1     | 2      | Zero                                            |
+| 2   | 15    | 14     | First tap day. In days since 2001-1-1           |
+| 16  | 26    | 11     | First tap time. In minutes since local midnight |
+| 27  | 35    | 9      | ??. 0x15, 0x115, 0x12f or 0x123                 |
+| 36  | 111   | 76     | Zero                                            |
+| 112 | 127   | 16     | ???
+
+
 **As of Metrodroid 2.9.30, this reader is _disabled by default_.**  This is because there is no identifying "magic" on the card, and very little is known about the content of the card.  It must be explicitly enabled in the [[MIFARE Classic Fallback Reader]] setting.
 
 
