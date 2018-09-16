@@ -42,10 +42,12 @@ Block 1. In bits. All is BE.
 
 |Start| End   | Length | Meaning                               |
 |-----|-------|--------|---------------------------------------|
-| 0   | 75    | 76     | ???                                   |
+| 0   | 35    | 36     | ???. Most bits are zero               |
+| 36  | 51    | 16     | Fare                                  |
+| 52  | 75    | 24     | Zero                                  |
 | 76  | 89    | 14     | Day. In days since 2001-1-1           |
 | 90  | 100   | 11     | Time. In minutes since local midnight |
-| 101 | 103   | 2      | ???. 0 or 2. Const per card           |
+| 101 | 103   | 2      | ???. 0 or 2                           |
 | 104 | 111   | 8      | Zero                                  |
 | 112 | 127   | 16     | ???
 
@@ -67,10 +69,10 @@ Block 2. In bits. All is BE.
 | 0   | 1     | 2      | Zero                                            |
 | 2   | 15    | 14     | Day. In days since 2001-1-1                     |
 | 16  | 27    | 12     | Zero                                            |
-| 28  | 28    | 1      | Const per card                                  |
-| 29  | 46    | 21     | Const 0x3e8=1000                                |
-| 48  | 61    | 14     | Transaction counter                             |
-| 62  | 63    | 2      | Zero                                            |
+| 28  | 28    | 1      | ??                                              |
+| 29  | 39    | 11     | Refill amount                                   |
+| 44  | 57    | 14     | Transaction counter                             |
+| 58  | 63    | 6      | Zero                                            |
 | 64  | 127   | 64     | Hash                                            |
 
 # Sector 9
