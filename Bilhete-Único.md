@@ -47,7 +47,7 @@ Block 1. In bits. All is BE.
 | 104 | 111   | 8      | Zero                                  |
 | 112 | 127   | 16     | ???
 
-Block 1. In bits. All is BE.
+Block 2. In bits. All is BE.
 
 |Start| End   | Length | Meaning                                         |
 |-----|-------|--------|-------------------------------------------------|
@@ -56,7 +56,18 @@ Block 1. In bits. All is BE.
 | 16  | 26    | 11     | First tap time. In minutes since local midnight |
 | 27  | 35    | 9      | ??. 0x15, 0x115, 0x12f or 0x123                 |
 | 36  | 111   | 76     | Zero                                            |
-| 112 | 127   | 16     | ???
+| 112 | 127   | 16     | CRC-16
+
+# Sector 9
+
+Blocks 0 and 1 are zero-filled
+Block 2. In bits. All is BE.
+
+|Start| End   | Length | Meaning                                         |
+|-----|-------|--------|-------------------------------------------------|
+| 0   | 19    | 20     | ????                                            |
+| 20  | 111   | 92     | Zero                                            |
+| 112 | 127   | 16     | CRC-16
 
 
 **As of Metrodroid 2.9.30, this reader is _disabled by default_.**  This is because there is no identifying "magic" on the card, and very little is known about the content of the card.  It must be explicitly enabled in the [[MIFARE Classic Fallback Reader]] setting.
