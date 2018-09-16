@@ -18,7 +18,7 @@ Card layout (excluding trailers)
 | 6     | 0-2   | Copy of sector 5
 | 7     | 0     | Const per card
 | 7     | 1-2   | Value blocks with addr 0x19, value = ??
-| 8     | 0     | ??
+| 8     | 0     | Last refill block
 | 8     | 1     | Value block with current money and addr 0x1d
 | 8     | 2     | Value block with previous money and addr 0x1d
 | 9     | 0-1   | Zero-filled
@@ -57,6 +57,18 @@ Block 2. In bits. All is BE.
 | 27  | 35    | 9      | ??. 0x15, 0x115, 0x12f or 0x123                 |
 | 36  | 111   | 76     | Zero                                            |
 | 112 | 127   | 16     | CRC-16
+
+# Refill block (Sector 8, block 0)
+
+|Start| End   | Length | Meaning                                         |
+|-----|-------|--------|-------------------------------------------------|
+| 0   | 1     | 2      | Zero                                            |
+| 2   | 15    | 14     | Day. In days since 2001-1-1                     |
+| 16  | 26    | 11     | Time. Usually zero (unknown)                    |
+| 27  | 47    | 21     | ??                                              |
+| 48  | 61    | 14     | Transaction counter                             |
+| 62  | 63    | 2      | Zero                                            |
+| 64  | 127   | 64     | Hash                                            |
 
 # Sector 9
 
