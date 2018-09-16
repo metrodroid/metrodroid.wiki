@@ -32,8 +32,8 @@ Block 0. In bits. All is BE.
 |Start| End   | Length | Meaning                        |
 |-----|-------|--------|--------------------------------|
 | 0   | 7     | 8      | Transport. b4 = bus, 78 = TRAM |
-| 8   | 27    | 20     | Location                       |
-| 20  | 47    | 20     | Location                       |
+| 8   | 27    | 20     | Location. For bus: line        |
+| 20  | 47    | 20     | Line?. For bus: const          |
 | 48  | 61    | 14     | Transaction counter            |
 | 62  | 63    | 2      | Zero                           |
 | 64  | 127   | 64     | Hash                           |
@@ -58,7 +58,7 @@ Block 2. In bits. All is BE.
 | 0   | 1     | 2      | Zero                                            |
 | 2   | 15    | 14     | First tap day. In days since 2001-1-1           |
 | 16  | 26    | 11     | First tap time. In minutes since local midnight |
-| 27  | 35    | 9      | ??. 0x15, 0x115, 0x12f or 0x123                 |
+| 27  | 35    | 9      | Line?. For bus: const 0x15                      |
 | 36  | 111   | 76     | Zero                                            |
 | 112 | 127   | 16     | CRC-16
 
