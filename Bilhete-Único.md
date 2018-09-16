@@ -29,12 +29,14 @@ Card layout (excluding trailers)
 
 Block 0. In bits. All is BE.
 
-|Start| End   | Length | Meaning             |
-|-----|-------|--------|---------------------|
-| 0   | 48    | 47     | ???                 |
-| 48  | 61    | 14     | Transaction counter |
-| 62  | 63    | 2      | ???                 |
-| 64  | 127   | 64     | Hash                |
+|Start| End   | Length | Meaning                        |
+|-----|-------|--------|--------------------------------|
+| 0   | 7     | 8      | Transport. b4 = bus, 78 = TRAM |
+| 8   | 27    | 20     | Location                       |
+| 20  | 47    | 20     | Location                       |
+| 48  | 61    | 14     | Transaction counter            |
+| 62  | 63    | 2      | Zero                           |
+| 64  | 127   | 64     | Hash                           |
 
 Block 1. In bits. All is BE.
 
