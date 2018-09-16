@@ -64,8 +64,9 @@ Block 2. In bits. All is BE.
 |-----|-------|--------|-------------------------------------------------|
 | 0   | 1     | 2      | Zero                                            |
 | 2   | 15    | 14     | Day. In days since 2001-1-1                     |
-| 16  | 26    | 11     | Time. Usually zero (unknown)                    |
-| 27  | 47    | 21     | ??                                              |
+| 16  | 27    | 12     | Zero                                            |
+| 28  | 28    | 1      | Const per card                                  |
+| 29  | 46    | 21     | Const 0x3e8=1000                                |
 | 48  | 61    | 14     | Transaction counter                             |
 | 62  | 63    | 2      | Zero                                            |
 | 64  | 127   | 64     | Hash                                            |
