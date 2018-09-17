@@ -11,7 +11,7 @@ Card layout (excluding trailers)
 | 0     | 0     | Manufacturer block
 | 0     | 1-2   | Zero-filled
 | 1     | 0-2   | Zero-filled
-| 2     | 0-2   | Constant per card. Block 1 and 2 are identical
+| 2     | 0-2   | Card identity. Blocks 1 and 2 are identical
 | 3-4   | 0-2   | Last trip sectors. Sectors 3 and 4 are normally identical
 | 5     | 0     | Const per card
 | 5     | 1-2   | Value blocks with addr 0x15, value = 0
@@ -24,6 +24,18 @@ Card layout (excluding trailers)
 | 9     | 0-1   | Zero-filled
 | 9     | 2     | ??
 | 10-end| *     | Zero-filled
+
+## Card identity
+
+Block 0. In bits. All is BE.
+
+|Start| End   | Length | Meaning                                         |
+|-----|-------|--------|-------------------------------------------------|
+| 0   | 1     | 2      | Zero                                            |
+| 2   | 15    | 14     | Day. Meaning unknown In days since 2001-1-1     |
+| 16  | 59    | 44     | Likely serial in some form                      |
+| 60  | 63    | 4      | Zero                                            |
+| 64  | 127   | 64     | Hash                                            |
 
 ## Trip sectors
 
