@@ -33,7 +33,7 @@ Block 0. In bits. All is BE.
 |-----|-------|--------|-------------------------------------------------|
 | 0   | 1     | 2      | Zero                                            |
 | 2   | 15    | 14     | Day. Meaning unknown In days since 2001-1-1     |
-| 16  | 59    | 44     | Likely serial in some form                      |
+| 16  | 59    | 44     | Serial number                       |
 | 60  | 63    | 4      | Zero                                            |
 | 64  | 127   | 64     | Hash                                            |
 
