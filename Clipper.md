@@ -38,13 +38,22 @@ First | Last | Length | Field description
 
 ## File `0x5`
 
+Probably a pointers file
+
 ## File `0x6`
+
+Probably a pointers file
 
 ## File `0x8`
 
 First | Last | Length | Field description
 -----:|-----:|-------:|-------------------------------------------
+0     | 0    | 1      | Const 0x1
 1     | 4    | 4      | Serial
+5     | 5    | 1      | Const 0x1
+6     | 7    | 2      | Zero-filled
+8     | 8    | 1      | Const 0xf (Ticket type?)
+9     | 31   | 23     | Zero-filled
 
 ## File `0xe` (Trips)
 
@@ -64,7 +73,32 @@ First | Last | Length | Field description
 22    | 23   | 2      | Exit station ID (optional)
 28    | 29   | 2      | Route ID
 
-## File `0xf`
+## File `0xf` (Validations)
+
+Validation records are 32 bytes long.
+
+Bytes 2 and 3 determine the format
+
+Format 7000:
+
+First | Last | Length | Field description
+-----:|-----:|-------:|-------------------------------------------
+0     | 1    | 2      | 2000 or 20f0
+2     | 3    | 2      | 7000
+4     | 5    | 2      | date + 1806 days = almost 5 years (some kind of expiry?), in days since 1900-01-01
+6     | 7    | 2      | ff-filled
+8     | 11   | 4      | Entry timestamp
+12    | 13   | 2      | Entry station ID
+14    | 31   | 18     | ff-filled
+
+Format 7000:
+
+First | Last | Length | Field description
+-----:|-----:|-------:|-------------------------------------------
+0     | 1    | 2      | 2000
+2     | 3    | 2      | 3000
+4     | 5    | 2      | Some date in the future, in days since 1900-01-01
+14    | 15   | 2      | Some date in the past, in days since 1900-01-01
 
 
 ## BART station assignment
