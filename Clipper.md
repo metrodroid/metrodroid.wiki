@@ -67,6 +67,7 @@ First | Last | Length | Field description
 -----:|-----:|-------:|-------------------------------------------
 2     | 3    | 2      | Transit agency
 6     | 7    | 2      | Fare (in cents)
+10    | 11   | 2      | Vehicle number
 12    | 15   | 4      | Entry timestamp
 16    | 19   | 4      | Exit timestamp (optional)
 20    | 21   | 2      | Entry station ID
