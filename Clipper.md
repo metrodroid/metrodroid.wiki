@@ -65,6 +65,7 @@ Each record has the following format:
 
 First | Last | Length | Field description
 -----:|-----:|-------:|-------------------------------------------
+1     | 1    | 1      | Transfer counter
 2     | 3    | 2      | Transit agency
 6     | 7    | 2      | Fare (in cents)
 10    | 11   | 2      | Vehicle number
