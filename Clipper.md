@@ -74,6 +74,7 @@ First | Last | Length | Field description
 20    | 21   | 2      | Entry station ID
 22    | 23   | 2      | Exit station ID (optional)
 28    | 29   | 2      | Route ID
+30    | 31   | 2      | Transport code
 
 ## File `0xf` (Validations)
 
