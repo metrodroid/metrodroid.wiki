@@ -57,6 +57,10 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 * [[Octopus]] (:hong_kong: Hong Kong)
 * [[Shenzhen Tong]] (Shenzhen, Guangdong Province)
 
+## 🇨🇿 Czechia
+
+* [[OpenCard/Litacka|Unsupportable_cards]]
+
 ## :finland: Finland
 * [[HSL]] (Helsinki)
 
@@ -97,6 +101,7 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 ## :singapore: Singapore
 * [[EZ-Link]]
 * [[NETS FlashPay]]
+* Single-trip [[MRT cards|Unsupportable_Cards]]
 
 ## :kr: South Korea
 * [[T-Money]] (national system)
@@ -104,9 +109,18 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 ## :es: Spain
 * [[Public Transport Card|Unsupportable_Cards]] (Madrid)
 
+## 🇹🇭 Thailand
+
+* [[RabbitCard|Unsupportable_Cards]]
+
 ## :tr: Turkey
 * [[IstanbulKart]] (Istanbul, Turkey)
 * [[EsKart]] (Eskişehir, Turkey)
+
+## 🇺🇦  Ukraine
+
+* [[Kyiv metro card|Kyiv_metro]]
+* [[Kharkiv metro card|Kharkiv_metro]]
 
 ## :gb: United Kingdom
 * [[ITSO]] (national system)
@@ -117,3 +131,5 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 * [[Clipper]] (San Francisco Bay Area, CA)
 * [[ORCA]] (Seattle, WA)
 * [[Transit Access Pass]] (Los Angeles, CA)
+* [[NY/NJ PATH SmartLink|Unsupportable_Cards]]
+* [[PortAuthority Connectix|Unsupportable_Cards]] (Pittsburgh)
