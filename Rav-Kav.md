@@ -1,6 +1,6 @@
-Rav-Kav is multiagency payment system used across Israel. It's based on Calypso.
+Rav-Kav is multiagency payment system used across Israel. It's based on Calypso and En1545.
 
-All timestamps are in seconds since 1997-1-1 02:00 Israel time
+All timestamps are in seconds since 1997-1-1 02:00 Israel time (1997-1-1 0:00 UTC aka En1545 epoch)
 
 # File :2000:202A
 
