@@ -17,6 +17,8 @@ Until we have a reliable way to crack DESFire or agency agrees to allow reading,
 * NY/NJ PATH SmartLink
 * Thailand Rabbitcard 
 
+While there are known DESFire attacks, the needed hardware is in hundreds to thousands of dollars.
+
 # Encrypted cards
 
 Following cards look like containing just a high-entropy blob:
