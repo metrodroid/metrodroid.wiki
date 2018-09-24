@@ -1,8 +1,8 @@
 ![(Troika card image)](https://github.com/micolous/metrodroid/raw/master/src/main/res/drawable-hdpi/troika_card.jpeg)
 
-**Troika (Тройка)** is the ticketing system used in Moscow, Russia. It uses MIFARE Classic 4K cards, and some cards also act as [[Podorozhnik]].
+**Troika (Тройка)** is the ticketing system used in Moscow, Russia. It uses MIFARE Classic 1K or 4K cards, and some cards also act as [[Podorozhnik]] or [[Strelka]].
 
-Support for this card is added in Metrodroid 2.9.35 (not yet released).
+Support for this card is added in Metrodroid 2.9.35
 
 These cards store data in sectors 7 and 8, which has a fixed key common to every card.  You will need to [[acquire this key|Cracking keys]] and install it into Metrodroid.
 
@@ -28,7 +28,7 @@ Sector | Block | Content
 
 For card combined with [[Podorozhnik]] there are following changes:
 
-* 40 sectors instead of 16
+* 40 sectors instead of 16 (MiFare 4K instead of 1K)
 * Sectors 1-3,6-9,13-15 stay unchanged
 * Sectors 4-5, 10-12 are used for Podorozhnik, same way as normal [[Podorozhnik]]
 * [[Podorozhnik]] sectors 8 and 9 are relocated to sectors 30 and 31 respectively
