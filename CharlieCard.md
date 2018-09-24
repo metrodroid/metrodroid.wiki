@@ -1,7 +1,5 @@
 **CharlieCard** is a MIFARE Classic based public transit ticketing system used by MBTA-associated agencies in Boston, MA.
 
-**Note:** This card is not supported by Metrodroid. This contains some initial research notes.
-
 ## Serial number
 
 Serial number is printed on the card, in the form: `5-YYYYYYYYYY`.
