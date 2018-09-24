@@ -7,3 +7,5 @@ Oyster has two types of card media:
 
 The newer DESFire cards have no freely readable sectors, so until there is work on breaking the authentication system on DESFire, this won't be supported in Metrodroid.
 
+See also [[Unsupportable_Cards]]
+
