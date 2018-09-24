@@ -102,7 +102,7 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 * [[T-Money]] (national system)
 
 ## :es: Spain
-* [[Public_Transport_Card]] (Madrid)
+* [[Public Transport Card|Unsupportable_Cards]] (Madrid)
 
 ## :tr: Turkey
 * [[IstanbulKart]] (Istanbul, Turkey)
