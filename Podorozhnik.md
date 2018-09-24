@@ -23,7 +23,8 @@ Number of digits | Value
 ## Block layout
 
 Terminology: filler sector is sector filled with zeros and key being ffffffffffff, supposedly those are unused
-For pure card:
+
+For standard card:
 
 Sector | Block | Content
 -------|-------|--------
