@@ -110,7 +110,9 @@ block 2 is verbatim copy of block 1
 ### Trip counters Value blocks (sector 9 [pure] or 31 [hybrid])
 
 Doesn't give any data other than already available in 5.1 and 5.2
+
 This sector is relocated to 31 in hybrid cards
+
 This is a Mifare value block
 
 Block 2:
