@@ -101,17 +101,17 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 ## :singapore: Singapore
 * [[EZ-Link]]
 * [[NETS FlashPay]]
-* Single-trip [[MRT cards|Unsupportable_Cards]]
+* Single-trip [[MRT cards|Unsupportable cards]]
 
 ## :kr: South Korea
 * [[T-Money]] (national system)
 
 ## :es: Spain
-* [[Public Transport Card|Unsupportable_Cards]] (Madrid)
+* [[Public Transport Card|Unsupportable cards]] (Madrid)
 
 ## 🇹🇭 Thailand
 
-* [[RabbitCard|Unsupportable_Cards]]
+* [[RabbitCard|Unsupportable cards]]
 
 ## :tr: Turkey
 * [[IstanbulKart]] (Istanbul, Turkey)
@@ -119,8 +119,8 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 
 ## 🇺🇦  Ukraine
 
-* [[Kyiv metro card|Kyiv_metro]]
-* [[Kharkiv metro card|Kharkiv_metro]]
+* [[Kyiv metro card|Kyiv metro card]]
+* [[Kharkiv metro card|Kharkiv metro card]]
 
 ## :gb: United Kingdom
 * [[ITSO]] (national system)
@@ -131,5 +131,5 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 * [[Clipper]] (San Francisco Bay Area, CA)
 * [[ORCA]] (Seattle, WA)
 * [[Transit Access Pass]] (Los Angeles, CA)
-* [[NY/NJ PATH SmartLink|Unsupportable_Cards]]
-* [[PortAuthority Connectix|Unsupportable_Cards]] (Pittsburgh)
+* [[NY/NJ PATH SmartLink|Unsupportable cards]]
+* [[PortAuthority Connectix|Unsupportable cards]] (Pittsburgh)
