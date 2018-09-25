@@ -67,7 +67,9 @@ First | Last | Length | Field description
 -----:|-----:|-------:|-------------------------------------------
 1     | 1    | 1      | Transfer counter
 2     | 3    | 2      | Transit agency
+4     | 2    | 2      | Something about transfers
 6     | 7    | 2      | Fare (in cents)
+8     | 9    | 2      | Pointer to validation/subscription
 10    | 11   | 2      | Vehicle number
 12    | 15   | 4      | Entry timestamp
 16    | 19   | 4      | Exit timestamp (optional)
@@ -76,7 +78,7 @@ First | Last | Length | Field description
 28    | 29   | 2      | Route ID
 30    | 31   | 2      | Transport code
 
-## File `0xf` (Validations)
+## File `0xf` (Validations and subscriptions)
 
 Validation records are 32 bytes long.
 
@@ -94,7 +96,7 @@ First | Last | Length | Field description
 12    | 13   | 2      | Entry station ID
 14    | 31   | 18     | ff-filled
 
-Format 7000:
+Format 8000:
 
 First | Last | Length | Field description
 -----:|-----:|-------:|-------------------------------------------
