@@ -37,60 +37,64 @@ These sections are the same on every card:
 ## Balance sector
 
 Out of sectors 2 and a newer one needs to be chosen based on transaction counter or timestamp
-Block 0:
+Block 0, in bits:
 
 Start | End | Len | Meaning                      |
 ------|-----|-----|------------------------------|
-0     | 0   | 1   | Const                        |
-1     | 3   | 3   | Timestamp                    |
-4     | 9   | 6   | ????                         |
-10    | 11  | 2   | Transaction counter          |
-12    | 13  | 2   | ????                         |
-14    | 15  | 2   | Checksum                     |
+0     | 7   | 8   | Const                        |
+8     | 31  | 24  | Timestamp                    |
+32    | 80  | 49  | ????                         |
+81    | 96  | 16  | Transaction counter          |
+97    | 111 | 15  | ????                         |
+112   | 127 | 16  | Checksum                     |
 
-Block 1:
+Block 1, in bits:
 
 Start | End | Len | Meaning                      |
 ------|-----|-----|------------------------------|
-0     | 2   | 3   | Expiry date                  |
-3     | 4   | 2   | ????                         |
-5     | 6   | 2   | Blance, in cents             |
-7     | 13  | 7   | ????                         |
-14    | 15  | 2   | Checksum                     |
+0     | 23  | 24  | Some date?                   |
+24    | 39  | 16  | ????                         |
+40    | 55  | 16  | Blance, in cents             |
+56    | 71  | 56  | ????                         |
+112   | 127 | 16  | Checksum                     |
 
 Block 2:
 
 Start | End | Len | Meaning                      |
 ------|-----|-----|------------------------------|
-0     | 13  | 14  | ????                         |
-14    | 15  | 2   | Checksum                     |
+0     | 111 | 112 | ????                         |
+112   | 127 | 16  | Checksum                     |
 
 
 ## Transaction log block
 
-Warning: pure speculation
+In bits:
 
 Start | End | Len | Meaning                      |
 ------|-----|-----|------------------------------|
-0     | 6   | 7   | Log entry 1                  |
-7     | 13  | 7   | Log entry 2                  |
-14    | 15  | 2   | Checksum                     |
+0     | 55  | 56  | Log entry 1                  |
+56    | 111 | 56  | Log entry 2                  |
+112   | 127 | 16  | Checksum                     |
 
 Log entry layout:
 
 Start | End | Len | Meaning               |
 ------|-----|-----|-----------------------|
-0     | 2   | 3   | Timestamp             |
-3     | 4   | 2   | Location, low 3 bits = transaction type              |
-5     | 6   | 2   | Fare, in cents        |
+0     | 23  | 24  | Timestamp             |
+24    | 36  | 13  | Location              |
+37    | 39  | 3   | Transaction type      |
+40    | 54  | 15  | Fare, in cents        |
+55    | 55  | 1   | ???                   |
 
 
 ## Sector 8, block 0
 
 Start | End | Len | Meaning                      |
 ------|-----|-----|------------------------------|
-0     | 3   | 4   | Secondary serial, big-endian |
-4     | 15  | 12  | ff-filled                    |
+0     | 31  | 32  | Secondary serial, big-endian |
+32    | 127 | 96  | ff-filled                    |
+
+This is absent on some cards
 
 ## Keys
 
