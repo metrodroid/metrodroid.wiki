@@ -41,9 +41,11 @@ Block 0, in bits:
 
 Start | End | Len | Meaning                      |
 ------|-----|-----|------------------------------|
-0     | 7   | 8   | Const                        |
-8     | 31  | 24  | Timestamp                    |
-32    | 80  | 49  | ????                         |
+0     | 7   | 8   | Const 0x11                   |
+8     | 31  | 24  | Last decrease timestamp      |
+32    | 47  | 16  | ????                         |
+48    | 71  | 24  | Validity start timestamp     |
+72    | 80  | 9   | ????                         |
 81    | 96  | 16  | Transaction counter          |
 97    | 111 | 15  | ????                         |
 112   | 127 | 16  | Checksum                     |
