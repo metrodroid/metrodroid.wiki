@@ -2,17 +2,17 @@
 
 There are three types of key files that can be imported into Metrodroid:
 
-* [_Raw_ (aka: "farebotkeys")](#raw-farebotkeys), which is supported by all versions of Metrodroid.
+* [_Raw MIFARE Classic keys_ (aka: "farebotkeys")](#raw-farebotkeys), which is supported by all versions of Metrodroid.
 
   These files have no association with a particular card. On adding the key, you are prompted to scan a card to link the keys with.
 
 * [_JSON_](#json), which is supported by Metrodroid v2.9.36 and later.
 
-  These files have an association with a particular card.
+  These files have an association with a particular card, and are imported with the "JSON key file" option.
 
 * [_Static JSON_](#static-json), which is supported by Metrodroid v2.9.36 and later.
 
-  These files are used for any card.
+  These files are used for any card, and are also imported with the "JSON key file" option.
 
 Metrodroid ships with the following keys, and will always try to authenticate with them as a fall-back:
 
