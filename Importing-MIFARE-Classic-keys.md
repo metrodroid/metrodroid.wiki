@@ -1,0 +1,108 @@
+# Importing MIFARE Classic keys
+
+There are three types of key files that can be imported into Metrodroid:
+
+* [_Raw_ (aka: "farebotkeys")](#raw-farebotkeys), which is supported by all versions of Metrodroid.
+
+  These files have no association with a particular card. On adding the key, you are prompted to scan a card to link the keys with.
+
+* [_JSON_](#json), which is supported by Metrodroid v2.9.36 and later.
+
+  These files have an association with a particular card.
+
+* [_Static JSON_](#static-json), which is supported by Metrodroid v2.9.36 and later.
+
+  These files are used for any card.
+
+Metrodroid ships with the following keys, and will always try to authenticate with them as a fall-back:
+
+* `000000000000`: All zeros, used as a default key on some cards.
+* `FFFFFFFFFFFF`: The MFC factory default key.
+* `A0A1A2A3A4A5`: Key for cards formatted according to the MIFARE Application Directory (MAD) specification
+* `D3F7D3F7D3F7`: Key for cards formatted according to the NDEF on MIFARE Classic specification
+
+## Raw (farebotkeys)
+
+This file type is supported by all versions of Metrodroid, and is inherited from Farebot.
+
+Files are simply a concatenation of each sector's 6-byte key as binary data, in the order of the sectors on the card.  The file sizes are:
+
+Card type | Number of sectors | File size
+----------|-------------------|----------
+MIFARE Classic 1K | 16 | 96 bytes
+MIFARE Classic 4K | 40 | 240 bytes
+
+**In Metrodroid v2.9.22 and later,** the keys no longer need to be in the correct order, and repeated keys may be omitted.  However, if there are 16 unique keys in use on the card, it is recommended to put them in the correct order, otherwise authentication will be significantly slower.
+
+File sizes could be as small as 6 bytes (for 1 key used on every sector), and are always a multiple of 6 bytes. The previous file sizes become a maximum file size.
+
+**In Metrodroid v2.9.33 and later,** it will always try to authenticate using both key slots, and selecting "Key A" or "Key B" only changes which key slot it tries first.
+
+Tools:
+
+* `extra/textkeys_to_farebotkeys.py`: Converts new-line separated Base16-encoded keys to "raw" binary format.
+* `extra/mfcdump_to_keys.py`: Extracts keys from a MFC / MFD dump from tools like mfoc, mfcuk or Proxmark3's `dumpdata.bin`, and outputs it in "raw" binary format.
+
+## JSON
+
+This file type is supported by Metrodroid v2.9.36 and later.  This is the internal format that Metrodroid uses to store keys.
+
+A typical key file has the following format:
+
+```js
+{
+  "KeyType": "MifareClassicStatic",
+  "TagId": "12345678",         /* 4 byte, base16 encoded UID */
+  "keys": [
+    { /* key for sector 0 */
+      "type": "KeyA",          /* or "KeyB" */
+      "key": "010203040506",   /* 6 byte, Base16 encoded string of the key for sector 0 */
+    },
+    { /* key for sector 1 */
+      "type": "KeyA",          /* or "KeyB" */
+      "key": "102030405060",   /* 6 byte, Base16 encoded string of the key for sector 1 */
+    },
+    /* ... other sectors... */
+  ]
+}
+```
+
+> **Note:** Comments have been added to this example as an aid, but JSON does not support comments and these will need to be removed.
+
+There is no requirement for every sector to be supplied, or for them to be in the correct order.  However, if you have many unique keys for each sector, it is recommended to put the keys in the correct order for speedy authentication.
+
+JSON key files have a fixed association with a particular card, and you are never prompted to associate it with a card.
+
+## Static JSON
+
+This file type is supported by Metrodroid v2.9.36 and later.
+
+A typical key file has the following format:
+
+```js
+{
+  "KeyType": "MifareClassicStatic",
+  "Description": "a human-readable label",
+  "keys": [
+    { /* sector 0 key */
+      "type": "KeyA",          /* or "KeyB" */
+      "key": "010203040506",   /* 6 byte, Base16 encoded string of the key for sector 0 */
+      "sector": 0,             /* sector this key applies to */
+    },
+    { /* other sector 0 key */
+      "type": "KeyA",          /* or "KeyB" */
+      "key": "102030405060",   /* 6 byte, Base16 encoded string of the key for sector 1 */
+      "sector": 0,             /* sector this key applies to */
+    },
+    /* ... other sectors... */
+  ]
+}
+```
+
+> **Note:** Comments have been added to this example as an aid, but JSON does not support comments and these will need to be removed.
+
+
+## See also
+
+* [[Cracking keys]]
+
