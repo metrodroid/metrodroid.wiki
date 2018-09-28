@@ -6,6 +6,7 @@ Welcome to the Metrodroid wiki (formerly known as Farebot M)!
 * [[New cards]], **read this first if you want to have support added for a new card**.
 * [[Changelog]]
 * [[Security Notes]]
+* [[Importing MIFARE Classic keys]]
 * [[Cracking keys]]
 * [[Reverse engineering]]
 
