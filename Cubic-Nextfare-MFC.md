@@ -46,12 +46,19 @@ From Page 3 of [Introducing Cubic](https://www.cubic.com/Portals/0/Publications/
 * Miami Easy Card
 * Modena, Italy
 * PATCO Freedom Card
-* PATH SmartLink
 * SmarTrip (Washington, DC, installed 1999)
 
 These all appear to have similar Value-Add machines to other Nextfare deployments.
 
-> **Note:** [[Clipper]] (San Francisco), [[Opal]] (Sydney), second-generation [[Oyster]] and Compass (Vancouver) cards are a different, DESFire-based system. Ventra uses Mastercard for cards
+> **Note:** [[Clipper]] (San Francisco), [[Opal]] (Sydney), cards are a different, DESFire-based system. Ventra uses Mastercard for cards
+
+### DESFire-based deployments
+
+Following deployments are Desfire without freely readable sectors. Presumably it's Cubic DESFire:
+
+* PATH SmartLink
+* second-generation [[Oyster]]
+* Compass (Vancouver)
 
 ## Block layout ##
 
