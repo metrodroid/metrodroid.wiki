@@ -1,4 +1,8 @@
-**Octopus** is the smart-card ticketing system in use in Hong Kong.  **Shenzhen Tong** (SZT) is a similar system used in Shenzhen, PRC.  There are also **Hu Tong Xing** cards which are dual-purpose Octopus and SZT cards.
+**Octopus** is the smart-card ticketing system in use in Hong Kong.
+
+Early **[[Shenzhen Tong]]** (SZT) cards are a similar system used in Shenzhen, PRC.  Current [[Shenzhen Tong]] cards are ISO7816 based cards, and use a different reader.
+
+There are also **Hu Tong Xing** (互通行) cards which are dual-purpose Octopus and first-generation SZT cards.
 
 Octopus cards are FeliCa cards.  They are readable by the [official Octopus App](http://www.octopus.com.hk/customer-service/checking-your-balance-and-transactions/octopus-app/en/index.html), but only with an internet connection.
 
@@ -6,7 +10,7 @@ Octopus cards are FeliCa cards.  They are readable by the [official Octopus App]
 
 All references to FeliCa Codes are little endian, and references to card data are big endian.
 
-Metrodroid supports Octopus Card since v2.9.29.
+Metrodroid supports Octopus and first-generation SZT cards since v2.9.29.
 
 ## Detecting
 
