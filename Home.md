@@ -60,7 +60,7 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 * [[Octopus]] (:hong_kong: Hong Kong)
 * [[Shenzhen Tong]] (Shenzhen, Guangdong Province)
 
-## 🇨🇿 Czechia
+## :czech_republic: Czechia
 
 * [[OpenCard/Litacka|Unsupportable_cards]]
 
@@ -112,18 +112,19 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 ## :es: Spain
 * [[Public Transport Card|Unsupportable cards]] (Madrid)
 
-## 🇹🇭 Thailand
+## :thailand: Thailand
 
 * [[RabbitCard|Unsupportable cards]]
 
 ## :tr: Turkey
+
 * [[IstanbulKart]] (Istanbul, Turkey)
 * [[EsKart]] (Eskişehir, Turkey)
 
-## 🇺🇦  Ukraine
+## :ukraine: Ukraine
 
-* [[Kyiv metro card|Kyiv metro card]]
-* [[Kharkiv metro card|Kharkiv metro card]]
+* [[Kyiv metro card]]
+* [[Kharkiv metro card]]
 
 ## :gb: United Kingdom
 * [[ITSO]] (national system)
