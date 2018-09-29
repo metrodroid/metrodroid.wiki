@@ -3,8 +3,9 @@
 **Currently in development**
 
 * Adds support for [[CharlieCard]] and [[Go-to (Minneapolis)]] :us: 
-* Adds support for reading [[IstanbulKart]] serial numbers. :tr:
-* Adds support for [[Leap]] card. :ireland: 
+* Adds support for reading [[IstanbulKart]] serial numbers :tr:
+* Adds support for [[Leap]] :ireland:
+* Adds support for reading [[Strelka]] serial numbers :ru: 
 * [[Clipper]]: Adds _VTA Light Rail_ stations.
 * [[HSL]]: Fixes reader.
 * [[Kartu Multi Trip]]: Adds many stations.
