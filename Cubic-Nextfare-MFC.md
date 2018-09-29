@@ -32,6 +32,7 @@ Cubic often uses similar infrastructure for different deployments, with minor va
 
 * [[Go card|Go (SEQ)]] (Brisbane / South East QLD, AU)
 * [[Transit Access Pass]] (Los Angeles, CA, US)
+* Minneapolis Go-To Card
 
 ### Unconfirmed, possible deployments ###
 
@@ -40,20 +41,17 @@ From Page 3 of [Introducing Cubic](https://www.cubic.com/Portals/0/Publications/
 * Charmcard (Baltimore, MA)
 * ChicagoCard
 * Compass Card (San Diego)
-* Compass Card (Vancouver)
 * Jojo (Skåne, Sweden)
 * MARTA Breeze (Atlanta)
 * Miami Easy Card
-* Minneapolis Go-To Card
 * Modena, Italy
 * PATCO Freedom Card
 * PATH SmartLink
 * SmarTrip (Washington, DC, installed 1999)
-* Ventra
 
 These all appear to have similar Value-Add machines to other Nextfare deployments.
 
-> **Note:** [[Clipper]] (San Francisco), [[Opal]] (Sydney) and second-generation [[Oyster]] cards are a different, DESFire-based system.
+> **Note:** [[Clipper]] (San Francisco), [[Opal]] (Sydney), second-generation [[Oyster]] and Compass (Vancouver) cards are a different, DESFire-based system. Ventra uses Mastercard for cards
 
 ## Block layout ##
 
