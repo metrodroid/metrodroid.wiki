@@ -39,7 +39,6 @@ Cubic often uses similar infrastructure for different deployments, with minor va
 From Page 3 of [Introducing Cubic](https://www.cubic.com/Portals/0/Publications/IntroducingCubic-NorthAmerica.pdf) (deleted), [Cubic Corporation Overview Dec 2014](https://www.cubic.com/Portals/0/Files/Investor-Relations/Cubic_CS_December_FinalC.pdf) (deleted), [Cubic Transportation Systems Overview Brochure](https://www.cubic.com/sites/default/files/Cubic_CTS_Overview_Brochure.pdf)
 
 * Charmcard (Baltimore, MA)
-* ChicagoCard
 * Compass Card (San Diego)
 * Jojo (Skåne, Sweden)
 * MARTA Breeze (Atlanta)
@@ -47,6 +46,9 @@ From Page 3 of [Introducing Cubic](https://www.cubic.com/Portals/0/Publications/
 * Modena, Italy
 * PATCO Freedom Card
 * SmarTrip (Washington, DC, installed 1999)
+
+Possible former deployments:
+* ChicagoCard (changed to Ventra)
 
 These all appear to have similar Value-Add machines to other Nextfare deployments.
 
