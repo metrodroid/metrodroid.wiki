@@ -51,7 +51,7 @@ A typical key file has the following format:
 
 ```js
 {
-  "KeyType": "MifareClassicStatic",
+  "KeyType": "MifareClassic",
   "TagId": "12345678",         /* 4 byte, base16 encoded UID */
   "keys": [
     { /* key for sector 0 */
