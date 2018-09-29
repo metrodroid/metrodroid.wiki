@@ -46,6 +46,7 @@ From Page 3 of [Introducing Cubic](https://www.cubic.com/Portals/0/Publications/
 * Modena, Italy
 * PATCO Freedom Card
 * SmarTrip (Washington, DC, installed 1999)
+* EASY Card (Florida)
 
 Possible former deployments:
 * ChicagoCard (changed to Ventra)
