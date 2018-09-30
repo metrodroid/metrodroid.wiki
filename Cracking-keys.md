@@ -154,24 +154,25 @@ You only need one of the sets of keys (either the A key or the B key) in order t
 In the `extra` folder there is a tool [textkeys_to_farebotkeys](https://github.com/micolous/metrodroid/blob/master/extra/textkeys_to_farebotkeys.py) which will take a newline separated, base16 encoded list of keys, and turn it into a farebotkeys file:
 
 ```
-$ python extra/textkeys_to_farebotkeys.py keyw.txt -o keys.farebotkeys
+$ ./extra/textkeys_to_farebotkeys.py keyw.txt -o keys.farebotkeys
 16 keys added
 ```
 
-You can also convert a card dump into a farebotkeys file with [mfcdump_keys.py](https://github.com/micolous/metrodroid/blob/master/extra/mfcdump_keys.py).  This will by default extract the "A" keys from a `mfc`/`mfd` dump file (from mfoc) and turn it into a farebotkeys file.
+You can also convert a card dump into a farebotkeys file with [mfcdump_convert.py](https://github.com/micolous/metrodroid/blob/master/extra/mfcdump_convert.py).  This will by default extract the "A" keys from a `mfc`/`mfd` dump file (from mfoc) and turn it into a farebotkeys or JSON file ([[documentation|Reverse-engineering#mfcdump_convertpy]]).
 
 ```
-$ python extra/mfcdump_keys.py mycard.mfc -o mycard.farebotkeys
+$ ./extra/mfcdump_convert.py mycard.mfc -f raw-keys -o mycard.farebotkeys
+$ ./extra/mfcdump_convert.py mycard.mfc -f json-keys -o mycard-keys.json
 ```
 
 Once this is complete, copy the file to your phone, then open it.  Metrodroid will then prompt you to scan the card the keys are for, and it will be added to your local database.  After that, you'll be able to read the card with your phone.
 
 ## Importing card dumps
 
-If you want to do some testing, or your phone doesn't support Mifare Classic, you can import the mfc dump files from mfoc with [mfcdump_to_farebotxml](https://github.com/micolous/metrodroid/blob/master/extra/mfcdump_to_farebotxml.py):
+If you want to do some testing, or your phone doesn't support Mifare Classic, you can import the mfc dump files from mfoc with [mfcdump_convert.py](https://github.com/micolous/metrodroid/blob/master/extra/mfcdump_convert.py):
 
 ```
-$ python extra/mfcdump_to_farebotxml.py mycard.mfc -o mycard.xml
+$ ./extra/mfcdump_convert.py mycard.mfc -o mycard.xml
 ```
 
 You can then copy this to your phone.  Then import it with "Scanned Cards" > "Import" > "Import from File".  This also works with Google Drive.
