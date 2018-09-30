@@ -16,8 +16,8 @@ This will generally strip off most of the metadata associated with particular bl
 
 This tool converts an `mfc`/`mfd` (raw Mifare Classic dump) from tools like mfoc or mfcuk to a number of different formats (with the command-line option `-f`):
 
-* `md35`: Metrodroid 2.9.35+ format
-* `md31`: Metrodroid 2.9.31+ format
+* `md34`: Metrodroid 2.9.34+ format (adds `keytype`)
+* `md31`: Metrodroid 2.9.31+ format (adds `key`)
 * `farebot`: Farebot / older Metrodroid format
 * `mct`: [MIFARE Classic Tool](https://github.com/ikarus23/MifareClassicTool/) format (not readable by Metrodroid)
 
