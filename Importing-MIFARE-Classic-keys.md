@@ -52,7 +52,7 @@ A typical key file has the following format:
 ```js
 {
   "KeyType": "MifareClassic",
-  "TagId": "12345678",         /* 4 byte, base16 encoded UID */
+  "TagId": "12345678",         /* 4 byte, base16 encoded UID, optional */
   "keys": [
     { /* key for sector 0 */
       "type": "KeyA",          /* or "KeyB" */
@@ -71,7 +71,7 @@ A typical key file has the following format:
 
 There is no requirement for every sector to be supplied, or for them to be in the correct order.  However, if you have many unique keys for each sector, it is recommended to put the keys in the correct order for speedy authentication.
 
-JSON key files have a fixed association with a particular card, and you are never prompted to associate it with a card.
+JSON key files _may_ have an fixed association with a particular card (`TagId`). One can override this association at import time.
 
 ## Static JSON
 
