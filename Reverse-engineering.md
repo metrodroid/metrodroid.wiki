@@ -12,11 +12,22 @@ This can then be extracted in order to browse cards as a series of files and fol
 
 This will generally strip off most of the metadata associated with particular blocks on the card.
 
-### mfcdump_to_farebotxml.py
+### mfcdump_convert.py
 
-This tool converts an `mfc`/`mfd` (raw Mifare Classic dump) from tools like mfoc or mfcuk to a Farebot card export file.
+This tool converts an `mfc`/`mfd` (raw Mifare Classic dump) from tools like mfoc or mfcuk to a number of different formats (with the command-line option `-f`):
 
-This can then be imported in Metrodroid.
+* `md35`: Metrodroid 2.9.35+ format
+* `md31`: Metrodroid 2.9.31+ format
+* `farebot`: Farebot / older Metrodroid format
+* `mct`: [MIFARE Classic Tool](https://github.com/ikarus23/MifareClassicTool/) format (not readable by Metrodroid)
+
+It can also extract keys from a dump file (also with command-line option `-f`):
+
+* `raw-keys`: [[Raw keys format|Importing MIFARE Classic keys#raw-farebotkeys]]
+* `json-keys` [[JSON keys format (2.9.36+)|Importing MIFARE Classic keys#json]]
+* `json-no-uid-keys` [[JSON keys format, without UID (2.9.36+)|Importing MIFARE Classic keys#json]]
+* `json-static-keys` [[JSON static keys format (2.9.36+)|Importing MIFARE Classic keys#static-json]]
+* `csv-keys`: CSV key format (not readable by Metrodroid)
 
 ## Deciphering the format
 ### find_in_bitfield.py
