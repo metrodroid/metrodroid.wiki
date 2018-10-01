@@ -28,12 +28,22 @@ Nice to have:
 * station codes (JY-13, H-04)
 * line colour (Yamanote = green)
 * line geometry
-* station name in romaji (different to English name)
+* station name in romaji (different to English name, eg: Tokyo Teleport vs. Tokyo)
 * station name in kana
 * additional transliterations (Korean, Chinese, Russian...)
 
 To support some of these features would require modifications to MdST.  Need to figure out a way to handle the transliterations better.
 
+## Issues with present data
+
+Incorrect readings of station names and lines:
+
+In Metrodroid, the | in Japanese | is listed incorrectly as
+-------------------|-------------|--------------------------
+Mita line | 三田 | Sanda
+Yamanote line | 山手 | Yamate
+
+etc.
 
 ## Farebot / Google Translate
 
