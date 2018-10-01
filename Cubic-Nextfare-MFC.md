@@ -31,8 +31,8 @@ Cubic often uses similar infrastructure for different deployments, with minor va
 ## Deployments (cities) ##
 
 * [[Go card|Go (SEQ)]] (Brisbane / South East QLD, AU)
-* [[Transit Access Pass]] (Los Angeles, CA, US)
-* Minneapolis Go-To Card
+* [[Go-To Card|Go-To (Minneapolis)]] (Minneapolis, MN, USA)
+* [[Transit Access Pass]] (Los Angeles, CA, USA)
 
 ### Unconfirmed, possible deployments ###
 
