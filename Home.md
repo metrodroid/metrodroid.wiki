@@ -133,6 +133,7 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 ## :us: United States
 * [[CharlieCard]] (Boston, MA)
 * [[Clipper]] (San Francisco Bay Area, CA)
+* [[Go-To Card|Go-To (Minneapolis)]] (Minneapolis, MN)
 * [[ORCA]] (Seattle, WA)
 * [[Transit Access Pass]] (Los Angeles, CA)
 * [[NY/NJ PATH SmartLink|Unsupportable cards]]
