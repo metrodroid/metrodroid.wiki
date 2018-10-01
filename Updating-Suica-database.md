@@ -28,7 +28,7 @@ Nice to have:
 * station codes (JY-13, H-04)
 * line colour (Yamanote = green)
 * line geometry
-* station name in romaji (different to English name, eg: Tokyo Teleport vs. Tokyo)
+* station name in romaji (different to English name, eg: _Tokyo Teleport station_ vs. _Tōkyō Terepōto eki_)
 * station name in kana
 * additional transliterations (Korean, Chinese, Russian...)
 
