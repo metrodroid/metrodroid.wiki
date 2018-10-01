@@ -1,3 +1,5 @@
+![CharlieCard image](https://github.com/micolous/metrodroid/raw/master/src/main/res/drawable-hdpi/charlie_card.jpeg)
+
 **CharlieCard** is a MIFARE Classic based public transit ticketing system used by MBTA-associated agencies in Boston, MA.
 
 ## Serial number
