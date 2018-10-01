@@ -99,6 +99,7 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 ## :ru: Russia
 * [[Ekarta]] (Ekaterinburg)
 * [[Podorozhnik]] (Saint Petersburg)
+* [[Strelka]] (Moscow)
 * [[Troika]] (Moscow)
 
 ## :singapore: Singapore
