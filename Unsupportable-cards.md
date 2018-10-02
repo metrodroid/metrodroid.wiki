@@ -1,4 +1,4 @@
-Following cards can't be support for various reasons
+Following cards can't be support for various reasons. This is not definitive as somebody might come up with novel approach to support them.
 
 # Fully-locked Mifare Plus SL3
 
@@ -25,5 +25,6 @@ While there are known DESFire attacks, the needed hardware is in hundreds to tho
 
 Following cards look like containing just a high-entropy blob:
 
-* Single-trip MRT cards
 * Pittsburgh's "PortAuthority Connectix" 
+
+Note: it may turn out that the encryption is weak or even just an obfuscation and can be decrypted. But more dumps with detailed annotations are needed to figure it out.
