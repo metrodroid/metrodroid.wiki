@@ -45,3 +45,4 @@ For following cards only very limited info is shown:
 * IstanbulKart: everything other than serial is locked
 * Myki: everything other than serial is locked
 * Strelka: more research is needed
+* Trimet Hop Fastpass
