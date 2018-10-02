@@ -1,4 +1,4 @@
-Following cards can't be support for various reasons. This is not definitive as somebody might come up with novel approach to support them.
+Following cards can't be supported for various reasons. This is not definitive as somebody might come up with novel approach to support them.
 
 # Fully-locked Mifare Plus SL3
 
