@@ -137,5 +137,6 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 * [[Go-To Card|Go-To (Minneapolis)]] (Minneapolis, MN)
 * [[ORCA]] (Seattle, WA)
 * [[Transit Access Pass]] (Los Angeles, CA)
+* [[Trimet Hop Fastpass|TrimetHopFastPass]] (Portland, Oregon)
 * [[NY/NJ PATH SmartLink|Unsupportable cards]]
 * [[PortAuthority Connectix|Unsupportable cards]] (Pittsburgh)
