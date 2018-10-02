@@ -3,6 +3,7 @@ Welcome to the Metrodroid wiki (formerly known as Farebot M)!
 # Project information
 
 * [[Project Status]], an ephemeral page talking about what things are being worked on and what is their status.
+* [[checklists]] list currently supported features per card.
 * [[New cards]], **read this first if you want to have support added for a new card**.
 * [[Changelog]]
 * [[Security Notes]]
