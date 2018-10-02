@@ -1,6 +1,6 @@
 # Reasonably well supported cards
 
-Card     | Identify | Serial | Balance | Expiry  | Trips  | Refills | Subs | Stations | Other Info    |
+Card     | Identify | Serial | Balance | Expiry  | Trips  | Refills | Subscriptions | Stations | Other Info    |
 ---------|----------|--------|---------|---------|--------|---------|------|----------|---------------|
 Bilhete Unico| yes      | yes    | yes     | no      | yes    | yes     | no   | no       | none          |
 CharlieCard  | yes      | yes    | yes     | yes     | yes    | yes     | no   | numeric  | 2nd serial    |
