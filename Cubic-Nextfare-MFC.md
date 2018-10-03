@@ -49,6 +49,7 @@ From Page 3 of [Introducing Cubic](https://www.cubic.com/Portals/0/Publications/
 * EASY Card (Florida)
 
 Possible former deployments:
+* first-generation Oyster (replaced with 2nd generation)
 * ChicagoCard (changed to Ventra)
 
 These all appear to have similar Value-Add machines to other Nextfare deployments.
