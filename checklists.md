@@ -16,7 +16,7 @@ Intercode   | yes      | yes    | N/A     | yes     | yes    | yes     | yes  | 
 KMT         | yes      | yes    | yes     | no      | yes    | yes     | no   | yes      | none          |
 LAX TAP     | yes      | yes    | yes     | yes     | yes    | yes     | yes  | yes      | tech.info     |
 Leap        | yes      | yes    | yes     | yes     | yes    | yes     | no   | partial  | Issuer, Counters |
-Lisboa Viva | yes     | yes    | yes     | yes*    | yes    | no      | yes  | yes      | plenty        |
+Lisboa Viva | yes     | yes    | yes     | yes     | yes    | no      | yes  | yes      | plenty        |
 Mobib       | yes      | yes    | N/A     | yes     | yes    | yes     | yes  | yes      | plenty        |
 Manly       | yes      | yes    | yes     | no      | yes    | yes     | no   | no       | tech.info     |
 Minneapolis/StPaul GoTo | yes      | yes    | yes     | yes     | yes    | yes     | yes  | yes      | tech.info     |
@@ -24,12 +24,12 @@ Nextfare    | yes      | yes    | yes     | yes     | yes    | yes     | yes  | 
 Shenzhen Tong  | yes      | yes    | yes     | yes     | yes    | no      | no   | yes      | none          |
 Octopus     | yes      | no     | yes     | no      | no     | no      | no   | no       | none          |
 Opal        | yes      | yes    | yes     | no      | yes*   | no      | no   | no       | counters, tech.info
-Opus        | yes      | yes    | N/A     | yes*    | yes    | no      | yes  | lines    | plenty        |
+Opus        | yes      | yes    | N/A     | yes     | yes    | yes     | yes  | lines    | plenty        |
 Orca        | yes      | yes    | yes     | no      | yes    | yes     | no   | yes      | none          |
 OVChipkaart | yes      | no     | yes     | yes     | yes    | yes     | yes  | yes      | a lot         |
 Podorozhnik | yes      | yes    | yes     | no      | yes    | yes     | no   | yes      | counters      |
 Rav-Kav     | yes      | yes    | yes     | no      | yes    | yes     | no   | lines    | plenty        |
-RicaricaMi  | yes      | yes    | N/A     | yes*    | yes    | no      | yes  | yes      | plenty        |
+RicaricaMi  | yes      | yes    | N/A     | yes     | yes    | no      | yes  | yes      | plenty        |
 Seq Go      | yes      | yes    | yes     | yes     | yes    | yes     | yes  | yes      | tech.info     |
 Smartrider  | yes      | yes    | yes     | no      | yes    | no      | no   | no       | none          |
 Suica       | yes      | no     | yes     | no      | yes    | yes     | no   | yes      | none          |
