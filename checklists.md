@@ -28,7 +28,7 @@ Opus        | yes      | yes    | N/A     | yes     | yes    | yes  | yes       
 Orca        | yes      | yes    | yes     | no      | yes    | yes  | no            | yes      | none          |
 OVChipkaart | yes      | no     | yes     | yes     | yes    | yes  | yes           | yes      | a lot         |
 Podorozhnik | yes      | yes    | yes     | no      | yes    | yes  | no            | yes      | counters      |
-Rav-Kav     | yes      | yes    | yes     | yes     | yes    | yes  | no            | yes      | plenty        |
+Rav-Kav     | yes      | yes    | yes     | yes     | yes    | yes  | yes            | yes      | card type, holder info        |
 RicaricaMi  | yes      | yes    | N/A     | yes     | yes    | no   | yes           | yes      | plenty        |
 Seq Go      | yes      | yes    | yes     | yes     | yes    | yes  | yes           | yes      | tech.info     |
 Smartrider  | yes      | yes    | yes     | no      | yes    | no   | no            | no       | none          |
