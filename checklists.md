@@ -32,7 +32,7 @@ Rav-Kav     | yes      | yes    | yes     | yes     | yes    | yes  | yes       
 RicaricaMi  | yes      | yes    | N/A     | yes     | yes    | no   | yes           | yes      | date of issue        |
 Seq Go      | yes      | yes    | yes     | yes     | yes    | yes  | yes           | yes      | tech.info     |
 Smartrider  | yes      | yes    | yes     | no      | yes    | no   | no            | no       | none          |
-Suica       | yes      | no     | yes     | no      | yes    | yes  | no            | yes      | none          |
+Suica       | yes      | no     | yes     | yes     | yes    | yes  | no            | yes      | none          |
 T-Money     | yes      | yes    | yes     | no      | yes    | yes  | no            | no       | Date (written on card) |
 Troika      | yes      | yes    | yes     | yes     | yes    | ye   | yes           | yes      | tech.info on unknown |
 
