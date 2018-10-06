@@ -1,6 +1,10 @@
-## 2.9.36 ##
+## 2.9.37
 
 **Currently in development**
+
+## 2.9.36
+
+**100% Beta rollout in Google Play Store**
 
 * Adds support for [[CharlieCard]], [[Go-to (Minneapolis)]] and [[Ventra]] :us: 
 * Adds support for [[Envibus, Navigo, OùRA, TaM and TransGironde (Intercode)|Intercode]] :fr:
@@ -18,13 +22,10 @@
 * Fixes black-on-black text in lists on Android 4.4 (API 19) and earlier.
 * _MIFARE Classic_: now supports JSON key format, and "static" keys that can be used on many cards.
 
-To merge:
 
-...
+## 2.9.35
 
-## 2.9.35 ##
-
-**100% Production rollout in Google Play Store**, **100% Beta rollout in Google Play Store**
+**100% Production rollout in Google Play Store**
 
 * Adds support for [[Podorozhnik]] and [[Troika]] :ru:
 * Adds support for new FeliCa-based [[Kartu Multi Trip]] cards :indonesia: 
