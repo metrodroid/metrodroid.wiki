@@ -17,7 +17,7 @@ KMT         | yes      | yes    | yes     | no      | yes    | yes  | no        
 LAX TAP     | yes      | yes    | yes     | yes     | yes    | yes  | yes           | yes      | tech.info     |
 Leap        | yes      | yes    | yes     | yes     | yes    | yes  | no            | yes      | Issuer, Counters |
 Lisboa Viva | yes      | yes    | yes     | yes     | yes    | no   | yes           | yes      | plenty        |
-Mobib       | yes      | yes    | N/A     | yes     | yes    | yes  | yes           | yes      | card type, holder info, issue date        |
+Mobib       | yes      | yes    | N/A     | yes     | yes    | yes  | yes           | yes      | card type, holder info, issue date, counters        |
 Manly       | yes      | yes    | yes     | no      | yes    | yes  | no            | no       | tech.info     |
 Minneapolis/StPaul GoTo | yes| yes | yes  | yes     | yes    | yes  | yes           | yes      | tech.info     |
 Nextfare    | yes      | yes    | yes     | yes     | yes    | yes  | yes           | yes      | tech.info     |
