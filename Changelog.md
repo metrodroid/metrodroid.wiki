@@ -2,8 +2,8 @@
 
 **Currently in development**
 
-* Adds support for [[CharlieCard]] and [[Go-to (Minneapolis)]] :us: 
-* Adds support for many Intercode-compatible cards (Envibus, Navigo, OùRA, TaM, TransGironde) :fr:
+* Adds support for [[CharlieCard]], [[Go-to (Minneapolis)]] and [[Ventra]] :us: 
+* Adds support for [[Envibus, Navigo, OùRA, TaM and TransGironde (Intercode)|Intercode]] :fr:
 * Adds support for reading [[IstanbulKart]] serial numbers :tr:
 * Adds support for [[Mobib]] cards :belgium: 
 * Adds support for [[Leap]] :ireland:
