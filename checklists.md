@@ -2,7 +2,7 @@
 
 Card     | Identify | Serial | Balance | Expiry  | Trips  | Refills | Subscriptions | Stations | Other Info    |
 ---------|----------|--------|---------|---------|--------|---------|---------------|----------|---------------|
-Bilhete Unico| yes  | yes       | yes  | no      | yes    | yes  | no            | no       | none          |
+Bilhete Unico| yes  | yes       | yes  | no      | yes    | yes  | no            | no       | counters, Date 1     |
 CharlieCard | yes   | yes       | yes  | yes     | yes    | yes  | no            | numeric  | 2nd serial    |
 Christchurch Metrocard| yes| yes| yes  | no      | yes    | yes  | no            | no       | tech.info     |
 Clipper     | yes   | yes       | yes     | yes     | yes    |  yes | no            | yes      | none          |
