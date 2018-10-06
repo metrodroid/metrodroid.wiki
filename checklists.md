@@ -7,7 +7,7 @@ CharlieCard | yes   | yes       | yes  | yes     | yes    | yes  | no           
 Christchurch Metrocard| yes| yes| yes  | no      | yes    | yes  | no            | no       | tech.info     |
 Clipper     | yes   | yes       | yes     | yes     | yes    |  yes | no            | yes      | none          |
 Compass single-ride | yes| yes  | yes     | yes     | yes    |  yes | yes           | yes      | Issuer, ticket type |
-Easycard    | yes      | yes    | yes     | no      | yes    | yes  | no            | yes      | none          |
+Easycard    | yes      | no    | yes     | no      | yes    | yes  | no            | yes      | none          |
 Edy         | yes      | yes    | yes     | no      | yes    | yes  | no            | no       | none          |
 ERG         | yes      | yes    | yes     | no      | yes    | yes  | no            | no       | tech.info     |
 EZ-Link     | yes      | yes    | yes     | no      | yes    | yes  | no            | yes      | none          |
