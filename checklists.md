@@ -34,7 +34,7 @@ Seq Go      | yes      | yes    | yes     | yes     | yes    | yes  | yes       
 Smartrider  | yes      | yes    | yes     | no      | yes    | no   | no            | no       | none          |
 Suica       | yes      | no     | yes     | yes     | yes    | yes  | no            | yes      | none          |
 T-Money     | yes      | yes    | yes     | no      | yes    | yes  | no            | no       | Date (written on card) |
-Troika      | yes      | yes    | yes     | yes     | yes    | ye   | yes           | yes      | tech.info on unknown |
+Troika      | yes      | yes    | yes     | yes     | yes    | no   | yes           | yes      | tech.info on unknown |
 
 Legend:
 yes: feature supported
