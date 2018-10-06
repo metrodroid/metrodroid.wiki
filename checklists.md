@@ -24,7 +24,7 @@ Nextfare    | yes      | yes    | yes     | yes     | yes    | yes  | yes       
 Shenzhen Tong  | yes   | yes    | yes     | yes     | yes    | no   | no            | yes      | none          |
 Octopus     | yes      | no     | yes     | no      | no     | no   | no            | no       | none          |
 Opal        | yes      | yes    | yes     | no      | yes*   | no   | no            | no       | counters, tech.info
-Opus        | yes      | yes    | N/A     | yes     | yes    | yes  | yes           | lines    | holder info        |
+Opus        | yes      | yes    | N/A     | yes     | yes    | yes  | yes           | lines    | holder info, issuer, tech.info        |
 Orca        | yes      | yes    | yes     | no      | yes    | yes  | no            | yes      | none          |
 OVChipkaart | yes      | no     | yes     | yes     | yes    | yes  | yes           | yes      | a lot         |
 Podorozhnik | yes      | yes    | yes     | no      | yes    | yes  | no            | yes      | counters      |
