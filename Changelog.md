@@ -12,6 +12,7 @@
 * [[Clipper]]: Adds _VTA Light Rail_ stations.
 * [[HSL]]: Fixes reader.
 * [[Kartu Multi Trip]]: Adds many stations.
+* [[Orca]]: Adds new stations.
 * [[Suica]]: The two most recent trips now have times available.
 * Detects blank MIFARE Classic cards.
 * Fixes black-on-black text in lists on Android 4.4 (API 19) and earlier.
