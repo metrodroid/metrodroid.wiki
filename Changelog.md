@@ -3,8 +3,11 @@
 **Currently in development**
 
 * Adds support for [[CharlieCard]] and [[Go-to (Minneapolis)]] :us: 
+* Adds support for many Intercode-compatible cards (Envibus, Navigo, OùRA, TaM, TransGironde) :fr:
 * Adds support for reading [[IstanbulKart]] serial numbers :tr:
+* Adds support for [[Mobib]] cards :belgium: 
 * Adds support for [[Leap]] :ireland:
+* Adds support for [[RicaricaMi]] :it:
 * Adds support for reading [[Strelka]] serial numbers :ru: 
 * [[Clipper]]: Adds _VTA Light Rail_ stations.
 * [[HSL]]: Fixes reader.
@@ -12,10 +15,11 @@
 * [[Suica]]: The two most recent trips now have times available.
 * Detects blank MIFARE Classic cards.
 * Fixes black-on-black text in lists on Android 4.4 (API 19) and earlier.
+* _MIFARE Classic_: now supports JSON key format, and "static" keys that can be used on many cards.
 
 To merge:
 
-* _MIFARE Classic_: now supports JSON key format, and "static" keys that can be used on many cards.
+...
 
 ## 2.9.35 ##
 
