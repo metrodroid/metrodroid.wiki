@@ -5,11 +5,10 @@ Card     | Identify | Serial | Balance | Expiry  | Trips  | Refills | Subscripti
 Adelaide Metrocard| yes | yes | no     | yes     | yes    | no      | yes           | yes      | issuer, issue date, tech.info |
 Bilhete Unico| yes  | yes       | yes  | no      | yes    | yes  | no            | no       | counters, Date 1     |
 CharlieCard | yes   | yes       | yes  | yes     | yes    | yes  | no            | numeric  | 2nd serial    |
-Christchurch Metrocard| yes| yes| yes  | no      | yes    | yes  | no            | no       | tech.info     |
 Clipper     | yes   | yes       | yes     | yes     | yes    |  yes | no            | yes      | none          |
 Easycard    | yes      | no    | yes     | no      | yes    | yes  | no            | yes      | none          |
 Edy         | yes      | yes    | yes     | no      | yes    | yes  | no            | no       | none          |
-ERG         | yes      | yes    | yes     | no      | yes    | yes  | no            | no       | tech.info     |
+ERG/Christchurch Metrocard/Manly         | yes      | yes    | yes     | no      | yes    | yes  | no            | no       | tech.info     |
 EZ-Link     | yes      | yes    | yes     | no      | yes    | yes  | no            | yes      | none          |
 HSL         | yes      | yes    | yes     | no      | yes    | yes  | no            | no       | none          |
 Intercode   | yes      | yes    | N/A     | yes     | yes    | yes  | yes           | yes      | plenty        |
@@ -17,7 +16,6 @@ KMT         | yes      | yes    | yes     | no      | yes    | yes  | no        
 Leap        | yes      | yes    | yes     | yes     | yes    | yes  | no            | yes      | Issuer, Counters |
 Lisboa Viva | yes      | yes    | yes     | yes     | yes    | no   | yes           | yes      | plenty        |
 Mobib       | yes      | yes    | N/A     | yes     | yes    | yes  | yes           | yes      | card type, holder info, issue date, counters        |
-Manly       | yes      | yes    | yes     | no      | yes    | yes  | no            | no       | tech.info     |
 Nextfare/Seq Go/LAX Tap/Minneapolis GoTo    | yes      | yes    | yes     | yes     | yes    | yes  | yes           | yes      | tech.info     |
 Nextfare Ultralight/Compass single-ride/Ventra single ride | yes| yes  | yes     | yes     | yes    |  yes | yes           | yes      | Issuer, ticket type |
 Shenzhen Tong  | yes   | yes    | yes     | yes     | yes    | no   | no            | yes      | none          |
