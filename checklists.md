@@ -2,6 +2,7 @@
 
 Card     | Identify | Serial | Balance | Expiry  | Trips  | Refills | Subscriptions | Stations | Other Info    |
 ---------|----------|--------|---------|---------|--------|---------|---------------|----------|---------------|
+Adelaide Metrocard| yes | yes | no     | yes     | yes    | no      | yes           | yes      | issuer, issue date, tech.info |
 Bilhete Unico| yes  | yes       | yes  | no      | yes    | yes  | no            | no       | counters, Date 1     |
 CharlieCard | yes   | yes       | yes  | yes     | yes    | yes  | no            | numeric  | 2nd serial    |
 Christchurch Metrocard| yes| yes| yes  | no      | yes    | yes  | no            | no       | tech.info     |
@@ -45,7 +46,6 @@ N/S: Value not stored on the card. This is used only if technology and layout of
 
 For following cards only very limited info is shown:
 
-* ADL MetroCard: more research is needed
 * AT HOP: more research is needed
 * Strelka: more research is needed
 * IstanbulKart: everything other than serial is locked
