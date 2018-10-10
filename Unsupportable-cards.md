@@ -13,7 +13,8 @@ Until we have a reliable way to crack DESFire or agency agrees to allow reading,
 
 * Madrid Red Card
 * Prague OpenCard/Litacka
-* Thailand Rabbitcard 
+* Thailand Rabbitcard
+* BEM Card (Thailand) 
 
 Following cards are presumably Cubic DESfire. No readable sectors:
 * Oyster, London
