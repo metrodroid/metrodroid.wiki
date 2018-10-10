@@ -45,11 +45,11 @@ From Page 3 of [Introducing Cubic](https://www.cubic.com/Portals/0/Publications/
 * Miami Easy Card
 * Modena, Italy
 * PATCO Freedom Card
-* SmarTrip (Washington, DC, installed 1999)
 * EASY Card (Florida)
 
 Possible former deployments:
 * first-generation Oyster (replaced with 2nd generation)
+* SmarTrip (Washington, DC, installed 1999, Replaced with fully locked MiFare Plus SL3)
 * ChicagoCard (changed to Ventra)
 
 These all appear to have similar Value-Add machines to other Nextfare deployments.
