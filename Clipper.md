@@ -204,4 +204,4 @@ However 0x2e, 0x2f and 0x30 are unconfirmed
 
 # Single-trip
 
-Single-trips are per-agency. Most buses give at most a paper receipt. BART, Caltrain and VTA use magnetic card for single trip. So far the only NFC single-ride ticket is Muni "Paper Clipper" on Mifare Ultralight. Its format is a mixture between Clipper and Cubic MFU structures.
+Single-trips are per-agency. Most buses give at most a paper receipt. BART, Caltrain and VTA use magnetic card for single trip. So far the only NFC single-ride ticket are Muni's and GGF's "Paper Clipper" on Mifare Ultralight. Its format is a mixture between Clipper and Cubic MFU structures.
