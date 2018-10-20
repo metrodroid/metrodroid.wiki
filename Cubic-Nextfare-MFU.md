@@ -23,4 +23,26 @@ All numbers on the card are stored as little-endian.
 * [[Compass]] (Vancouver, BC, CA)
 * Ventra (Chicago, IL, US)
 
-> **Note:** Single-use [[Opal]] (Sydney) cards use a different system.
+> **Note:** Single-use [[Opal]] (Sydney) and [[Clipper]] (San Francisco) cards use a different system.
+
+
+### Unconfirmed, possible deployments ###
+
+From Page 3 of [Introducing Cubic](https://www.cubic.com/Portals/0/Publications/IntroducingCubic-NorthAmerica.pdf) (deleted), [Cubic Corporation Overview Dec 2014](https://www.cubic.com/Portals/0/Files/Investor-Relations/Cubic_CS_December_FinalC.pdf) (deleted), [Cubic Transportation Systems Overview Brochure](https://www.cubic.com/sites/default/files/Cubic_CTS_Overview_Brochure.pdf)
+
+* Brisbane / South East QLD, AU
+* Minneapolis, MN, USA
+* Los Angeles, CA, USA
+* Charmcard (Baltimore, MA)
+* Compass Card (San Diego)
+* Jojo (Skåne, Sweden)
+* MARTA Breeze (Atlanta)
+* Miami Easy Card
+* Modena, Italy
+* PATCO Freedom Card
+* EASY Card (Florida)
+* Washington, DC, USA
+
+These all appear to have similar Value-Add machines to other Nextfare deployments.
+
+> **Note:** London, UK uses magnetic system
