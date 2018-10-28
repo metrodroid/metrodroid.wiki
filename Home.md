@@ -65,7 +65,7 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 
 * [[OpenCard/Litacka|Unsupportable_cards]]
 
-## 🇪🇪 Estonia
+## :estonia: Estonia
 
 * Talinn
 * [[Tartu Bus Card|TartuBus]]
@@ -118,6 +118,9 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 
 ## :es: Spain
 * [[Public Transport Card|Unsupportable cards]] (Madrid)
+
+## :taiwan: Taiwan (ROC)
+* [[EasyCard|EasyCard (Taipei)]] (Taipei)
 
 ## :thailand: Thailand
 
