@@ -23,6 +23,7 @@ Beijing Card  | yes   | yes    | yes     | yes     | yes    | yes  | no         
 Wuhan Tong  | yes   | yes    | yes     | yes     | yes    | yes  | no            | no      | none          |
 CityUnion  | yes   | yes    | yes     | yes     | yes    | yes  | no            | no      | none          |
 T-Union  | yes   | yes    | yes     | yes     | yes    | yes  | no            | no      | none          |
+MetroQ     | yes      | yes     | yes     | yes     | no     | no   | no            | no       | none          |
 Octopus     | yes      | no     | yes     | no      | no     | no   | no            | no       | none          |
 Opal        | yes      | yes    | yes     | no      | yes*   | no   | no            | no       | counters, tech.info
 Opus        | yes      | yes    | N/A     | yes     | yes    | yes  | yes           | lines    | holder info, issuer, tech.info        |
@@ -50,3 +51,4 @@ For following cards only very limited info is shown:
 * IstanbulKart: everything other than serial is locked
 * Myki: everything other than serial is locked
 * Trimet Hop Fastpass: very few data is stored
+* Tartu Bus Card: very few data is stored
