@@ -13,6 +13,7 @@ EZ-Link     | yes      | yes    | yes     | no      | yes    | yes  | no        
 HSL         | yes      | yes    | yes     | no      | yes    | yes  | no            | no       | none          |
 Intercode   | yes      | yes    | N/A     | yes     | yes    | yes  | yes           | yes      | plenty        |
 KMT         | yes      | yes    | yes     | no      | yes    | yes  | no            | yes      | counters, last transaction amount          |
+Kiev metrocard     | yes      | yes     | no     | yes     | no     | no   | no            | no       | none          |
 Leap        | yes      | yes    | yes     | yes     | yes    | yes  | no            | yes      | Issuer, Counters |
 Lisboa Viva | yes      | yes    | yes     | yes     | yes    | no   | yes           | yes      | plenty        |
 Mobib       | yes      | yes    | N/A     | yes     | yes    | yes  | yes           | yes      | card type, holder info, issue date, counters        |
