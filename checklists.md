@@ -6,6 +6,7 @@ Adelaide Metrocard| yes | yes | no     | yes     | yes    | no      | yes       
 Bilhete Unico| yes  | yes       | yes  | no      | yes    | yes  | no            | no       | counters, Date 1     |
 CharlieCard | yes   | yes       | yes  | yes     | yes    | yes  | no            | numeric  | 2nd serial    |
 Clipper     | yes   | yes       | yes     | yes     | yes    |  yes | no            | yes      | none          |
+Clipper Ultralight| yes| yes    | N/A     | yes     | yes    |  no | yes            | yes      | ticket type   |
 Easycard    | yes      | no    | yes     | no      | yes    | yes  | no            | yes      | none          |
 Edy         | yes      | yes    | yes     | no      | yes    | yes  | no            | no       | none          |
 ERG/Christchurch Metrocard/Manly         | yes      | yes    | yes     | no      | yes    | yes  | no            | no       | tech.info     |
