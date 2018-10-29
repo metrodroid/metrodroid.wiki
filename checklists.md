@@ -18,7 +18,11 @@ Lisboa Viva | yes      | yes    | yes     | yes     | yes    | no   | yes       
 Mobib       | yes      | yes    | N/A     | yes     | yes    | yes  | yes           | yes      | card type, holder info, issue date, counters        |
 Nextfare/Seq Go/LAX Tap/Minneapolis GoTo    | yes      | yes    | yes     | yes     | yes    | yes  | yes           | yes      | tech.info     |
 Nextfare Ultralight/Compass single-ride/Ventra single ride | yes| yes  | yes     | yes     | yes    |  yes | yes           | yes      | Issuer, ticket type |
-Shenzhen Tong  | yes   | yes    | yes     | yes     | yes    | no   | no            | yes      | none          |
+Shenzhen Tong  | yes   | yes    | yes     | yes     | yes    | yes  | no            | yes      | none          |
+Beijing Card  | yes   | yes    | yes     | yes     | yes    | yes  | no            | no      | none          |
+Wuhan Tong  | yes   | yes    | yes     | yes     | yes    | yes  | no            | no      | none          |
+CityUnion  | yes   | yes    | yes     | yes     | yes    | yes  | no            | no      | none          |
+T-Union  | yes   | yes    | yes     | yes     | yes    | yes  | no            | no      | none          |
 Octopus     | yes      | no     | yes     | no      | no     | no   | no            | no       | none          |
 Opal        | yes      | yes    | yes     | no      | yes*   | no   | no            | no       | counters, tech.info
 Opus        | yes      | yes    | N/A     | yes     | yes    | yes  | yes           | lines    | holder info, issuer, tech.info        |
