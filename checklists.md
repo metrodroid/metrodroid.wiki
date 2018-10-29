@@ -40,8 +40,11 @@ T-Money     | yes      | yes    | yes     | no      | yes    | yes  | no        
 Troika      | yes      | yes    | yes     | yes     | yes    | no   | yes           | yes      | tech.info on unknown |
 
 Legend:
+
 yes: feature supported
+
 N/A: card doesn't use that concept. E.g. card may have no balance and only subscriptions.
+
 N/S: Value not stored on the card. This is used only if technology and layout of the card is well understood and we can say with high confidence that the value is not there
  
 # Very limited cards
