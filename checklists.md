@@ -34,6 +34,7 @@ OVChipkaart | yes      | no     | yes     | yes     | yes    | yes  | yes       
 Podorozhnik | yes      | yes    | yes     | no      | yes    | yes  | no            | yes      | counters      |
 Rav-Kav     | yes      | yes    | yes     | yes     | yes    | yes  | yes            | yes      | card type, holder info, issuer        |
 RicaricaMi  | yes      | yes    | N/A     | yes     | yes    | no   | yes           | yes      | date of issue        |
+RKF         | yes      | yes    | yes     | yes     | yes    | yes  | no           | yes      | none        |
 Smartrider/MyWay  | yes      | yes    | yes     | no      | yes    | no   | no            | no       | none          |
 Suica       | yes      | no     | yes     | yes     | yes    | yes  | no            | yes      | none          |
 T-Money     | yes      | yes    | yes     | no      | yes    | yes  | no            | no       | Date (written on card) |
