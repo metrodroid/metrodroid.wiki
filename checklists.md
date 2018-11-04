@@ -51,9 +51,10 @@ N/S: Value not stored on the card. This is used only if technology and layout of
 
 For following cards only very limited info is shown:
 
-* AT HOP: more research is needed
+* AT HOP: everything other than serial is locked
 * Strelka: more research is needed
 * IstanbulKart: everything other than serial is locked
 * Myki: everything other than serial is locked
 * Trimet Hop Fastpass: very few data is stored
 * Tartu Bus Card: very few data is stored
+* Sunrail Suncard: very few data is stored
