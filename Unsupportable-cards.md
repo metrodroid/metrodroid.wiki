@@ -6,6 +6,7 @@ Until we have a reliable way to crack MiFare Plus operating in SL3 mode or agenc
 
 * Kyiv metro cards manufactured in 2016 or later.
 * Recent Washington D.C. Smartrip
+* Minsk metro card
 
 # Fully-locked Mifare DESFire
 
