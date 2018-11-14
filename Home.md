@@ -107,6 +107,7 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 * [[Podorozhnik]] (Saint Petersburg)
 * [[Strelka]] (Moscow)
 * [[Troika]] (Moscow)
+* [[Zolotaya Korona]] (Multiple cities)
 
 ## :singapore: Singapore
 * [[EZ-Link]]
