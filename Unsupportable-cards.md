@@ -11,15 +11,13 @@ Until we have a reliable way to crack MiFare Plus operating in SL3 mode or agenc
 
 Until we have a reliable way to crack DESFire or agency agrees to allow reading, following cards can't be read:
 
-* Madrid Red Card
-* Prague OpenCard/Litacka
-* Thailand Rabbitcard (1)
 * BEM Card (Thailand) 
-
-Following cards are presumably Cubic DESfire. No readable sectors:
 * Oyster, London
-* Compass multi-trip, Vancouver (1)
+* Prague OpenCard/Litacka
+* Madrid Red Card
 * NY/NJ PATH SmartLink
+* Thailand Rabbitcard (1)
+* Compass multi-trip, Vancouver (1)
 
 While there are known DESFire attacks, the needed hardware is in hundreds to thousands of dollars.
 
