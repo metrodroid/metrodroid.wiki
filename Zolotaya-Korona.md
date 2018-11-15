@@ -1,6 +1,6 @@
 Zolotaya Korona (Russian: Золотая Корона, translation: Golden Crown) is a system present in many Russian cities. Full list is available from their website: t-karta.ru . They use MFC cards.
 
-#Layout
+# Layout
 
 * Sector 0 is MAD. Key is standard MAD key (a0a1a2a3a4a5)
 * Sector 4 is trip and refill data (MAD type 0x18ee). Key is standard MAD key (a0a1a2a3a4a5)
@@ -67,13 +67,13 @@ No idea so far
 It contains some kind of tagged structure spanning the entire sector. It looks like e2 and f2 were swapped which leads me to believe that it was manually encoded and a mistake slipped in
 
 * e2. Should have been f2. Type=7. Length=0x12
-**   87808e2087aeabaef2a0ef208aaee0aeada0. Should have been 87808e2087aeabaee2a0ef208aaee0aeada0. It says "ЗАО Золотая Корона" (Zolotaya korona closed-stock company) after correcting mistake
+   *   87808e2087aeabaef2a0ef208aaee0aeada0. Should have been 87808e2087aeabaee2a0ef208aaee0aeada0. It says "ЗАО Золотая Корона" (Zolotaya korona closed-stock company) after correcting mistake
 * 000000000000. 6 zeros
 * c3. Type = 6. Length = 3
-** Card type. Leading byte is the region code
+    * Card type. Leading byte is the region code
 * c5. Type = 6. Length = 5
-** 0000000000. 5 zeros
+    * 0000000000. 5 zeros
 * cb. Type = 6. Length = 11
-** BCD-encoded card number
+    * BCD-encoded card number
 * 00
 * Some kind of 1-byte checksum
