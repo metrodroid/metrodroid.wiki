@@ -27,7 +27,7 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 
   Agencies that use this have a 16 digit serial number printed or engraved on the card starting with "0160".
 
-* [[Cubic Nextfare MFD|Unsupportable cards]], used by [[Oyster|Unsupportable cards]], [[Compass (Vancouver) multi-trip|Unsupportable cards]] and others.
+* [[Cubic Nextfare MFD|Unsupportable cards]], used by [[Oyster|Unsupportable cards]] and others.
 
 * [[Cubic Nextfare MFU]], for single-use tickets on [[Compass]] (Vancouver), [[Ventra]] (Chicago) and others.
 
