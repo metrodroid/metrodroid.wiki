@@ -33,7 +33,8 @@ Orca        | yes      | yes    | yes     | no      | yes    | yes  | no        
 OVChipkaart | yes      | no     | yes     | yes     | yes    | yes  | yes           | yes      | a lot         |
 Podorozhnik | yes      | yes    | yes     | no      | yes    | yes  | no            | yes      | counters      |
 Rav-Kav     | yes      | yes    | yes     | yes     | yes    | yes  | yes            | yes      | card type, holder info, issuer        |
-RicaricaMi  | yes      | yes    | N/A     | yes     | yes    | no   | yes           | yes      | date of issue        |
+RicaricaMi  | yes      | yes    | yes     | yes     | yes    | yes  | yes           | yes      | date of issue, ticket counters, validity zone (per ticket)        |
+ATM Milan   | yes      | yes    | yes     | yes     | yes    | yes  | yes           | yes      | holder birthdate, date of issue, plan counters, validity zone (per plan)        |
 RKF         | yes      | yes    | yes     | yes     | yes    | yes  | no           | yes      | none        |
 Selecta     | yes      | yes    | yes     | no      | no     | no   | no            | no       | none          |
 Smartrider/MyWay  | yes      | yes    | yes     | no      | yes    | no   | no            | no       | none          |
