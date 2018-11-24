@@ -83,6 +83,9 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 ## :israel:  Israel
 * [[Rav-Kav]]
 
+## 🇮🇹  Italy
+* [[RicaricaMi]]
+
 ## :indonesia: Indonesia
 * [[Kartu Multi-Trip]] (Jakarta, Indonesia)
 
