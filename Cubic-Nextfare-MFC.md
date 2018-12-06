@@ -40,7 +40,6 @@ From Page 3 of [Introducing Cubic](https://www.cubic.com/Portals/0/Publications/
 
 * Charmcard (Baltimore, MA)
 * Compass Card (San Diego)
-* Jojo (Skåne, Sweden)
 * MARTA Breeze (Atlanta)
 * Miami Easy Card
 * Modena, Italy
@@ -54,7 +53,7 @@ Possible former deployments:
 
 These all appear to have similar Value-Add machines to other Nextfare deployments.
 
-> **Note:** [[Clipper]] (San Francisco), [[Opal]] (Sydney), cards are a different, DESFire-based system. Ventra uses Mastercard for cards
+> **Note:** [[Clipper]] (San Francisco), [[Opal]] (Sydney), cards are a different, DESFire-based system. Ventra uses Mastercard for cards. Jojo in Sweden follows RKF standard. 
 
 ### DESFire-based deployments
 
