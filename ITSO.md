@@ -11,3 +11,10 @@ This makes it quite difficult to implement "completely" in Metrodroid, because a
 There's an incomplete PR on Farebot here, that only supports reading the serial number, last trips, and a name from the card on DESFire media: https://github.com/codebutler/farebot/pull/56/files
 
 Other notes here: https://github.com/micolous/metrodroid/issues/30
+
+ITSO branch of Metrodroid: https://github.com/micolous/metrodroid/tree/itso
+
+This supports:
+
+* Reading `SHELL` -- and something which I think is the serial number.
+* DESFire and ISO7816 cards.
