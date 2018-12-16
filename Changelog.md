@@ -2,6 +2,25 @@
 
 **Currently in development**
 
+* [Adds support](https://github.com/micolous/metrodroid/pull/224) for Beijing, Wuhan Tong, City Union and TUnion :cn: 
+* [Adds support](https://github.com/micolous/metrodroid/pull/220) for [[Clipper]] Ultralight cards :us:
+* [Adds support](https://github.com/micolous/metrodroid/pull/217) for [[Kiev metro card]] :ukraine: 
+* [Adds support](https://github.com/micolous/metrodroid/pull/216) for [[Metrocard (Adelaide)]] :australia: 
+* [Adds support](https://github.com/micolous/metrodroid/pull/242) for Orlando SunCard :us:
+* [Adds support](https://github.com/micolous/metrodroid/pull/244) for [[Rejsekort]] :denmark: and Stockholm SLAccess :sweden: 
+* [Adds support](https://github.com/micolous/metrodroid/pull/237) for Selecta :fr:
+* [Adds support](https://github.com/micolous/metrodroid/pull/228) for [[TartuBus]] :estonia: 
+* Adds support for Zolotaya Korona :ru:
+* Detects Prague Litacka :czech_republic:
+* Reads serial on [[AT HOP]] :new_zealand: 
+* [[OVC]]: [Fixes balance retrieval](https://github.com/micolous/metrodroid/pull/260), [switch to EN1545 parser](https://github.com/micolous/metrodroid/pull/263)
+* [Fixes a potential crash when viewing a card with a large number of purses or subscriptions](https://github.com/micolous/metrodroid/pull/261)
+* Multiple fixes for importing or exporting large card databases.
+* [nfc-felica-lib moved into project proper](https://github.com/micolous/metrodroid/pull/255)
+* [Adds support for importing MIFARE Classic Tool dump files](https://github.com/micolous/metrodroid/pull/252)
+
+
+
 ## 2.9.36
 
 **100% Beta rollout in Google Play Store**
