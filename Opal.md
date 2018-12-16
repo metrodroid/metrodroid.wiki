@@ -3,6 +3,8 @@
 Opal is the public transport smartcard ticketing system in Sydney, Australia.
 The [official Android app](https://play.google.com/store/apps/details?id=au.com.opal.travel) can read these cards.
 
+[Opal is developed by Pearl Consortium](http://www.audit.nsw.gov.au/ArticleDocuments/228/11_Volume_Eight_2011_Public_Transport_Ticketing_Corporation.pdf.aspx?Embed=Y) (Cubic, Parkeon, Commonwealth Bank). The card format is different to other Cubic Nextfare MFD cards. [New turnstiles installed after 2015](https://www.theleader.com.au/story/2881801/try-jumping-thesenew-train-ticket-barriers-will-be-rolled-out-to-counter-fare-evasion/) are [a standard Cubic design](https://github.com/micolous/metrodroid/wiki/Cubic-Nextfare-MFC#infrastructure).
+
 ### DESFire-based (standard) cards
 
 **Standard Opal cards** are MIFARE DESFire EV1 cards, with the application ID `0x314553`.  All files are restricted except for file `0x7`, which is freely readable.
@@ -14,6 +16,12 @@ Metrodroid implements support for this card format in v2.9.21 and later.
 **Free travel cards** (including [School Opal cards (SSTS)](https://www.opal.com.au/en/about-opal/opal-for-school-students/), Veterans, Vision Impaired Persons, and TfNSW Employees) are Plastic Mifare Ultralight C cards.
 
 **[Opal single trip tickets](https://www.opal.com.au/en/get-an-opal-card/opal-single-tickets/)** are paper Mifare Ultralight C cards.
+
+These are **not** readable either by Metrodroid or the official Opal App.
+
+### Contactless (EMV) payment
+
+Opal supports paying by credit cards (Mastercard, Visa) that support EMV.
 
 These are **not** readable either by Metrodroid or the official Opal App.
 
