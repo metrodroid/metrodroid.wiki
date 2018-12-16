@@ -83,7 +83,7 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 ## :israel:  Israel
 * [[Rav-Kav]]
 
-## 🇮🇹  Italy
+## :it: Italy
 * [[RicaricaMi]]
 
 ## :indonesia: Indonesia
@@ -137,7 +137,7 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 
 ## :ukraine: Ukraine
 
-* [[Kyiv metro card]]
+* [[Kiev metro card]]
 * [[Kharkiv metro card]]
 
 ## :gb: United Kingdom
