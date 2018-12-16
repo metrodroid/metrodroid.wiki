@@ -10,7 +10,7 @@
 * [Adds support](https://github.com/micolous/metrodroid/pull/244) for [[Rejsekort]] :denmark: and Stockholm SLAccess :sweden: 
 * [Adds support](https://github.com/micolous/metrodroid/pull/237) for Selecta :fr:
 * [Adds support](https://github.com/micolous/metrodroid/pull/228) for [[TartuBus]] :estonia: 
-* Adds support for Zolotaya Korona :ru:
+* Adds support for [[Zolotaya Korona]] cards (Krasnodar, Yaroslavl, and other locations) :ru:
 * Detects Prague Litacka :czech_republic:
 * Reads serial on [[AT HOP]] :new_zealand: 
 * [[OVC]]: [Fixes balance retrieval](https://github.com/micolous/metrodroid/pull/260), [switch to EN1545 parser](https://github.com/micolous/metrodroid/pull/263)
