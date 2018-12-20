@@ -1,5 +1,3 @@
-# DESFire Application IDs
-
 DESFire cards respond to a `GET APPLICATION DIRECTORY` command which has a list of all the apps on the card.  Then one sends a `SELECT APPLICATION` command to pick an app.
 
 Some cards are listed here for reference. This is not a list of supported cards in Metrodroid.
