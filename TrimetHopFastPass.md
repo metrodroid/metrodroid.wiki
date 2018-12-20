@@ -1,6 +1,6 @@
 Trimet Hop Fastpass is smartcard ticketing system in Portland, Oregon. It's a DESFire system containing a single application `0xe010f2` with just 2 files: file 0 and file 1.
 
-In addition to issuing physical cards, the agency also supports HCE in two flavours:
+In addition to issuing physical cards, [the agency also supports HCE in two flavours](https://myhopcard.com/home/pay-with-your-phone):
 
 * _credit card_: This simply uses EMV payment like a regular credit card.
 * _app payment_: This acts as a voucher with Google Pay. It uses [Google Pay's pre-paid NFC coupon system](https://developers.google.com/pay/passes/guides/smart-tap/overview/about-smart-tap).
