@@ -10,6 +10,7 @@ Welcome to the Metrodroid wiki (formerly known as Farebot M)!
 * [[Importing MIFARE Classic keys]]
 * [[Cracking keys]]
 * [[Reverse engineering]]
+* [[DESFire Application IDs]]
 
 # Card data formats
 
