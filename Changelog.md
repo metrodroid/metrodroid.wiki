@@ -2,6 +2,8 @@
 
 **100% Beta rollout in Google Play Store**
 
+**10% Production rollout in Google Play Store**
+
 * [Adds support](https://github.com/micolous/metrodroid/pull/224) for Beijing, Wuhan Tong, City Union and TUnion :cn: 
 * [Adds support](https://github.com/micolous/metrodroid/pull/220) for [[Clipper]] Ultralight cards :us:
 * [Adds support](https://github.com/micolous/metrodroid/pull/217) for [[Kiev metro card]] :ukraine: 
@@ -22,8 +24,6 @@
 * [nfc-felica-lib moved into project proper](https://github.com/micolous/metrodroid/pull/255)
 * [Adds support for importing MIFARE Classic Tool dump files](https://github.com/micolous/metrodroid/pull/252)
 * Lots of code cleanup/refactoring
-
-
 
 ## 2.9.36
 
