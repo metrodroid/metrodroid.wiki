@@ -1,6 +1,6 @@
 ## 2.9.37
 
-**Currently in development**
+**100% Beta rollout in Google Play Store**
 
 * [Adds support](https://github.com/micolous/metrodroid/pull/224) for Beijing, Wuhan Tong, City Union and TUnion :cn: 
 * [Adds support](https://github.com/micolous/metrodroid/pull/220) for [[Clipper]] Ultralight cards :us:
@@ -26,8 +26,6 @@
 
 
 ## 2.9.36
-
-**100% Beta rollout in Google Play Store**
 
 * Adds support for [[CharlieCard]], [[Go-to (Minneapolis)]] and [[Ventra]] :us: 
 * Adds support for [[Envibus, Navigo, OùRA, TaM and TransGironde (Intercode)|Intercode]] :fr:
