@@ -15,9 +15,13 @@
 * Reads serial on [[AT HOP]] :new_zealand: 
 * [[OVC]]: [Fixes balance retrieval](https://github.com/micolous/metrodroid/pull/260), [switch to EN1545 parser](https://github.com/micolous/metrodroid/pull/263)
 * [Fixes a potential crash when viewing a card with a large number of purses or subscriptions](https://github.com/micolous/metrodroid/pull/261)
-* Multiple fixes for importing or exporting large card databases.
+* Adds more stop locations for EasyCard and RicaricaMi.
+* Adds support for dumping SFI files on ISO7816 cards.
+* [Works around a bug on Oppo Find7 which incorrectly reported it _didn't_ support MIFARE Classic](https://github.com/micolous/metrodroid/pull/258)
+* Multiple fixes for importing or exporting large card databases
 * [nfc-felica-lib moved into project proper](https://github.com/micolous/metrodroid/pull/255)
 * [Adds support for importing MIFARE Classic Tool dump files](https://github.com/micolous/metrodroid/pull/252)
+* Lots of code cleanup/refactoring
 
 
 
