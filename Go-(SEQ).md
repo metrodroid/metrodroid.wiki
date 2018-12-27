@@ -25,9 +25,11 @@ There are also **Go Access**, **Go Explore** and **SEEQ** variants of Go card.  
 
 See [[Cubic Nextfare MFC]].
 
-## Station IDs ##
+## Station IDs
 
 Station IDs are unique and do not match published stop IDs.
+
+Metrodroid's [[station mapping data]] is in [data/seq_go/mapping.csv](https://github.com/micolous/metrodroid/tree/master/data/seq_go).
 
 ## Vehicle types ##
 
