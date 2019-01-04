@@ -1,8 +1,6 @@
 ## 2.9.37
 
-**100% Beta rollout in Google Play Store**
-
-**10% Production rollout in Google Play Store**
+**100% Production rollout in Google Play Store**
 
 * [Adds support](https://github.com/micolous/metrodroid/pull/224) for Beijing, Wuhan Tong, City Union and TUnion :cn: 
 * [Adds support](https://github.com/micolous/metrodroid/pull/220) for [[Clipper]] Ultralight cards :us:
@@ -45,8 +43,6 @@
 
 
 ## 2.9.35
-
-**100% Production rollout in Google Play Store**
 
 * Adds support for [[Podorozhnik]] and [[Troika]] :ru:
 * Adds support for new FeliCa-based [[Kartu Multi Trip]] cards :indonesia: 
