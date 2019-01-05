@@ -1,21 +1,37 @@
 DESFire cards respond to a `GET APPLICATION DIRECTORY` command which has a list of all the apps on the card.  Then one sends a `SELECT APPLICATION` command to pick an app.
 
-Some cards are listed here for reference. This is not a list of supported cards in Metrodroid.
+Note: IDs listed here are little endian (LSB -> MSB), which is how Metrodroid's `DesfireProtocol` handles DESFire cards, and the order in the ISO 14443 protocol.  NXP documentation (including [AN10787][AN10787]) shows values in big endian (MSB -> LSB).
 
-ID         | System
------------|---------
-`0x11f2`   | [[Myki]] (1)
-`0x4055`   | [[AT HOP]]
-`0x1120ef` | [[HSL]]
-`0x3010f2` | [[Orca]]
-`0x314553` | [[Opal]]
-`0x31594f` | Oyster
-`0x422201` | [[IstanbulKart]]
-`0x425301` | Thailand BEM
-`0x5011f2` | Lítačka
-`0x9011f2` | [[Clipper]]
-`0xaf1122` | [[Leap]]
-`0xb006f2` | [[Metrocard (Adelaide)]]
-`0xe010f2` | [[TrimetHopFastPass]]
-`0xf010f2` | [[Myki]] (2)
-`0xffffff` | [[AT HOP]], [[Orca]] ...
+Some cards are listed here for reference. _This is not a list of supported cards in Metrodroid._
+
+DESFire ID (le) | MFC ID   | System
+----------------|----------|--------
+`0x0011f2`      | `0x2110` | [[Myki]] (1)
+`0x004055`      | n/a      | [[AT HOP]]
+`0x1120ef`      | n/a      | [[HSL]]
+`0x1602a0`      | n/a      | [[ITSO]]
+`0x3010f2`      | `0x2103` | [[Orca]] (ERG)
+`0x314553`      | n/a      | [[Opal]]
+`0x31594f`      | n/a      | Oyster
+`0x422201`      | n/a      | [[IstanbulKart]]
+`0x425301`      | n/a      | Thailand BEM
+`0x5011f2`      | `0x2115` | Lítačka (HAGUESS)
+`0x9011f2`      | `0x2119` | [[Clipper]] (Cubic)
+`0xaf1122`      | n/a      | [[Leap]]
+`0xb006f2`      | `0x206b` | [[Metrocard (Adelaide)]] (ACS)
+`0xe010f2`      | `0x210e` | [[TrimetHopFastPass]]
+`0xf010f2`      | `0x210f` | [[Myki]] (2)
+`0xffffff`      | `0xffff` | Reserved, but used by [[AT HOP]], [[Orca]] ...
+
+[AN10787][AN10787] specifies MFC-in-DESFire application IDs as follows:
+
+App ID (le) | App ID (BE) | Description
+------------|-------------|-------------
+`0xX_XXfX`  | `0xfXXXX_`  | `XXXX`: 2-byte MIFARE Classic ID in 3-byte DESFire ID, `_`: any value
+`0xffffff`  | `0xffffff`  | Reserved
+
+## References
+
+* [NXP AN10787: MIFARE Application Directory][AN10787], s3.10 "MAD and MIFARE DESFire"
+
+[AN10787]: https://www.nxp.com/docs/en/application-note/AN10787.pdf
