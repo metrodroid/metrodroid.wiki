@@ -1,6 +1,6 @@
 DESFire cards respond to a `GET APPLICATION DIRECTORY` command which has a list of all the apps on the card.  Then one sends a `SELECT APPLICATION` command to pick an app.
 
-> **Note:** IDs listed here are little-endian (LSB -> MSB), which is how Metrodroid's `DesfireProtocol` handles DESFire cards, and the order in the ISO 14443 protocol.  NXP documentation (including [AN10787][AN10787]) shows values in big-endian (MSB -> LSB).
+> **Note:** IDs listed here are little-endian (LSB -> MSB), which is how Metrodroid's `DesfireProtocol` handles DESFire cards, and the order in the ISO 14443A/7816-4 protocol.  NXP's documentation (eg: [AN10787][AN10787]) and tools (eg: NXP TagInfo) shows values in _big-endian_ (MSB -> LSB).
 
 Some cards are listed here for reference. _This is not a list of supported cards in Metrodroid._
 
