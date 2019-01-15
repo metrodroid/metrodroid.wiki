@@ -31,7 +31,7 @@ DESFire ID<br>(little-endian) | MFC ID<br>([AN10787][AN10787]) | System
 
 App ID<br>(little-endian) | App ID<br>(big-endian) | Description
 ------------|-------------|-------------
-`0xX_XXfX`  | `0xfXXXX_`  | `XXXX`: 2-byte MIFARE Classic ID in 3-byte DESFire ID, `_`: any value
+`0xZ_XYfW`  | `0xfWXYZ_`  | `WXYZ`: 2-byte MIFARE Classic ID in 3-byte DESFire ID,<br>`_`: any value
 `0xffffff`  | `0xffffff`  | Reserved
 
 
