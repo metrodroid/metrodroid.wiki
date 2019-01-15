@@ -25,14 +25,15 @@ DESFire ID<br>(little-endian) | MFC ID<br>([AN10787][AN10787]) | System
 `0xf010f2`      | `0x210f` | [[Myki]] (2)
 `0xffffff`      | `0xffff` | Reserved, but used by [[AT HOP]], [[Orca]] ...
 
-[AN10787][AN10787] specifies MFC-in-DESFire application IDs as follows:
+* ⛔️: There is a registered MFC Application ID, but doesn't follow [AN10787][AN10787] correctly.
 
-App ID<br>(little-endian) | App ID<br>(BIG-endian) | Description
+**[AN10787][AN10787]** specifies MFC-in-DESFire application IDs as follows:
+
+App ID<br>(little-endian) | App ID<br>(big-endian) | Description
 ------------|-------------|-------------
 `0xX_XXfX`  | `0xfXXXX_`  | `XXXX`: 2-byte MIFARE Classic ID in 3-byte DESFire ID, `_`: any value
 `0xffffff`  | `0xffffff`  | Reserved
 
-* ⛔️: There is a registered MFC Application ID, but doesn't follow [AN10787][AN10787] correctly.
 
 ## References
 
