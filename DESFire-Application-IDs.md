@@ -4,10 +4,11 @@ Note: IDs listed here are little endian (LSB -> MSB), which is how Metrodroid's 
 
 Some cards are listed here for reference. _This is not a list of supported cards in Metrodroid._
 
-DESFire ID (le) | MFC ID   | System
+DESFire ID (le) | MFC ID ([AN10787][AN10787]) | System
 ----------------|----------|--------
 `0x0011f2`      | `0x2110` | [[Myki]] (1)
 `0x004055`      | n/a      | [[AT HOP]]
+`0x010000`      | n/a      | Invalid/reserved, but used by Compass DESFire
 `0x1120ef`      | n/a      | [[HSL]]
 `0x1602a0`      | n/a      | [[ITSO]]
 `0x3010f2`      | `0x2103` | [[Orca]] (ERG)
@@ -15,9 +16,10 @@ DESFire ID (le) | MFC ID   | System
 `0x31594f`      | n/a      | Oyster
 `0x422201`      | n/a      | [[IstanbulKart]]
 `0x425301`      | n/a      | Thailand BEM
+`0x5010f2`      | `0x2105` | [[Metrocard (Christchurch)]] (INIT)
 `0x5011f2`      | `0x2115` | Lítačka (HAGUESS)
 `0x9011f2`      | `0x2119` | [[Clipper]] (Cubic)
-`0xaf1122`      | n/a      | [[Leap]]
+`0xaf1122`      | `0x211a` ⛔️ | [[Leap]]
 `0xb006f2`      | `0x206b` | [[Metrocard (Adelaide)]] (ACS)
 `0xe010f2`      | `0x210e` | [[TrimetHopFastPass]]
 `0xf010f2`      | `0x210f` | [[Myki]] (2)
@@ -29,6 +31,8 @@ App ID (le) | App ID (BE) | Description
 ------------|-------------|-------------
 `0xX_XXfX`  | `0xfXXXX_`  | `XXXX`: 2-byte MIFARE Classic ID in 3-byte DESFire ID, `_`: any value
 `0xffffff`  | `0xffffff`  | Reserved
+
+* ⛔️: There is a registered MFC Application ID, but doesn't follow [AN10787][AN10787] correctly.
 
 ## References
 
