@@ -1,3 +1,14 @@
+## 2.9.38
+
+**Currently in development**
+
+* Adds menu item to deduplicate scans
+* [[Go (SEQ)]]: Add many new station IDs
+* [[Metrocard (Adelaide)]]: Adds new route IDs
+* [[Snapper]]: Fix an issue with T-Money cards with no transaction files
+* [Show subscription IDs](https://github.com/micolous/metrodroid/pull/328)
+* Lots of cleanups, refactoring, porting to Kotlin, extra tests for ISO7816 and MFC cards
+
 ## 2.9.37
 
 **100% Production rollout in Google Play Store**
