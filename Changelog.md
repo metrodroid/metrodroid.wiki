@@ -5,8 +5,10 @@
 * Adds menu item to deduplicate scans
 * [[Go (SEQ)]]: Add many new station IDs
 * [[Metrocard (Adelaide)]]: Adds new route IDs
+* [[Metrocard (Christchurch)]]: Add note about new, fully-locked DESFire cards
 * [[Snapper]]: Fix an issue with T-Money cards with no transaction files
 * [Show subscription IDs](https://github.com/micolous/metrodroid/pull/328)
+* Show MFC AIDs for DESFire cards (NXP AN10787)
 * Lots of cleanups, refactoring, porting to Kotlin, extra tests for ISO7816 and MFC cards
 
 ## 2.9.37
