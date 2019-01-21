@@ -8,12 +8,27 @@ There are two types of cards:
 
 This discusses the **Snapper Plus** exclusively.
 
-Metrodroid detects this as a [[T-Money]] card, and show the balance (in cents) as KRW rather than NZD.
+Metrodroid detects this as a [[T-Money]] card, and shows the balance (in cents) as KRW rather than NZD.
 
+## Applications
+
+### a000000003000000
+
+The card responds to an empty `SELECT` "by name" with AID `a000000003000000`.  `a000000003` prefix is used by VISA, but VISA cards don't use this AID, and Snapper is not a VISA card.
+
+Likely used by [the former Snapper retail payments function](https://www.snapper.co.nz/uh-ohno-more-coffee/).
+
+This can also be explicitly selected by name.  The card responds to EMV `GET PROCESSING OPTIONS` request (`80a8000002830000`) with `6985` (conditions not satisfied).
+
+### d4100000030001
+
+This is a [[T-Money]] application.  It responds to `GET BALANCE` with the card balance in cents of the New Zealand Dollar.
+
+There is a SFI file on `0x06` -- on an unused card this is all `00`.
 
 ## Other notes
 
-* Snapper also contributed to [[Leap]]'s mobile app (Ireland) -- but these are very different card systems.
+* [Snapper also contributed](https://www.snapper.co.nz/snapper-going-global/) to [[Leap]]'s mobile app (Ireland) -- but these are very different card systems.
 
 * The `Snapper Feeder` (used by the MySnapper PC app) is an ACR122U USB dongle.
 
