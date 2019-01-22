@@ -1,6 +1,8 @@
 T-Money is a system used in South Korea.
 
-They are ISO7816-based cards. The application has ID d4100000030001 with ISO7816 files and few own commands
+They are ISO7816-based cards. The application has ID `d4100000030001` with ISO7816 files and few own commands.
+
+A variant of T-Money is used by [[Snapper Plus cards (Wellington, New Zealand)|Snapper]].
 
 # Balance command
 
