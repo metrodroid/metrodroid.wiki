@@ -47,6 +47,8 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 * [[MyWay]] (ACT)
 * [[Opal]] (Sydney, NSW)
 * [[SmartRider]] (Perth, WA)
+* [[Sydney Monorail]] _discontinued_
+* [[T-Card|T-Card (Sydney)]] _discontinued_ (Sydney, NSW)
 
 ## :brazil: Brazil
 * [[Bilhete Único]] (São Paulo, BR)
