@@ -22,9 +22,18 @@ This can also be explicitly selected by name.  The card responds to EMV `GET PRO
 
 ### d4100000030001
 
-This is a [[T-Money]] application.  It responds to `GET BALANCE` with the card balance in cents of the New Zealand Dollar.
+This is a variant of the [[T-Money]] application:
 
-There is a SFI file on `0x06` -- on an unused card this is all `00`.
+* [[T-Money]] `GET BALANCE` (`90 4c 0000 04`) has the card balance in cents of the New Zealand Dollar.
+* There is an additional `GET RECORD` command (`90 78 rr00 10`) which has unknown data. The Snapper mobile app tries to read this (records `0-f` , but appears to contain no data?
+* Selecting the [[T-Money]] application to read file IDs doesn't work -- only SFI works
+
+SFI files:
+
+* `0x03`: trip data
+* `0x04`: transaction data
+* `0x06`: on an unused card this is all `00`, on a used card this has data.
+
 
 ## Other notes
 
