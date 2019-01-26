@@ -24,9 +24,12 @@ The card responds to EMV `GET PROCESSING OPTIONS` request (`80a8000002830000`) w
 
 This is a variant of the [[T-Money]] application:
 
+* All costs are in cents of the New Zealand Dollar.
 * [[T-Money]] `GET BALANCE` (`90 4c 0000 04`) has the card balance in cents of the New Zealand Dollar (as opposed to KRW).
 * There is an additional `GET RECORD` command (`90 78 rr00 10`). The Snapper mobile app tries to read this (records `0-f`), but appears to contain no data?
 * Selecting the [[T-Money]] application to read file IDs doesn't work -- only SFI works
+
+The files are a different bit layout to [[T-Money]].
 
 SFI files:
 
@@ -34,7 +37,33 @@ SFI files:
 * `0x04`: transaction data
 * `0x06`: on an unused card this is all `00`, on a used card this has data.
 
-The files are a different bit layout to [[T-Money]].
+The trip data (SFI 3 records) and balance data (SFI 4 records) should be treated as a pair.
+
+### SFI file 3 (trip data)
+
+Each record is 51 (0x34) bytes long.
+
+Start byte | End byte | Length | Meaning
+-----------|----------|--------|---------
+0          | 0        | 1      | Unknown, always `0x01`
+1          | 1        | 1      | Byte length of the transaction (always `0x32`)
+4          | 4        | 1      | Trip ID in journey (for transfers)
+5          | 5        | 1      | Journey ID
+13         | 19       | 7      | Timestamp ([[T-Money]] format)
+
+
+### SFI file 4 (balance data)
+
+Records are 46 (0x2e) bytes long.
+
+Start byte | End byte | Length | Meaning
+-----------|----------|--------|---------
+0          | 0        | 1      | Transaction type (1 = trip, 2 = topup)
+1          | 1        | 1      | Byte length of the transaction (always `0x2c`)
+2          | 5        | 4      | Balance after transaction (int32)
+14         | 18.5     | 4.5    | Agency ID (binary-coded decimal)
+19         | 19       | 1      | Cost (int32)
+26         | 46       | 20     | `FF`
 
 ## Other notes / trivia
 
