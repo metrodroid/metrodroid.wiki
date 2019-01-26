@@ -61,8 +61,9 @@ Start byte | End byte | Length | Meaning
 0          | 0        | 1      | Transaction type (1 = trip, 2 = topup)
 1          | 1        | 1      | Byte length of the transaction (always `0x2c`)
 2          | 5        | 4      | Balance after transaction (int32)
+6          | 9        | 4      | Transaction counter
+10         | 13       | 4      | Cost (int32)
 14         | 18.5     | 4.5    | Agency ID (binary-coded decimal)
-19         | 19       | 1      | Cost (int32)
 26         | 46       | 20     | `FF`
 
 ## Other notes / trivia
