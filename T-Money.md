@@ -4,22 +4,41 @@ They are ISO7816-based cards. The application has ID `d4100000030001` with ISO78
 
 A variant of T-Money is used by [[Snapper Plus cards (Wellington, New Zealand)|Snapper]].
 
-# Balance command
+## Applications
 
-Class: 90
-Command: 4c
-P1: 0
-P2: 0
+### d4100000030001
 
-Returns 4 bytes representing balance in big-endian in wons.
+This is the main T-Money application (KS X 6923/6924).
 
 All date/times are BCD-encoded YYYYMMDD[HHMMSS].
 
-Files are in directory #d4100000030001, for short DIR
-# File DIR:1
-# File DIR:2
-# File DIR:3
-# File DIR:4
+#### FCI, tag b0
+
+Start byte | End byte | Length | Meaning
+-----------|----------|--------|---------
+4          | 12       | 8      | Card number (binary-coded decimal)
+17         | 18       | 2      | Year of issue (binary-coded decimal)
+19         | 19       | 1      | Month of issue (binary-coded decimal)
+
+#### Balance command
+
+* Class: 90
+* Command: 4c
+* P1: 0
+* P2: 0
+
+Returns 4 bytes representing balance in big-endian in wons.
+
+#### Directory d4100000030001
+
+##### File 1
+
+##### File 2
+
+##### File 3
+
+##### File 4
+
 Transaction records. Each record has following layout:
 
 Start byte | End byte | Length | Meaning
@@ -35,4 +54,9 @@ Start byte | End byte | Length | Meaning
 40         | 43       | 4      | Unknown
 44         | 45       | 2      | Always zero
 
-# File DIR:5
+##### File 5
+
+
+## References
+
+* KS X 6923 / 6924 (only available in Korean)
