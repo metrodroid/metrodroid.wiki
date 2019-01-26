@@ -39,7 +39,7 @@ SFI files:
 
 The trip data (SFI 3 records) and balance data (SFI 4 records) should be treated as a pair.
 
-### SFI file 3 (trip data)
+#### SFI file 3 (trip data)
 
 Each record is 51 (0x34) bytes long.
 
@@ -52,7 +52,7 @@ Start byte | End byte | Length | Meaning
 13         | 19       | 7      | Timestamp ([[T-Money]] format)
 
 
-### SFI file 4 (balance data)
+#### SFI file 4 (balance data)
 
 Records are 46 (0x2e) bytes long.
 
