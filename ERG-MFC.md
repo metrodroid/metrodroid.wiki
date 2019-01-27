@@ -88,8 +88,6 @@ First | Last | Length | Field description
 
 #### Purse record types
 
-* 
-
 Type   | Description
 -------|------------------
 `0x02` | Free transfer marker (Christchurch) ??
