@@ -2,7 +2,12 @@ ERG was an Australian developer of automated fare collection systems. They renam
 
 There are a number of MIFARE Classic based ticketing systems built by ERG.
 
-Metrodroid implements support for [[Manly Fast Ferry]] in v2.9.22. There is a "generic" reader in v2.9.33, which also supports [[Metrocard (Christchurch)]].
+## Milestones
+
+Metrodroid Version | Description
+-------------------|------------------
+v2.9.22            | Added as [[Manly Fast Ferry]]
+v2.9.33            | Adds [[Metrocard (Christchurch)]] and "generic" ERG support
 
 ## Agency IDs / Deployments
 
@@ -44,6 +49,7 @@ All data on the card is big endian.  Record lengths are shown in bytes, inclusiv
 First | Last | Length | Field description
 ------|------|--------|-------------------
 0     | 6    | 7      | Magic: `32 32 00 00 00 01 01`
+7     | 9    | 3      | `00`
 10    | 13   | 4      | Card number; some older cards don't use this field, and have the first three bytes set to `0x00` instead.
 14    | 15   | 2      | `0F FF`
 
@@ -51,9 +57,13 @@ First | Last | Length | Field description
 
 First | Last | Length | Field description
 ------|------|--------|-------------------
+0     | 1    | 2      | `02 03` (unknown)
 2     | 3    | 2      | Agency ID
+4     | 4    | 1      | `01` (unknown)
 5     | 6    | 2      | Card epoch, expressed in days since 2000-01-01
 7     | 10   | 4      | Card number
+11    | 12   | 2      | _unknown, varies per card_
+13    | 15   | 3      | `00`
 
 ### Balance records
 
@@ -68,12 +78,17 @@ First | Last | Length | Field description
 
 First | Last | Length | Field description
 ------|------|--------|-------------------
+0     | 0    | 1      | Unknown (`00`: unused, used sectors have `01` or `02`)
 1     | 2    | 2      | Agency ID ([[Metrocard (Christchurch)]] may use this to refer to operators)
-3     | 3    | 1      | See _Purse record types_
+3     | 3    | 1      | Purse record type (see below)
 4     | 7    | 4      | Timestamp of transaction.
-8     | 11   | 4      | Value of the transaction, in cents.
+8     | 11   | 4      | Value of the transaction, in cents (not used for record type = `0x02`)
+12    | 15   | 4      | `00`
+
 
 #### Purse record types
+
+* 
 
 Type   | Description
 -------|------------------
