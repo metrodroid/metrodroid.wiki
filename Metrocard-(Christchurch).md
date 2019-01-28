@@ -2,10 +2,18 @@
 
 **Metrocard** is the smart-card ticketing system in use in Christchurch, New Zealand. It is operated by Environment Canterbury.
 
-This is an [[ERG MIFARE Classic card|ERG MFC]].
+There are two card generations in active use:
 
-Metrodroid implements support for it in v2.9.33.
+1. [[MIFARE Classic card system, built by ERG|ERG MFC]].  These are purple (like what is pictured above).
 
-**Note:** Environment Canterbury also have a Timaru Metrocard. It is probably similar to the Christchurch Metrocard, but no samples of it have been obtained by the developers.
+   Metrodroid implements support for it in v2.9.33.
 
-**Note:** Newer cards are [[DESFire EV1 with no open files|Unsupportable cards]] (ie: not readable at this time).  A future version of Metrodroid will detect this accordingly.
+   These cards are no longer available for purchase as of 2016.
+
+2. [[DESFire EV1 with no open files, built by INIT|Unsupportable cards]].  These have artwork on them.
+
+   [[This card format is not supportable|Unsupportable cards]]. A future version of Metrodroid will detect these and act accordingly.
+
+Both generations of the card still work on the agency's new readers supplied by INIT.
+
+**Note:** Environment Canterbury also have a Timaru Metrocard. It is _probably_ similar to the Christchurch Metrocard, but no samples of it have been obtained by the developers.
