@@ -2,6 +2,13 @@ ERG was an Australian developer of automated fare collection systems. They renam
 
 There are a number of MIFARE Classic based ticketing systems built by ERG.
 
+## Agency IDs / Deployments
+
+Agency ID | Name                         | Quirks / notes
+----------|------------------------------|---------
+`0x0136`  | [[Metrocard (Christchurch)]] | Card number is printed in decimal. Agency uses INIT readers, which support both ERG MFC and a new DESFire media.
+`0x0227`  | [[Manly Fast Ferry]]         | Card number is printed in hexadecimal.
+
 ## Milestones
 
 Metrodroid Version | Description
@@ -9,13 +16,6 @@ Metrodroid Version | Description
 v2.9.22            | Added as [[Manly Fast Ferry]]
 v2.9.33            | Adds [[Metrocard (Christchurch)]] and "generic" ERG support
 (unreleased)       | Adds index support, shows free trips/transfers on [[Metrocard (Christchurch)]]
-
-## Agency IDs / Deployments
-
-Agency ID | Name                         | Quirks
-----------|------------------------------|---------
-`0x0136`  | [[Metrocard (Christchurch)]] | Card number is printed in decimal
-`0x0227`  | [[Manly Fast Ferry]]         | Card number is printed in hexadecimal
 
 ## Keying
 
