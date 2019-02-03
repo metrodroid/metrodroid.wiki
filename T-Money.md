@@ -29,8 +29,8 @@ Start byte | End byte | Length | Meaning
 27         | 30       | 4      | `BALMAX`
 31         | 32       | 2      | `BRA` (binary-coded decimal)
 33         | 36       | 4      | `MMAX`
-37         | 37       | 1      | `DISRATE`
-38         | 37       | 1      | `DISRATE`
+37         | 37       | 1      | `TCODE`
+38         | 37       | 1      | `CCODE`
 39         | 46       | 8      | `RFU`
 
 
