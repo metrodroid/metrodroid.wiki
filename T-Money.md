@@ -1,6 +1,12 @@
-T-Money is a system used in South Korea.
+**T-Money** (티머니) is a payment system used in South Korea.  Like [[IC]] (used in Japan), there are multiple issuers' cards which are compatible with T-Money.
 
-They are ISO7816-based cards. The application has ID `d4100000030001` with ISO7816 files and few own commands.
+This is not to be confused with the earlier "U-Pass" (유패스), which was the first first MIFARE Classic-based transit ticketing system, introduced in 1996).
+
+There are multiple types of cards in use:
+
+* Single journey ticket: unknown -- does not appear to read successfully.
+
+* T-Money (contactless pre-paid/post pay IC card): These are ISO7816-based cards, with a data format and some extra proprietary commands defined in KS X 6923/6924.  Their AID is `d4100000030001`.
 
 A variant of T-Money is used by [[Snapper Plus cards (Wellington, New Zealand)|Snapper]].
 
@@ -25,72 +31,13 @@ Start byte | End byte | Length | Meaning
 17         | 20       | 4      | `DISS` Date of issue (YYYYMMDD, binary-coded decimal)
 21         | 24       | 4      | `DEXP` Expiry date (YYYYMMDD, binary-coded decimal)
 25         | 25       | 1      | `USERCODE` Card-holder identification code
-26         | 26       | 1      | `DISRATE` Discount code
-27         | 30       | 4      | `BALMAX`
+26         | 26       | 1      | `DISRATE` Discount rate ID
+27         | 30       | 4      | `BALMAX` Maximum balance that may be applied to the card
 31         | 32       | 2      | `BRA` (binary-coded decimal)
 33         | 36       | 4      | `MMAX`
-37         | 37       | 1      | `TCODE` Carrier ID
-38         | 37       | 1      | `CCODE` Credit Card company ID
-39         | 46       | 8      | `RFU`
-
-
-##### `CARDTYPE`
-
-* `0x10`: Post-pay card
-* `0x15`: Mobile post-pay card
-* Other values reserved for future use
-
-##### `ALG`
-
-* `0x00`: SEED
-* `0x10`: 3DES
-* Other values reserved for future use
-
-##### `IDCENTER`
-
-* `0x00`: _reserved_
-* `0x01`: Korea Financial Telecommunications and Clearings Institute (금융결제원)
-* `0x02`: A-CASH (?) (에이캐시) (Also used by [[Snapper]])
-* `0x03`: Mybi (마이비)
-* `0x04`: _reserved_
-* `0x05`: V-Cash (?) (브이캐시)
-* `0x06`: Mondex Korea (몬덱스코리아)
-* `0x07`: Korea Expressway Corporation (한국도로공사)
-* `0x08`: Korea Smart Card Corporation (한국스마트카드)
-* `0x09`: KORAIL Networks (코레일네트웍스)
-* `0x0a`: _reserved_
-* `0x0b`: EB Card Corporation (이비카드)
-* `0x0c`: Seoul Metropolitan Bus Transport Business Association (서울특별시버스운송사업조합)
-* `0x0d`: Cardnet (카드넷)
-
-##### `USERCODE`
-
-* `0x01`: Normal (일반)
-* `0x02`: Child (어린이)
-* `0x03`: _reserved_
-* `0x04`: Youth (청소년)
-* `0x05`: _reserved_
-* `0x06`: "route" (?) (경로)
-* `0x07` - `0x0e`: _reserved_
-* `0x0f`: Test (테스트)
-* `0xff`: Inactive (비활성)
-
-##### `DISRATE`
-
-* `0x10`: Disabled, basic (장애, 기본)
-* `0x11`: Disabled, companion (장애, 동반 무임)
-* `0x12` - `0x1f`: _reserved_
-* `0x20`: "Well" ?, basic (유공, 기본)
-* `0x21`: "Well" ?, companion (유공, 동반 무임)
-* `0x22` - `0x2f`: _reserved_
-
-##### `TCODE`
-
-* `0x01`: SK Telecom
-* `0x02`: KT (Korea Telecom)
-* `0x03`: LG Uplus
-
-##### `CCODE`
+37         | 37       | 1      | `TCODE` Telecommunications carrier ID
+38         | 37       | 1      | `CCODE` Credit card/bank company ID
+39         | 46       | 8      | `RFU` _reserved_
 
 #### Balance command
 
@@ -129,10 +76,73 @@ Start byte | End byte | Length | Meaning
 
 ##### File 5
 
+## IDs
+
+These values are specific to T-Money, unless otherwise specified. Other users of KS X 6923 may assign different meanings to these values.
+
+### `CARDTYPE`
+
+* `0x10`: Post-pay card
+* `0x15`: Mobile post-pay card
+* Other values reserved for future use
+
+### `ALG` (Encryption algorithms)
+
+* `0x00`: [SEED](https://en.wikipedia.org/wiki/SEED)
+* `0x10`: [3DES](https://en.wikipedia.org/wiki/Triple_DES)
+* Other values reserved for future use
+
+### `IDCENTER` (Issuer ID)
+
+* `0x00`: _reserved_
+* `0x01`: Korea Financial Telecommunications and Clearings Institute (금융결제원)
+* `0x02`: A-CASH (?) (에이캐시) (Also used by [[Snapper]])
+* `0x03`: Mybi (마이비)
+* `0x04`: _reserved_
+* `0x05`: V-Cash (?) (브이캐시)
+* `0x06`: Mondex Korea (몬덱스코리아)
+* `0x07`: Korea Expressway Corporation (한국도로공사)
+* `0x08`: Korea Smart Card Corporation (한국스마트카드)
+* `0x09`: KORAIL Networks (코레일네트웍스)
+* `0x0a`: _reserved_
+* `0x0b`: EB Card Corporation (이비카드)
+* `0x0c`: Seoul Bus Transport Association (서울특별시버스운송사업조합)
+* `0x0d`: Cardnet (카드넷)
+
+### `USERCODE` (Card-holder ID)
+
+* `0x01`: Normal (일반)
+* `0x02`: Child (어린이)
+* `0x03`: _reserved_
+* `0x04`: Youth (청소년)
+* `0x05`: _reserved_
+* `0x06`: "route" (?) (경로)
+* `0x07` - `0x0e`: _reserved_
+* `0x0f`: Test (테스트)
+* `0xff`: Inactive (비활성)
+
+### `DISRATE` (Discount rate ID)
+
+* `0x10`: Disabled, basic (장애, 기본)
+* `0x11`: Disabled, companion (장애, 동반 무임)
+* `0x12` - `0x1f`: _reserved_
+* `0x20`: "Well" ?, basic (유공, 기본)
+* `0x21`: "Well" ?, companion (유공, 동반 무임)
+* `0x22` - `0x2f`: _reserved_
+
+### `TCODE` (Telecommunications carrier ID)
+
+* `0x01`: SK Telecom
+* `0x02`: KT (Korea Telecom)
+* `0x03`: LG Uplus
+
+### `CCODE` (Credit card / bank ID)
+
+TODO
 
 ## References
 
-* KS X 6923 / 6924 (only available in Korean)
+* [KS X 6923](https://kssn.net/StdKS/ks_detail.asp?k1=X&k2=6923-1&k3=4) / 6924 (only available in Korean)
 * [TTAK.KO 12.0240](http://www.tta.or.kr/include/Download.jsp?filename=stnfile/TTAK.KO-12.0240_[2].pdf) (in Korean)
 
   Section 10 (모바일 후불 파일시스템 / `com.moiba.applet.credittransport`) describes AID `d4100000030001`.
