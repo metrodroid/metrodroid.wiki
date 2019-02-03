@@ -8,7 +8,7 @@ There are two types of cards:
 
 This discusses the **Snapper plus** exclusively.
 
-Metrodroid detects this as a [[T-Money]] card, and shows the balance (in cents) as KRW rather than NZD.
+Metrodroid detects this as a [[T-Money]] card, and shows the balance (in cents) as KRW rather than NZD.  Better support for this card is being implemented in [PR 362](https://github.com/micolous/metrodroid/pull/362).
 
 ## Applications
 
