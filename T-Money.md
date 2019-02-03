@@ -25,12 +25,12 @@ Start byte | End byte | Length | Meaning
 17         | 20       | 4      | `DISS` Date of issue (YYYYMMDD, binary-coded decimal)
 21         | 24       | 4      | `DEXP` Expiry date (YYYYMMDD, binary-coded decimal)
 25         | 25       | 1      | `USERCODE` Card-holder identification code
-26         | 26       | 1      | `DISRATE`
+26         | 26       | 1      | `DISRATE` Discount code
 27         | 30       | 4      | `BALMAX`
 31         | 32       | 2      | `BRA` (binary-coded decimal)
 33         | 36       | 4      | `MMAX`
-37         | 37       | 1      | `TCODE`
-38         | 37       | 1      | `CCODE`
+37         | 37       | 1      | `TCODE` Carrier ID
+38         | 37       | 1      | `CCODE` Credit Card company ID
 39         | 46       | 8      | `RFU`
 
 
@@ -48,15 +48,49 @@ Start byte | End byte | Length | Meaning
 
 ##### `IDCENTER`
 
-* `0x00`: Reserved
+* `0x00`: _reserved_
 * `0x01`: Korea Financial Telecommunications and Clearings Institute (금융결제원)
-* `0x02`: A-CASH (?) (에이캐시)
+* `0x02`: A-CASH (?) (에이캐시) (Also used by [[Snapper]])
 * `0x03`: Mybi (마이비)
-* `0x04`: Reserved
+* `0x04`: _reserved_
 * `0x05`: V-Cash (?) (브이캐시)
 * `0x06`: Mondex Korea (몬덱스코리아)
+* `0x07`: Korea Expressway Corporation (한국도로공사)
+* `0x08`: Korea Smart Card Corporation (한국스마트카드)
+* `0x09`: KORAIL Networks (코레일네트웍스)
+* `0x0a`: _reserved_
+* `0x0b`: EB Card Corporation (이비카드)
+* `0x0c`: Seoul Metropolitan Bus Transport Business Association (서울특별시버스운송사업조합)
+* `0x0d`: Cardnet (카드넷)
 
-* `0x0a`: Reserved
+##### `USERCODE`
+
+* `0x01`: Normal (일반)
+* `0x02`: Child (어린이)
+* `0x03`: _reserved_
+* `0x04`: Youth (청소년)
+* `0x05`: _reserved_
+* `0x06`: "route" (?) (경로)
+* `0x07` - `0x0e`: _reserved_
+* `0x0f`: Test (테스트)
+* `0xff`: Inactive (비활성)
+
+##### `DISRATE`
+
+* `0x10`: Disabled, basic (장애, 기본)
+* `0x11`: Disabled, companion (장애, 동반 무임)
+* `0x12` - `0x1f`: _reserved_
+* `0x20`: "Well" ?, basic (유공, 기본)
+* `0x21`: "Well" ?, companion (유공, 동반 무임)
+* `0x22` - `0x2f`: _reserved_
+
+##### `TCODE`
+
+* `0x01`: SK Telecom
+* `0x02`: KT (Korea Telecom)
+* `0x03`: LG Uplus
+
+##### `CCODE`
 
 #### Balance command
 
