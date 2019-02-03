@@ -145,4 +145,4 @@ TODO
 * [KS X 6923](https://kssn.net/StdKS/ks_detail.asp?k1=X&k2=6923-1&k3=4) / 6924 (only available in Korean)
 * [TTAK.KO 12.0240](http://www.tta.or.kr/include/Download.jsp?filename=stnfile/TTAK.KO-12.0240_[2].pdf) (in Korean)
 
-  Section 10 (모바일 후불 파일시스템 / `com.moiba.applet.credittransport`) describes AID `d4100000030001`.
+  This describes KS X 6923/6924 applets to be embedded in a mobile phone SIM card -- but this also describes most of the data format and command set for regular cards as well.  Section 10 (모바일 후불 파일시스템 / `com.moiba.applet.credittransport`) describes AID `d4100000030001`.
