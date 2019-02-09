@@ -1,1 +1,1 @@
-*Metrodroid* and it's authors are not affiliated with any public transit agency.
+*Metrodroid* and its authors are not affiliated with any public transit agency.
