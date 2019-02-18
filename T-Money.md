@@ -1,6 +1,6 @@
 **T-Money** (티머니) is a payment system used in South Korea.  Like [[IC|IC (Japan)]] (used in Japan), there are multiple issuers' cards which are compatible with T-Money.
 
-This is not to be confused with the earlier "U-Pass" (유패스), which was the first first MIFARE Classic-based transit ticketing system, introduced in 1996).
+This is not to be confused with the earlier "U-Pass" (유패스), which was the first MIFARE Classic-based transit ticketing system, introduced in 1996).
 
 There are multiple types of cards in use:
 
