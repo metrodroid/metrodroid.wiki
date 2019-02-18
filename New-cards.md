@@ -8,7 +8,7 @@ We write this software for fun (and endorphins), and release it for free.  There
 
 **If you open issues here _only_ asking for a card by name,** not providing _any useful, technical information_, or are otherwise "looking to generate interest in your city's system", _your issue will be removed, and you will be blocked on GitHub_.
 
-Dealing with these things takes up time that could be spent on _improving Metrodroid_.  It does not spark joy.
+Dealing with these things takes up time that could be spent on _improving Metrodroid_.  [It does not spark joy.](https://the-pastry-box-project.net/charlie-robbins/2014-january-5)
 
 **Conversely,** if you:
 
