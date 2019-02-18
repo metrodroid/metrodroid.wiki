@@ -1,44 +1,91 @@
-# Supporting new cards
+## Supporting a new card
 
-**There is no single standard way*️⃣** which is used to represent the data on your public transit smartcard.  Practically every card is different, in every city in the world.  There is a significant time investment required for each card, as well as hundreds of card dumps from different cards.
+**There is no single standard way** which is used to represent the data on your public transit smartcard.  For the most part, every card is different, in every city in the world.
 
-If you open issues here **only** asking for a card by name, not providing any information, or are otherwise "looking to generate interest in your city's system", _I will remove your issue and block you on GitHub⭐️_. You should try somewhere else to generate interest of someone who can help (eg: forums, city subreddits).
+Typically, it takes on the order of weeks of time investment for each new card system, and it requires dozens of annotated card dumps from different cards.
 
-If you have information, and have made a reasonable effort to understand the format first, or need help using the tools I've written, I'm happy to work with you. :)
+We write this software for fun (and endorphins), and release it for free.  There's no advertising, and no dollars changing hands.  There's just hundreds of hours of (reverse) engineering effort going into _opening data that should have been open in the first place, just because we can_.
 
-*️⃣ There are many standards for public transport ticketing at a data layer, and interoperability is often not mandated.
+**If you open issues here _only_ asking for a card by name,** not providing _any useful, technical information_, or are otherwise "looking to generate interest in your city's system", _your issue will be removed, and you will be blocked on GitHub_.
 
-⭐️ I write this software for fun and release it for free. Beggars are not fun to deal with, and leech time that could be used to meaningfully improve the software or help more worthy causes. Blocked users continue to have source code access.
+Dealing with these things takes up time that could be spent on _improving Metrodroid_.  It does not spark joy.
 
-## What's on a card?
+**Conversely,** if you:
 
-This is what the data on a typical public transit smart card looks like:
+* have useful, technical information (such as documentation or specifications)
+* have made a reasonable effort to understand a card format yourself
+* have made good quality notes on what you've got
+* need help using tools that are _part of this project_ ([[cracking keys]] doesn't count)
+
+then I'm happy to work with you! :)
+
+## Is a card even supportable?
+
+**See also:** [[Unsupportable Cards]]
+
+In order to add a new card, the card needs to be readable:
+
+* it may be unreadable as a result of authentication requirements on the card
+* ...that can _sometimes_ be cracked
+* it may be encrypted at rest
+* it may be used as simple storage
+* ...or may use structured storage features of the card (eg: "value files")
+* ...or may have custom [Java Card](https://en.wikipedia.org/wiki/Java_Card) applications running on the card
+* ...or may not have any storage at all!
+
+All of these factors impact how hard it is to read data off your card in the first place.
+
+Your first step should be to try reading your unknown card with Metrodroid.  Metrodroid contains a great deal of logic for dumping cards, and will save it to internal storage before trying to parse it.
+
+Once you have some data, you can start iterating and start working on parsing.
+
+## So you can read it, but can you parse it?
+
+This is what the raw data looks like on a [[Cubic Nextfare MFC]] card that I've been able to crack. This isn't possible to crack with a regular Android device.
 
 ![Picture of card dump in hex editor](https://cloud.githubusercontent.com/assets/246847/12015925/e77f8efa-ad93-11e5-98f8-3b52863b7ee1.png)
 
-These cards have around 1 - 4 kilobytes of storage space.  Sometimes it is made unreadable by authentication requirements on the card (but this can sometimes be cracked), or is encrypted at rest.
+Metrodroid tries a number of different parsers -- and sometimes you can get lucky.
 
-## What about ticketing system vendors?
+If it turns out that a reader Metrodroid _almost_ works on your city's card, then please get in touch with technical details, card dumps and travel logs.
 
-While there are few companies who offer contactless public transport ticketing systems (eg: ACS, Cubic, ERG, Vix), they all have customisations for each of their _clients_ (that is, the transport agency).  The scope of those customisations varies depending on business requirements (eg: fare structures).
+### What about ticketing system vendors?
 
-This means that cards in use at one agency can have a completely different format from the another, even if they are designed by the same ticketing vendor.  They can also make different data available.  For example, [[Opal]] and 2nd-generation [[Oyster]] cards are both built by Cubic on MIFARE DESFire, but Opal allows significantly more data access, and they have different data layouts.
+While there are a small number of vendors who offer public transport ticketing systems (eg: ACS, Cubic, ERG, INIT, Vix), each deployment has customisations for their _clients_ (that is, the transit agency).  The scope of these customisations varies depending on business requirements (eg: fare structures).
 
-There are different _generations_ of card systems in use, using physical different card technologies, sometimes simultaneously (eg: 1st and 2nd-generation [[Oyster]] cards).
+This means that cards in use at one agency can have a completely different format from the another, even if they are designed by the same ticketing vendor.
 
-There are systems where the operating contract has changed hands between vendors during the operational life.  For example, [[Clipper]] was developed by ERG (and many ERG designed fareboxes are in use), but is now maintained by Cubic (and most Value-Add machines are designed by Cubic).
+Some practical examples of this, and other complexities:
 
-There are also systems that have been built entirely from scratch (eg: [[Myki]]), just to make things more complex.
+* [[Clipper]] had its operating contract change during operation, and both ERG (old vendor) and Cubic (new vendor) equipment is in active use.
 
-## Is a card supportable?
+* [[Oyster]] uses Cubic Nextfare, but has multiple generations of cards in deployment (MIFARE Classic and DESFire).
 
-In order to add a new card, first it must be determined if the card is readable.
+* [[Opal]] and 2nd-generation [[Oyster]] cards are both built by Cubic on MIFARE DESFire, but [[Oyster]] allows no data access.
 
-Many cards are locked or encrypted to prevent access to the data on the card.  There are tools which can break the encryption in some circumstances, but this is not guaranteed with newer cards.
+* [[Metrocard (Christchurch)]] switched to INIT in around 2015, and their readers work with both the older [[ERG MFC]] system and their new DESFire cards which allow no data access.
 
-Some cards don't have useful data on them at all.
+* [[Shenzhen Tong]] has both FeliCa cards that are similar to Hong Kong's [[Octopus]], and a new generation of cards that is similar to what is used in other cities in China.
 
-## What data is required to support a card?
+* [[Myki]] was developed entirely from scratch, because of [reasons](https://www.audit.vic.gov.au/report/operational-effectiveness-myki-ticketing-system).
+
+Sometimes, you get some (small) wins in other places:
+
+* Los Angeles TAP card was easier to understand because of the work that went into reverse engineering Brisbane's Go Card.  They both are [[Cubic Nextfare MFC]] systems, and findings from Los Angeles (with very detailed logs and dumps provided by a Metrodroid user) helped with Brisbane.
+
+* [[Metrocard (Christchurch)]] was easier to understand because of work that went into reverse engineering the [[Manly Fast Ferry]] smartcard.  They are both [[ERG MFC]] systems.
+
+* [[Metrocard (Adelaide)]] uses a variant of the [[Calypso]] format, despite there being no apparent mandate for it.
+
+Sometimes it's a mixed bag:
+
+* [[Snapper]] "plus" cards implement a modified version of the South Korean [[T-Money]] application. This made it easier to read (after fixing some bugs), but the modifications require custom code.
+
+### What about standards?
+
+There are a few different standards for interoperability (eg: Calypso, CEPAS, IC, ITSO, KS6923), but these are an exception.  Only a small number of governments actually have these requirements.
+
+### What other information is required to support a card?
 
 Once the data is accessible, it must then be understood so that it can be made human-readable.
 
@@ -60,13 +107,17 @@ In some rare circumstances, the public transit agency will document the card for
 
 If you are interested in reverse engineering cards, and want to write new providers, patches are happily accepted.  There are [[some useful tools to help in the "extra" folder|Reverse engineering]] in this source repository which will allow you to find the data's structure.
 
-If you understand the format to the point you can either write some documentation and/or demo code that reads dumps from the cards, I'm happy to help get the code into Java and within Metrodroid's frameworks.  This normally needs a large amount of data for each format to validate edge cases: tens of card dumps from many cards for simple balance reading, hundreds of card dumps from many cards for more complex trip reading.
+If you understand the format to the point you can either write some documentation and/or demo code that reads dumps from the cards, I'm happy to help get the code into Java (and within Metrodroid's frameworks.  This normally needs a large amount of data for each format to validate edge cases: tens of card dumps from many cards for simple balance reading, hundreds of card dumps from many cards for more complex trip reading.
 
 ## Ultimatums will be met with apathy
 
-If you open a request for a new card, and the only information you provide is the name of it, this cannot not be worked on.  If you do not provide data, it will definitely not be worked on.  Please do some research first to find out if it is readable, and supply data.
+If you open a request for a new card, and the _only_ information you provide is the name of it, this literally cannot not be worked on.  _Your issue will be deleted, and you will be blocked from opening further issues._
+
+See _What other information is required to support a card?_ for what information is required to actually start working on this stuff.
 
 Comments like this will be met with apathy:
+
+* I want to find out if anyone else in my city will write it for me!
 
 * My city has X million people living in it!
 
@@ -74,9 +125,9 @@ Comments like this will be met with apathy:
 
 * I will give you 1-star reviews if you don't!
 
-* I live in [[Melbourne|Myki]], [which is the most liveable city in the world for 37 years in a row](http://www.abc.net.au/news/2016-08-18/melbourne-ranked-worlds-most-liveable-city-for-sixth-year/7761642), [[our public transit card|Myki]] cost more than [Burj Khalifa](https://en.wikipedia.org/wiki/Burj_Khalifa), so you must add support for it!!11one
+* I live in [[Melbourne|Myki]], [which if you didn't know, is the most liveable city in the world](http://www.abc.net.au/news/2016-08-18/melbourne-ranked-worlds-most-liveable-city-for-sixth-year/7761642), [[our public transit card|Myki]] cost more than [Burj Khalifa](https://en.wikipedia.org/wiki/Burj_Khalifa), and so definitely is more sophisticated than your average city and so you must work on it!
 
-The issue tracker is not a forum for generating interest, and I will remove and block issues of this nature.  Try local communities or your city's subreddit instead.
+**The issue tracker is not a forum for "generating interest",** and issues of this nature will be removed and you will be blocked.  Try local communities or your city's subreddit instead.
 
 ## Looking online is cheating
 
