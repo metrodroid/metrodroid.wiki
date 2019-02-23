@@ -22,6 +22,11 @@ Shenzhen Tong cards have System Code `0x8005` and Service Code `0x0118`.
 
 First | Last | Length | Field description
 -----:|-----:|-------:|------------------------------------
-0     | 4    | 4      | Balance in 0.1 dollar units plus 350  (eg: `401` = `5.1 HKD`)
+0     | 4    | 4      | Balance in units of 0.1 HKD, plus 500  (eg: `551` = `5.1 HKD`)
 
-> **Note:** For Shenzhen Tong, the balance is in `CNY` rather than `HKD`.
+**Note:** For Shenzhen Tong, the balance is in `CNY` rather than `HKD`.
+
+**Note:** As of 2017-10, [cards allow a negative balance of up to 50 HKD][octopus-negative] (previously 35 HKD). This results in the balance being encoded differently.
+
+
+[octopus-negative]: https://www.octopus.com.hk/en/consumer/customer-service/faq/get-your-octopus/about-octopus.html#3532
