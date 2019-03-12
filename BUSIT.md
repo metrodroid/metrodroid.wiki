@@ -1,8 +1,12 @@
 **BUSIT** is the public transit smart card used in Hamilton City and the greater Waikato Region, New Zealand.
 
+Metrodroid v2.9.38 adds support for this card.
+
 ## Keying
 
 The card technology is MIFARE Classic 1K (likely Fudan Microelectronics FM11RF08). All sectors use a default Key A and B (`FF FF FF FF FF FF`).
+
+Because this is a factory-default key, one does not need additional encryption keys to be able to read this card.
 
 ## Sector Layout
 
