@@ -1,4 +1,4 @@
-**BUSIT** is the public transit smart card used in Hamilton and Waikato, New Zealand.
+**BUSIT** is the public transit smart card used in Hamilton City and the greater Waikato Region, New Zealand.
 
 ## Keying
 
