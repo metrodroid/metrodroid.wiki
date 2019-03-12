@@ -2,6 +2,7 @@
 
 **Currently in development**
 
+* [Adds support](https://github.com/micolous/metrodroid/pull/364) for Waikato [[BUSIT]] :new_zealand: 
 * Adds menu item to deduplicate scans
 * [[Go (SEQ)]]: Add many new station IDs
 * [[Metrocard (Adelaide)]]: Adds new route IDs
