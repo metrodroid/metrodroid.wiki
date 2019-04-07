@@ -16,9 +16,16 @@ A variant of T-Money is used by [[Snapper Plus cards (Wellington, New Zealand)|S
 
 This is the main T-Money application (KS X 6923/6924).
 
-All date/times are BCD-encoded YYYYMMDD[HHMMSS].
+* All date and times are BCD-encoded:
 
-#### FCI, tag b0
+  * `YYYYMMDD` for dates
+  * `YYYYMMDDHHMMSS` for timestamps (date + time)
+
+* All currency values are in won (or cents, for [[Snapper]])
+
+Selecting the application returns the `FCI` (BER TLV tag `6f`). Inside is the purse information (tag `b0`)
+
+#### FCI (`6f`), tag b0: Purse information
 
 Start byte | End byte | Length | Meaning
 -----------|----------|--------|---------
@@ -28,13 +35,13 @@ Start byte | End byte | Length | Meaning
 3          | 3        | 1      | `IDCENTER` Issuer ID, allocated by Korea Electronic Payment Industry Association
 4          | 11       | 8      | `CSN` Card number (binary-coded decimal), issuer ID is first three bytes
 12         | 16       | 5      | `IDTR` Card usage authentication ID (binary-coded decimal)
-17         | 20       | 4      | `DISS` Date of issue (YYYYMMDD, binary-coded decimal)
-21         | 24       | 4      | `DEXP` Expiry date (YYYYMMDD, binary-coded decimal)
+17         | 20       | 4      | `DISS` Date of issue
+21         | 24       | 4      | `DEXP` Expiry date
 25         | 25       | 1      | `USERCODE` Card-holder identification code
 26         | 26       | 1      | `DISRATE` Discount rate ID
 27         | 30       | 4      | `BALMAX` Maximum balance that may be applied to the card
-31         | 32       | 2      | `BRA` (binary-coded decimal)
-33         | 36       | 4      | `MMAX`
+31         | 32       | 2      | `BRA` Branch code (binary-coded decimal)
+33         | 36       | 4      | `MMAX` One-time transaction limit
 37         | 37       | 1      | `TCODE` Telecommunications carrier ID
 38         | 37       | 1      | `CCODE` Credit card/bank company ID
 39         | 46       | 8      | `RFU` _reserved_
@@ -46,7 +53,7 @@ Start byte | End byte | Length | Meaning
 * P1: 0
 * P2: 0
 
-Returns 4 bytes representing balance in big-endian in wons.
+Returns 4 bytes representing balance in big-endian in won.
 
 #### Directory d4100000030001
 
@@ -82,6 +89,7 @@ These values are specific to T-Money, unless otherwise specified. Other users of
 
 ### `CARDTYPE`
 
+* `0x00`: Pre-paid card
 * `0x10`: Post-pay card
 * `0x15`: Mobile post-pay card
 * Other values reserved for future use
@@ -138,7 +146,17 @@ These values are specific to T-Money, unless otherwise specified. Other users of
 
 ### `CCODE` (Credit card / bank ID)
 
-TODO
+* `0x01`: [KB Kookmin Bank](https://en.wikipedia.org/wiki/KB_Financial_Group_Inc) (국민)
+* `0x02`: [Nonghyup Bank](https://en.wikipedia.org/wiki/Nonghyup_Bank) (농협)
+* `0x03`: [Lotte Card](https://en.wikipedia.org/wiki/Lotte_Card) (롯데)
+* `0x04`: [BC Card](https://en.wikipedia.org/wiki/BC_Card) (비씨)
+* `0x05`: [Samsung Card](https://en.wikipedia.org/wiki/Samsung_Card) (삼성)
+* `0x06`: [Shinhan Bank](https://en.wikipedia.org/wiki/Shinhan_Bank) (신한)
+* `0x07`: [Citibank Korea](https://en.wikipedia.org/wiki/Citibank_Korea) (씨티)
+* `0x08`: [Korea Exchange Bank](https://en.wikipedia.org/wiki/Korea_Exchange_Bank) (외환)
+* `0x09`: ?? (우리)
+* `0x0a`: [Hana SK Card](https://en.wikipedia.org/wiki/Hana_Financial_Group) (하나 SK)
+* `0x0b`: [Hyundai Capital Services](https://en.wikipedia.org/wiki/Hyundai_Capital) (현대)
 
 ## References
 
