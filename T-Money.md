@@ -140,9 +140,9 @@ These values are specific to T-Money, unless otherwise specified. Other users of
 
 ### `TCODE` (Telecommunications carrier ID)
 
-* `0x01`: SK Telecom
-* `0x02`: KT (Korea Telecom)
-* `0x03`: LG Uplus
+* `0x01`: [SK Telecom](https://en.wikipedia.org/wiki/SK_Telecom)
+* `0x02`: [Korea Telecom (KT)](https://en.wikipedia.org/wiki/KT_Corporation)
+* `0x03`: [LG Uplus](https://en.wikipedia.org/wiki/LG_Uplus)
 
 ### `CCODE` (Credit card / bank ID)
 
