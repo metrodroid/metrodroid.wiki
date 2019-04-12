@@ -103,18 +103,18 @@ These values are specific to T-Money, unless otherwise specified. Other users of
 ### `IDCENTER` (Issuer ID)
 
 * `0x00`: _reserved_
-* `0x01`: Korea Financial Telecommunications and Clearings Institute (금융결제원)
+* `0x01`: [Korea Financial Telecommunications and Clearings Institute](https://en.wikipedia.org/wiki/Korea_Financial_Telecommunications_%26_Clearings_Institute) (금융결제원)
 * `0x02`: A-CASH (?) (에이캐시) (Also used by [[Snapper]])
-* `0x03`: Mybi (마이비)
+* `0x03`: [Mybi](https://en.wikipedia.org/wiki/Mybi) (마이비)
 * `0x04`: _reserved_
 * `0x05`: V-Cash (?) (브이캐시)
-* `0x06`: Mondex Korea (몬덱스코리아)
-* `0x07`: Korea Expressway Corporation (한국도로공사)
-* `0x08`: Korea Smart Card Corporation (한국스마트카드)
-* `0x09`: KORAIL Networks (코레일네트웍스)
+* `0x06`: [Mondex Korea](https://en.wikipedia.org/wiki/Mondex) (몬덱스코리아)
+* `0x07`: [Korea Expressway Corporation](https://en.wikipedia.org/wiki/Korea_Expressway_Corporation) (한국도로공사)
+* `0x08`: [Korea Smart Card Corporation](https://en.wikipedia.org/wiki/T-money) (한국스마트카드)
+* `0x09`: [KORAIL Networks](https://en.wikipedia.org/wiki/Korail) (코레일네트웍스)
 * `0x0a`: _reserved_
 * `0x0b`: EB Card Corporation (이비카드)
-* `0x0c`: Seoul Bus Transport Association (서울특별시버스운송사업조합)
+* `0x0c`: [Seoul Bus Transport Association](https://en.wikipedia.org/wiki/Seoul_Buses) (서울특별시버스운송사업조합)
 * `0x0d`: Cardnet (카드넷)
 
 ### `USERCODE` (Card-holder ID)
