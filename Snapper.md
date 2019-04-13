@@ -22,12 +22,12 @@ The card responds to EMV `GET PROCESSING OPTIONS` request (`80a8000002830000`) w
 
 ### d4100000030001
 
-This is a variant of the [[T-Money]] application:
+This is a variant of the [[T-Money]] (KS X 6924) application:
 
 * All costs are in cents of the New Zealand Dollar.
 * [[T-Money]] `GET BALANCE` (`90 4c 0000 04`) has the card balance in cents of the New Zealand Dollar (as opposed to KRW).
-* There is an additional `GET RECORD` command (`90 78 rr00 10`). The Snapper mobile app tries to read this (records `0-f`), but appears to contain no data?
-* Selecting the [[T-Money]] application to read file IDs doesn't work -- only SFI works
+* The Snapper app attempts to use a command that looks like a proprietary `GET RECORD` command (`90 78 rr00 10`) on records `0-f`; but this appears to contain no data?
+* Selecting the [[T-Money]] application to read file IDs doesn't work -- only SFI works.
 
 The files are a different bit layout to [[T-Money]].
 
@@ -78,4 +78,4 @@ Start byte | End byte | Length | Meaning
 
 * Snapper Mobile has a complete list of Stop IDs available in `cd.zip`.
 
-* `d4100000030001` is from the ISO7816 National AID range for South Korea (`d 410`).
+* `d 410 000003 0001` is from the ISO7816 National AID range for South Korea (`d 410`).
