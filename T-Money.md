@@ -6,7 +6,7 @@ There are multiple types of cards in use:
 
 * Single journey ticket: unknown -- does not appear to read successfully.
 
-* T-Money (contactless pre-paid/post pay IC card): These are ISO7816-based cards, with a data format and some extra proprietary commands defined in KS X 6923/6924.  Their AID is `d4100000030001`.
+* T-Money (contactless pre-paid/post pay IC card): These are ISO7816-based cards, with a data format and some extra proprietary commands defined in KS X 6924.  Their AID is `d4100000030001`.
 
 A variant of T-Money is used by [[Snapper Plus cards (Wellington, New Zealand)|Snapper]].
 
@@ -14,7 +14,7 @@ A variant of T-Money is used by [[Snapper Plus cards (Wellington, New Zealand)|S
 
 ### d4100000030001
 
-This is the main T-Money application (KS X 6923/6924).
+This is the main T-Money application (KS X 6924).
 
 * All date and times are BCD-encoded:
 
@@ -85,7 +85,7 @@ Start byte | End byte | Length | Meaning
 
 ## IDs
 
-These values are specific to T-Money, unless otherwise specified. Other users of KS X 6923 may assign different meanings to these values.
+These values are specific to T-Money, unless otherwise specified. Other users of KS X 6924 may assign different meanings to these values.
 
 ### `CARDTYPE`
 
@@ -160,7 +160,8 @@ These values are specific to T-Money, unless otherwise specified. Other users of
 
 ## References
 
-* [KS X 6923](https://kssn.net/StdKS/ks_detail.asp?k1=X&k2=6923-1&k3=4) / 6924 (only available in Korean)
+* [KS X 6923](https://kssn.net/en/search/stddetail.do?itemNo=K001010104925): Describes the interface for the Payment SAM (Secure Access Module), only available in Korean.
+* [KS X 6924](https://kssn.net/en/search/stddetail.do?itemNo=K001010104929): Describes the interface for the user card, only available in Korean.
 * [TTAK.KO 12.0240](http://www.tta.or.kr/include/Download.jsp?filename=stnfile/TTAK.KO-12.0240_[2].pdf) (in Korean)
 
-  This describes KS X 6923/6924 applets to be embedded in a mobile phone SIM card -- but this also describes most of the data format and command set for regular cards as well.  Section 10 (모바일 후불 파일시스템 / `com.moiba.applet.credittransport`) describes AID `d4100000030001`.
+  This describes a superset of KS X 6924 for applets to be embedded in a mobile phone SIM card (AID `d410 000030 0001 00 0001`) -- but this also describes most of the data format and command set for regular cards as well (AID `d410 000003 0001`) in Section 10 (모바일 후불 파일시스템 / `com.moiba.applet.credittransport`).
