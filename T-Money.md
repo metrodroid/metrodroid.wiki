@@ -25,7 +25,7 @@ Selecting the application returns the `FCI` (BER tag `6f`), which has the tags:
   * tag `47`: 2 bytes: Supported protocols (big-endian bitfield)
   * tag `43`: 1 byte: `IDCENTER` (see below)
   * tag `11`: 5 bytes, optional: command to get balance, as `CLA INS P1 P2 ReturnLength`, eg: `90 4c 00 00 04`
-  * tag `4f`: 5-16 bytes: AID of main application (ADF03 AID), eg: `d4 10 00 00 03 00 01`
+  * tag `4f`: 5-16 bytes: AID of main application (ADF AID), eg: `d4 10 00 00 03 00 01`
   * tag `9f10`: multiple of 3 bytes: Additional information file references, as: file type (3 bits), SFI (5 bits), max length (2 bytes). File type `0b001`: "transparent / read binary", `0b111`: "cyclic record / read record".
   * tag `45`: 1 byte, optional: `USERCODE` (see below)
   * tag `5f24`: 2 bytes: expiry date, as `YYMM` (BCD)
