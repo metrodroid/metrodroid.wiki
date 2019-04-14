@@ -12,9 +12,40 @@ A variant of T-Money is used by [[Snapper Plus cards (Wellington, New Zealand)|S
 
 ## Applications
 
+### a0000004520001
+
+This is the `CONFIG DF`.  This not on [[Snapper]] cards.
+
+Selecting the application returns the `FCI` (BER tag `6f`), which has the tags:
+
+* tag `84`: DF Name (`a0000004520001`)
+* tag `a5`: Proprietary template:
+
+  * tag `50`: 2 bytes: `01 00` for pre-paid cards, `11 00` for post-paid cards.
+  * tag `47`: 2 bytes: Supported protocols (big-endian bitfield)
+  * tag `43`: 1 byte: `IDCENTER` (see below)
+  * tag `11`: 5 bytes, optional: command to get balance, as `CLA INS P1 P2 ReturnLength`, eg: `90 4c 00 00 04`
+  * tag `4f`: 5-16 bytes: AID of main application (ADF03 AID), eg: `d4 10 00 00 03 00 01`
+  * tag `9f10`: multiple of 3 bytes: Additional information file references, as: file type (3 bits), SFI (5 bits), max length (2 bytes). File type `0b001`: "transparent / read binary", `0b111`: "cyclic record / read record".
+  * tag `45`: 1 byte, optional: `CARDTYPE` (see below)
+  * tag `5f24`: 2 bytes: expiry date, as `YYMM` (BCD)
+  * tag `12`: 8 bytes, required for post-paid: Card serial number (`CSN`), as BCD
+  * tag `13`: 8 bytes, optional: Operator-assigned card serial number, may be different to `CSN`
+  * tag `bf0c`: optional: FCI issuer-discretionary information.
+
+The tag `a5` of the FCI is also repeated in SFI file 1 record 1, as tag `87`.
+
+#### Supported protocols (`a5`/`47`)
+
+* bit 0: ISO 14443-3
+* bit 1: ISO 14443-4
+* bit 2: Config DF
+* bit 3: Hipass
+* bit 4-15: reserved
+
 ### d4100000030001
 
-This is the main T-Money application (KS X 6924).
+This is the main T-Money application (KS X 6924), sometimes called "ADF".  This is also present on [[Snapper]].
 
 * All date and times are BCD-encoded:
 
