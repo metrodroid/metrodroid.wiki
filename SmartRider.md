@@ -1,4 +1,4 @@
-SmartRider is the smart-card ticketing system in use in Perth, Australia. It is also used in some major towns in Western Australia.  It is likely a Parkeon Merit/WayFarer system.
+**SmartRider** is the smart-card ticketing system in use in Perth, Australia. It is also used in some major towns in Western Australia.  [The system is developed by **Downer EDI and Parkeon**](https://www.mediastatements.wa.gov.au/Pages/Gallop/2003/07/Preferred-tenderer-for-public-transport-smartcard-announced.aspx), and the back-office is referred to as "BOSS".
 
 [[MyWay]] (used in Australian Capital Territory) is based on this card format, with some minor differences.
 
@@ -9,6 +9,10 @@ Metrodroid 2.9.31 and later can read this card.  It detects the card format by w
 Parking fees do not appear to be stored anywhere on the card.
 
 Values are little-endian unless otherwise stated.
+
+> **Note:** Parkeon _also_ sell standalone ticketing hardware, such as [Astreo (ticket vending machine)](https://www.parkeon.com/our-solutions/product-catalogue/astreo-2/), [Axio (platform ticket validator)](https://www.parkeon.co.uk/our-solutions/product-catalogue/axio-platform-validator/) [Infigo](https://www.parkeon.us/our-solutions/product-catalogue/infigo/)/[Wayfarer (bus driver ticket consoles)](https://www.parkeon.com/unitedkingdom/wp-content/uploads/sites/5/2014/03/Way6-v2.pdf).
+>
+> These are generally sold as "open architecture" PC-like platforms (running Android, Linux or Windows CE), so are used in many cities, _even where Parkeon is not the provider of the "back office" service._
 
 ## Key Diversification
 
