@@ -11,6 +11,7 @@ Welcome to the Metrodroid wiki (formerly known as Farebot M)!
 * [[Cracking keys]]
 * [[Reverse engineering]]
 * [[DESFire Application IDs]]
+* [[Translating Metrodroid|Translating]]
 
 # Card data formats
 
