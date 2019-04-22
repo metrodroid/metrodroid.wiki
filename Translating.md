@@ -50,20 +50,56 @@ _For historical reasons,_ many [[Suica / IC|IC (Japan)]] strings also appear in 
 
 **Agency-specific strings** may contain references to things like fare structures in use in a single city.
 
-It should contain some references indicating what the local name is, for example:
+It should contain some references indicating what the local name is, and what it means.  Some transit agencies publish multi-lingual guides for those who do not speak (one of) the primary language(s) of the region.
 
-* [[Clipper]] has notes in English and Spanish
-* [[Suica|IC (Japan)]] will have notes in Japanese
+Where the local language is _not_ English, or an international audience might not be familiar with it, there should be references and/or pictures.
 
-Where the local language is _not_ English, or an international audience might not be familiar with it, I'll try to include references with pictures.
+Some examples of agency specific strings and notes:
 
-The goal is to use terms the same way the agency would.  For example:
+* **[[Clipper]]** (used in the San Francisco Bay Area, CA, USA) has notes in English, Spanish and Chinese:
+
+  ```xml
+  <!--
+  Translators:
+
+  This is a type of Clipper card that is available for people 65 years of age and over.
+
+  Clipper translates the name as:
+  - Spanish: "Adulto Major"
+  - Chinese: "長者"
+
+  English: https://www.clippercard.com/ClipperWeb/discounts/senior.do
+  Spanish: https://docs.clippercard.com/brochures/es/clipper_seniormailinapp_SPANISH_01-11-16.pdf
+  Chinese: https://docs.clippercard.com/brochures/zh/clipper_seniorapp_mailin_01-11-16_Trad%20Chinese.pdf
+  -->
+  <string name="clipper_ticket_type_senior">Senior</string>
+  ```
+
+* **[[Suica|IC (Japan)]]** (used in Japan) has terminology that would be unfamiliar to those who have not visited Japan, such as [Green Window (みどりの窓口) ticket offices][green-window].  Most of the information about this is only available in Japanese, so explanations and pictures have been added.
+
+  ```xml
+  <!--
+  Translators:
+  Japanese: 窓口端末(みどりの窓口)
+  https://commons.wikimedia.org/wiki/File:Midori_no_Madoguchi.JPG
+  https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB:Iwamizawast_01.jpg
+  https://en.wikipedia.org/wiki/MARS_(ticket_reservation_system)
+
+  This is a "full service" ticket office, counter or window where you can buy any type of
+  train ticket. This includes long distance services. They are literally coloured green.
+
+  みどりの窓口 (Midori no Madoguchi / The Green Window) is a trademark of JR East.
+  -->
+  <string name="felica_terminal_ticket_office_green">Ticket Office (Green Window)</string>
+  ```
+
+Some examples of where terminology could differ between agencies:
 
 * the default ticket type might be "adult", "regular", or "full-fare"
 
 * "student" tickets might be for a child (under 16 years of age) enrolled in primary or secondary school, or it might be for an adult studying full time in tertiary (university or technical college) education
 
-Some transit agencies publish multi-lingual guides for those who do not speak (one of) the primary language(s) of the region.
+* "light rail", "tram", "streetcar" or ["metro"](https://en.wikipedia.org/wiki/Muni_Metro)?
 
 **Card-specific strings** are generally only used in "advanced" screens of Metrodroid, and might not be seen by many users.  These use vendor-specific terms, for example:
 
@@ -106,3 +142,4 @@ To activate a new locale, it needs to be added to `build.gradle`.
 [paper]: https://en.wikipedia.org/wiki/Paper_size
 [a7rr]: https://developer.android.com/guide/topics/resources/multilingual-support.html#postN
 [ame]: https://en.wikipedia.org/wiki/Comparison_of_American_and_British_English
+[green-window]: https://en.wikipedia.org/wiki/MARS_(ticket_reservation_system)
