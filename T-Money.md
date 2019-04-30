@@ -191,8 +191,43 @@ These values are specific to T-Money, unless otherwise specified. Other users of
 
 ## References
 
-* [KS X 6923](https://kssn.net/en/search/stddetail.do?itemNo=K001010104925): Describes the interface for the Payment SAM (Secure Access Module), only available in Korean.
+* [KS X 6923](https://kssn.net/en/search/stddetail.do?itemNo=K001010104925): Describes the interface for the Payment SAM (Secure Access Module), only available in Korean.  This is a SIM form factor contact smartcard, which is embedded in the validator units.
 * [KS X 6924](https://kssn.net/en/search/stddetail.do?itemNo=K001010104929): Describes the interface for the user card, only available in Korean.
 * [TTAK.KO 12.0240](http://www.tta.or.kr/include/Download.jsp?filename=stnfile/TTAK.KO-12.0240_[2].pdf) (in Korean)
 
   This describes a superset of KS X 6924 for applets to be embedded in a mobile phone SIM card (AID `d410 000030 0001 00 0001`) -- but this also describes most of the data format and command set for regular cards as well (AID `d410 000003 0001`) in Section 10 (모바일 후불 파일시스템 / `com.moiba.applet.credittransport`).
+
+The KS X 6923/6924 standards documents aren't really that helpful, and only document a handful of commands which are used for transactions (ie: you can't fetch the balance or travel history):
+
+CLA  | INS  | 7816-4 | 6923 | 6924 | Description
+-----|------|--------|------|------|----------------
+`00` | `A4` | ✅     | ❌   | ✅  | Generic select file/application command
+`00` | `B0` | ✅     | ❌   | ✅  | Generic read binary command
+`00` | `B2` | ✅     | ❌   | ✅  | Generic read record command
+`00` | `C0` | ?      | ❌   | ✅  | Get Response
+`00` | `D6` | ✅     | ❌   | ✅  | Generic update binary command
+`00` | `DC` | ✅     | ❌   | ✅  | Generic update record command
+`00` | `E2` | ✅     | ❌   | ✅  | Generic append record command
+`80` | `02` | _n/a_  | ✅   | ❌  | Initialise SAM
+`80` | `04` | _n/a_  | ✅   | ❌  | Credit SAM
+`80` | `22` | _n/a_  | ✅   | ❌  | Re-initialise SAM
+`80` | `44` | _n/a_  | ✅   | ❌  | Re-credit SAM
+`80` | `46` | _n/a_  | ✅   | ❌  | Initialise SAM for cancellation
+`80` | `48` | _n/a_  | ✅   | ❌  | Cancel SAM
+`80` | `4C` | _n/a_  | ✅   | ❌  | Update SAM key
+`80` | `A0` | _n/a_  | ✅   | ❌  | Get info (for challenge-response authentication)
+`80` | `A2` | _n/a_  | ✅   | ❌  | Get auth
+`80` | `A8` | _n/a_  | ✅   | ❌  | Register center
+`90` | `02` | _n/a_  | _n/a_ | ✅  | Initialise card
+`90` | `04` | _n/a_  | _n/a_ | ✅  | Purchase card
+`90` | `4C` | _n/a_  | _n/a_ | ❌  | Get pre-paid card balance
+`90` | `78` | _n/a_  | ?    | ❌  | Proprietary "get record"-like command
+
+* This indicates whether the command is documented in a particular standard, not whether or not it is supported.
+* CLA `80` and `90` are used for proprietary commands in ISO 7816-4, so won't be documented there.
+
+These standards don't document the `CONFIG DF` or the `AID`.
+
+You're better off searching for the AIDs on the internet, you will find _much_ more detail.
+
+
