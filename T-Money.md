@@ -205,6 +205,8 @@ These values are specific to T-Money, unless otherwise specified. Other users of
 
   This describes a superset of KS X 6924 for applets to be embedded in a mobile phone SIM card (AID `d410 000030 0001 00 0001`) -- but this also describes most of the data format and command set for regular cards as well (AID `d410 000003 0001`) in Section 10 (모바일 후불 파일시스템 / `com.moiba.applet.credittransport`).
 
+  Section 12 describes the Config DF (`a0000004520001`).
+
 **The KS X 6923/6924 standards documents aren't really that helpful,** and only document a handful of commands which are used for transactions (ie: you can't fetch the balance or travel history):
 
 CLA  | INS  | 7816-4 | 6923 | 6924 | Description
