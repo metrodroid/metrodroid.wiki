@@ -191,6 +191,8 @@ These values are specific to T-Money, unless otherwise specified. Other users of
 
 ## References
 
+* [교통카드 관련 장비의 전국호환성 인증 - 신청 안내 매뉴얼 2014. 4.](https://www.kaia.re.kr/portal/cmm/fms/FileDown.do?atchFileId=FILE_000000000008766&fileSn=1): Describes the Config DF (`a0000004520001`), only available in Korean.
+
 * [KS X 6923](https://kssn.net/en/search/stddetail.do?itemNo=K001010104925): Describes the interface for the Payment SAM (Secure Access Module), only available in Korean.  This is a SIM form factor contact smartcard, which is embedded in the validator units.
 
   See notes below: this isn't really useful.
