@@ -192,12 +192,18 @@ These values are specific to T-Money, unless otherwise specified. Other users of
 ## References
 
 * [KS X 6923](https://kssn.net/en/search/stddetail.do?itemNo=K001010104925): Describes the interface for the Payment SAM (Secure Access Module), only available in Korean.  This is a SIM form factor contact smartcard, which is embedded in the validator units.
+
+  See notes below: this isn't really useful.
+
 * [KS X 6924](https://kssn.net/en/search/stddetail.do?itemNo=K001010104929): Describes the interface for the user card, only available in Korean.
+
+  See notes below: this isn't really useful.
+
 * [TTAK.KO 12.0240](http://www.tta.or.kr/include/Download.jsp?filename=stnfile/TTAK.KO-12.0240_[2].pdf) (in Korean)
 
   This describes a superset of KS X 6924 for applets to be embedded in a mobile phone SIM card (AID `d410 000030 0001 00 0001`) -- but this also describes most of the data format and command set for regular cards as well (AID `d410 000003 0001`) in Section 10 (모바일 후불 파일시스템 / `com.moiba.applet.credittransport`).
 
-The KS X 6923/6924 standards documents aren't really that helpful, and only document a handful of commands which are used for transactions (ie: you can't fetch the balance or travel history):
+**The KS X 6923/6924 standards documents aren't really that helpful,** and only document a handful of commands which are used for transactions (ie: you can't fetch the balance or travel history):
 
 CLA  | INS  | 7816-4 | 6923 | 6924 | Description
 -----|------|--------|------|------|----------------
