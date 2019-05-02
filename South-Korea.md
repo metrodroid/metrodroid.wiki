@@ -174,12 +174,14 @@ These values are specific to T-Money, unless otherwise specified. Other users of
 
 * `0x01`: Normal (일반)
 * `0x02`: Child (어린이)
-* `0x03`: _reserved_
-* `0x04`: Youth (청소년)
-* `0x05`: _reserved_
+* `0x03`: Youth (청소년) or _reserved_
+* `0x04`: "route" (?) (경로) or Youth (청소년)
+* `0x05`: _reserved_ or Disabled (장애인)
 * `0x06`: "route" (?) (경로)
 * `0x07` - `0x0e`: _reserved_
 * `0x0f`: Test (테스트)
+* `0x11`: Bus (tollway pass)
+* `0x12`: Van (tollway pass)
 * `0xff`: Inactive (비활성)
 
 ### `DISRATE` (Discount rate ID)
