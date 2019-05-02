@@ -1,14 +1,36 @@
-**T-Money** (티머니) is a payment system used in South Korea.  Like [[IC|IC (Japan)]] (used in Japan), there are multiple issuers' cards which are compatible with T-Money.
+**South Korea** uses a national interoperable transportation card system.  This is built on multiple layers:
 
-This is not to be confused with the earlier "U-Pass" (유패스), which was the first MIFARE Classic-based transit ticketing system, introduced in 1996).
+* **ISO 7816**: This sits ontop of the **ISO 14443 Type A** (NFC) radio interface, and specifies the basic command protocol and application selection procedures.  This is the same protocol used by EMV (credit cards).
 
-There are multiple types of cards in use:
+* The transaction layer is split between two standards (only written in Korean, and can only be purchased):
+
+  * **KS X 6923:** Describes the purchase SAM (Secure Application Module), which is embedded in ticket validators and other systems that need to communicate with the user's payment card.
+  * **KS X 6924:** Describes a mechanism for processing transactions on a contactless smart card
+
+* **[국토해양부 고시 제2010-180호](http://molit.go.kr/USR/I0204/m_45/dtl.jsp?idx=6869) (Ministry of Land Transportation Notice 2010-180)**, 교통카드 관련 장비의 전국호환성 인증 요령 (National Compatibility Certification of Transportation Card Equipment), only written in Korean, but freely available.
+
+  Compatibility between Korean transportation cards is legislated in this document (and is amended several times in supplementary notices), and also describes the protocols. However the value of the Config DF AID (`a0000004520001`) is not recorded.
+
+Note: Many of the standards use the term "IC" as a synonym for _smartcard_. This totally different to the [[Japanese IC system|IC (Japan)]].
+
+These are not to be confused with the earlier "U-Pass" (유패스), which was the first MIFARE Classic-based transit ticketing system, introduced in 1996).
+
+There are multiple implementors of this protocol:
+
+Name    | Operator              | AID              | Note
+--------|-----------------------|------------------|--------------
+T-Money | Korea Smart Card Corp | `d4100000030001` | Also used by [[Snapper]]
+K-CASH  | Korea Financial Telecommunications & Clearings Institute | `d4106509900020` |
+
+In addition to usage on public transportation, the card/protocol may also be used for highway tolls and other retail payments.
+
+T-Money has multiple types of cards in use:
 
 * Single journey ticket: unknown -- does not appear to read successfully.
 
 * T-Money (contactless pre-paid/post pay IC card): These are ISO7816-based cards, with a data format and some extra proprietary commands defined in KS X 6924.  Their AID is `d4100000030001`.
 
-A variant of T-Money is used by [[Snapper Plus cards (Wellington, New Zealand)|Snapper]].
+  A variant of T-Money is used by [[Snapper Plus cards (Wellington, New Zealand)|Snapper]].
 
 ## Applications
 
@@ -192,6 +214,8 @@ These values are specific to T-Money, unless otherwise specified. Other users of
 ## References
 
 * [교통카드 관련 장비의 전국호환성 인증 - 신청 안내 매뉴얼 2014. 4.](https://www.kaia.re.kr/portal/cmm/fms/FileDown.do?atchFileId=FILE_000000000008766&fileSn=1): Describes the Config DF (`a0000004520001`), only available in Korean.
+
+* [CFIP.ST.FINIC-2012 - Standards for Financial IC Cards Specification](https://www.bok.or.kr/portal/bbs/B0000239/view.do?nttId=182187&menuNo=200729&pageIndex=1): Describes the Config DF, only available in Korean.
 
 * [KS X 6923](https://kssn.net/en/search/stddetail.do?itemNo=K001010104925): Describes the interface for the Payment SAM (Secure Access Module), only available in Korean.  This is a SIM form factor contact smartcard, which is embedded in the validator units.
 
