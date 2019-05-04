@@ -124,7 +124,7 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 * Single-trip [[MRT cards|Unsupportable cards]]
 
 ## :kr: South Korea
-* [[National Compatibility Certification of Transportation Card Equipment|South Korea]] (K-Cash, T-Money and others)
+* [[One Card All Pass / National Compatibility Certification of Transportation Card Equipment|South Korea]] (K-Cash, T-Money and others)
 
 ## :es: Spain
 * [[Public Transport Card|Unsupportable cards]] (Madrid)
