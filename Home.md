@@ -39,6 +39,8 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 
   Agencies that use these cards typically have ERG branding on ticket validators. [[Clipper]] has some ERG ticket validators in use, but is a different system.
 
+* [[NDEF]], an NFC Forum standard for encoding data on various contactless smartcard media.
+
 ## :australia: Australia
 * [[Go card|Go (SEQ)]] (South-east QLD)
 * [[Greencard]] (TAS)
