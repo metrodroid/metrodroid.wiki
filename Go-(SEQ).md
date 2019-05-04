@@ -44,6 +44,7 @@ Code   | Vehicle Type
 
 Code     | Ticket type
 --------:|-----------------------------------------
-`0x0C01` | Regular (2015-2016)
-`0x0801` | Regular (~2011)
+`0x000F` | Adult [Explore](https://translink.com.au/tickets-and-fares/ticket-types/visitors-and-tourists/go-explore) and [seeQ](https://translink.com.au/tickets-and-fares/ticket-types/visitors-and-tourists/go-seeq) (~2019) (displays as "Explore" on TVMs)
+`0x0C01` | Adult (2015-2016)
+`0x0801` | Adult (~2011)
 `0x08A5` | Concession (~2016)
