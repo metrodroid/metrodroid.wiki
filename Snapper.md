@@ -4,13 +4,20 @@ There are two types of cards:
 
 * **Snapper classic**: These are MIFARE Plus SL3 cards, and [[not readable by Metrodroid|Unsupportable cards]]. These were issued before ~2015, but still usable.
 
-* **Snapper plus**: SmartMX cards with a variant of the [[T-Money]] application (South Korea). These have a `+` symbol in the top right corner of the card, and are issued since ~2015.
+* **Snapper plus**: SmartMX cards with a variant of the [[T-Money application|South Korea#d4100000030001]]. These have a `+` symbol in the top right corner of the card, and are issued since ~2015.
 
 This discusses the **Snapper plus** exclusively.
 
-Metrodroid detects this as a [[T-Money]] card, and shows the balance (in cents) as KRW rather than NZD.  Better support for this card is being implemented in [PR 362](https://github.com/micolous/metrodroid/pull/362).
+Metrodroid detects this as a [[T-Money|South Korea]] card, and shows the balance (in cents) as KRW rather than NZD.  Better support for this card is being implemented in [PR 362](https://github.com/micolous/metrodroid/pull/362).
 
 ## Applications
+
+AID                | Name
+-------------------|-------------------------------
+`a000000003000000` | [[GlobalPlatform]]
+`d4100000030001`   | Snapper / T-Money application
+
+**Note**: Unlike T-Money, there is no [[Config DF|South Korea#a0000004520001]].
 
 ### a000000003000000
 
@@ -22,16 +29,15 @@ The card responds to EMV `GET PROCESSING OPTIONS` request (`80a8000002830000`) w
 
 ### d4100000030001
 
-This is a variant of the [[T-Money]] (KS X 6924) application:
+This is a variant of the [[T-Money|South Korea#d4100000030001]] (KS X 6924) application:
 
 * All costs are in cents of the New Zealand Dollar.
 * [[T-Money]] `GET BALANCE` (`90 4c 0000 04`) has the card balance in cents of the New Zealand Dollar (as opposed to KRW).
 * The Snapper app attempts to use a command that looks like a proprietary `GET RECORD` command (`90 78 rr00 10`) on records `0-f`; but this appears to contain no data?
 * Selecting the [[T-Money]] application to read file IDs doesn't work -- only SFI works.
+* There is no Config DF.
 
-The files are a different bit layout to [[T-Money]].
-
-SFI files:
+The files are a different bit layout to [[T-Money|South Korea#d4100000030001]], with SFI files:
 
 * `0x03`: trip data
 * `0x04`: transaction data
