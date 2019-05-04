@@ -1,4 +1,4 @@
-**South Korea** uses a national interoperable transportation card system, **ONE Card All Pass**.
+**South Korea** uses a national interoperable transportation card system, **One Card All Pass**.
 
 This is built on multiple layers:
 
