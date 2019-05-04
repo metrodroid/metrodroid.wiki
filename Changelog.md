@@ -2,16 +2,19 @@
 
 **Currently in development**
 
-* [Adds support](https://github.com/micolous/metrodroid/pull/364) for Waikato [[BUSIT]] :new_zealand: 
-* Adds menu item to deduplicate scans
-* [[Go (SEQ)]]: Add many new station IDs
-* [[Metrocard (Adelaide)]]: Adds new route IDs
-* [[Metrocard (Christchurch)]]: Add note about new, fully-locked DESFire cards
-* [[Octopus]]: Fixes wrong balance
-* [[Snapper]]: Fix an issue with T-Money cards with no transaction files
+* [Adds support](https://github.com/micolous/metrodroid/pull/364) for Waikato [[BUSIT]] :new_zealand:
+* Adds support for Wellington [[Snapper]] :new_zealand:
+* [[Go (SEQ)]]: Add many new station IDs, Go Access and seeQ support :australia:
+* [[Metrocard (Adelaide)]]: Adds new route IDs :australia:
+* [[Metrocard (Christchurch)]]: Add note about new, fully-locked DESFire cards, and bus company names :new_zealand:
+* [[Octopus]]: Fixes wrong balance :hong_kong:
+* [[Podorozhnik]]: [Adds all remaining stations on the St Petersburg Metro](https://github.com/micolous/metrodroid/pull/371) :ru:
 * [Show subscription IDs](https://github.com/micolous/metrodroid/pull/328)
-* Show MFC AIDs for DESFire cards (NXP AN10787)
-* Lots of cleanups, refactoring, porting to Kotlin, extra tests for ISO7816 and MFC cards
+* Adds menu item to deduplicate scans
+* New JSON file format used for internally storing cards. Existing XML files can still be read.
+* DESFire: Show MFC AIDs (NXP AN10787) in raw data view.
+* FeliCa: Rewritten, faster and more reliable reader. Adds missing codes for [[Edy]] :jp: and [[Kartu Multi-Trip]] :indonesia: in raw data view.
+* Lots of cleanups, refactoring, porting to Kotlin (77%!), extra tests for ISO7816 and MFC cards
 
 ## 2.9.37
 
