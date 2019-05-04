@@ -19,6 +19,15 @@ AID                | Name
 
 **Note**: Unlike T-Money, there is no [[Config DF|South Korea#a0000004520001]].
 
+* All date and times are BCD-encoded:
+
+  * `YYYYMMDD` for dates
+  * `YYYYMMDDHHMMSS` for timestamps (date + time)
+
+* Multi-byte integers are big endian unless otherwise specified.
+
+* All currency values are in cents of the New Zealand Dollar
+
 ### a000000003000000
 
 The card responds to an empty `SELECT` "by name" with AID `a000000003000000`. This can also be explicitly selected by name.
@@ -32,9 +41,9 @@ The card responds to EMV `GET PROCESSING OPTIONS` request (`80a8000002830000`) w
 This is a variant of the [[T-Money|South Korea#d4100000030001]] (KS X 6924) application:
 
 * All costs are in cents of the New Zealand Dollar.
-* [[T-Money]] `GET BALANCE` (`90 4c 0000 04`) has the card balance in cents of the New Zealand Dollar (as opposed to KRW).
+* [[T-Money|South Korea#d4100000030001]] `GET BALANCE` (`90 4c 0000 04`) has the card balance in cents of the New Zealand Dollar (as opposed to KRW).
 * The Snapper app attempts to use a command that looks like a proprietary `GET RECORD` command (`90 78 rr00 10`) on records `0-f`; but this appears to contain no data?
-* Selecting the [[T-Money]] application to read file IDs doesn't work -- only SFI works.
+* Selecting the [[T-Money|South Korea#d4100000030001]] application to read file IDs doesn't work -- only SFI works.
 * There is no Config DF.
 
 The files are a different bit layout to [[T-Money|South Korea#d4100000030001]], with SFI files:
@@ -55,7 +64,7 @@ Start byte | End byte | Length | Meaning
 1          | 1        | 1      | Byte length of the transaction (always `0x32`)
 4          | 4        | 1      | Trip ID in journey (for transfers)
 5          | 5        | 1      | Journey ID
-13         | 19       | 7      | Timestamp ([[T-Money]] format)
+13         | 19       | 7      | Timestamp
 
 
 #### SFI file 4 (balance data)
