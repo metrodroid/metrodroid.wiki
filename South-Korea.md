@@ -1,4 +1,6 @@
-**South Korea** uses a national interoperable transportation card system.  This is built on multiple layers:
+**South Korea** uses a national interoperable transportation card system, **ONE Card All Pass**.
+
+This is built on multiple layers:
 
 * **ISO 7816**: This sits ontop of the **ISO 14443 Type A** (NFC) radio interface, and specifies the basic command protocol and application selection procedures.  This is the same protocol used by EMV (credit cards).
 
@@ -11,20 +13,11 @@
 
   Compatibility between Korean transportation cards is legislated in this document (and is amended several times in supplementary notices), and also describes the protocols. However the value of the Config DF AID (`a0000004520001`) is not recorded.
 
-Note: Many of the standards use the term "IC" as a synonym for _smartcard_. This totally different to the [[Japanese IC system|IC (Japan)]].
-
-These are not to be confused with the earlier "U-Pass" (유패스), which was the first MIFARE Classic-based transit ticketing system, introduced in 1996).
-
-There are multiple implementors of this protocol:
-
-Name    | Operator              | AID              | Note
---------|-----------------------|------------------|--------------
-T-Money | Korea Smart Card Corp | `d4100000030001` | Also used by [[Snapper]]
-K-CASH  | Korea Financial Telecommunications & Clearings Institute | `d4106509900020` |
+**Note:** Many of the standards use the term "IC" as a synonym for _smartcard_. This totally different to the [[Japanese IC system|IC (Japan)]].
 
 In addition to usage on public transportation, the card/protocol may also be used for highway tolls and other retail payments.
 
-T-Money has multiple types of cards in use:
+**T-Money** has multiple types of cards in use:
 
 * Single journey ticket: unknown -- does not appear to read successfully.
 
@@ -32,7 +25,26 @@ T-Money has multiple types of cards in use:
 
   A variant of T-Money is used by [[Snapper Plus cards (Wellington, New Zealand)|Snapper]].
 
+**U-Pass** (유패스) is a different transit ticketing system (the first MIFARE Classic-based transit ticketing system, introduced in 1996).
+
 ## Applications
+
+AID              | Name        | Operator
+-----------------|-------------|-------------------------
+`a0000004520001` | Config DF   | _all_ except [[Snapper]]
+`d4100000030001` | [[Snapper]] | Korea Smart Card Corp and Snapper Services Ltd.
+`d4100000030001` | T-Money     | Korea Smart Card Corp
+`d4100000300001` | MOIBA       | Korea Mobile Industry Association
+`d4106509900020` | K-CASH      | Korea Financial Telecommunications & Clearings Institute
+
+* All date and times are BCD-encoded:
+
+  * `YYYYMMDD` for dates
+  * `YYYYMMDDHHMMSS` for timestamps (date + time)
+
+* Multi-byte integers are big endian unless otherwise specified.
+
+* All currency values are in won (or cents, for [[Snapper]])
 
 ### a0000004520001
 
@@ -62,21 +74,14 @@ The tag `a5` of the FCI is also repeated in SFI file 1 record 1, as tag `87`.
 * bit 0: ISO 14443-3
 * bit 1: ISO 14443-4
 * bit 2: Config DF
-* bit 3: Hipass
+* bit 3: HighPass / Hi-Pass (used for paying highway tolls)
 * bit 4-15: reserved
 
 ### d4100000030001
 
-This is the main T-Money application (KS X 6924), sometimes called "ADF".  This is also present on [[Snapper]].
+The main **T-Money** application (ADF), which implements KS X 6924.  This is also present on [[Snapper]].
 
-* All date and times are BCD-encoded:
-
-  * `YYYYMMDD` for dates
-  * `YYYYMMDDHHMMSS` for timestamps (date + time)
-
-* All currency values are in won (or cents, for [[Snapper]])
-
-Selecting the application returns the `FCI` (BER TLV tag `6f`). Inside is the purse information (tag `b0`)
+Selecting the application returns the `FCI` (BER TLV tag `6f`). Inside is the purse information (tag `b0`):
 
 #### FCI (`6f`), tag b0: Purse information
 
@@ -99,14 +104,12 @@ Start byte | End byte | Length | Meaning
 38         | 37       | 1      | `CCODE` Credit card/bank company ID
 39         | 46       | 8      | `RFU` _reserved_
 
-#### Balance command
+#### Additional commands
 
-* Class: `0x90`
-* Command: `0x4c`
-* P1: 0
-* P2: 0
-
-Returns 4 bytes representing balance in big-endian in won.
+CLA    | INS    | P1     | P2     | Name        | Description 
+-------|--------|--------|--------|-------------|-------------
+`0x90` | `0x4c` | `0x00` | `0x00` | Get Balance | Returns 4 bytes, the pre-paid card's balance.
+`0x90` | `0x78` | _id_   | `0x00` | Proprietary Get Record | Gets some record from the card, meaning unknown. _id_ is a value between `0x00` and `0x0f`. Records are always 16 bytes long. Seen on the [[Snapper]] app.
 
 #### Directory d4100000030001
 
@@ -262,8 +265,10 @@ CLA  | INS  | 7816-4 | 6923 | 6924 | Description
 * This indicates whether the command is documented in a particular standard, not whether or not it is supported.
 * CLA `80` and `90` are used for proprietary commands in ISO 7816-4, so won't be documented there.
 
-These standards don't document the `CONFIG DF` or the `AID`.
+These standards don't document the `CONFIG DF` or the `AID`. You're better off searching for the AIDs on the internet, you will find _much_ more detail.
 
-You're better off searching for the AIDs on the internet, you will find _much_ more detail.
+### Other related documents
+
+* [국토교통부 고시 제2010-357호](http://molit.go.kr/USR/I0204/m_45/dtl.jsp?idx=7067) (Ministry of Land, Transport and Communications Notice 2010-367): Establishes a certification fee for conformance testing against [국토해양부 고시 제2010-180호](http://molit.go.kr/USR/I0204/m_45/dtl.jsp?idx=6869).
 
 
