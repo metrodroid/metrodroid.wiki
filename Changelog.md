@@ -2,6 +2,8 @@
 
 **Currently in development**
 
+* [Adds support](https://github.com/micolous/metrodroid/pull/374) for Otago Gocard :new_zealand:
+* [Adds support](https://github.com/micolous/metrodroid/pull/374) for Rotorua SmartRide :new_zealand:
 * [Adds support](https://github.com/micolous/metrodroid/pull/364) for Waikato [[BUSIT]] :new_zealand:
 * Adds support for Wellington [[Snapper]] :new_zealand:
 * [[Go (SEQ)]]: Add many new station IDs, Go Access and seeQ support :australia:
