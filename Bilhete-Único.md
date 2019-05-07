@@ -2,6 +2,8 @@ Bilhete Único is the public transit smartcard system in use in São Paulo, Braz
 
 This card is supported in all versions of Metrodroid.
 
+Publicly available notes / dumps (_português_): https://github.com/vpereira/bilhete
+
 # Layout
 
 Card layout (excluding trailers)
