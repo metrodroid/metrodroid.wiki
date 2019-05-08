@@ -1,6 +1,6 @@
 ## 2.9.38
 
-**Currently in development**
+**Beta roll-out in Google Play Store**
 
 * [Adds support](https://github.com/micolous/metrodroid/pull/374) for Otago Gocard :new_zealand:
 * [Adds support](https://github.com/micolous/metrodroid/pull/374) for Rotorua SmartRide :new_zealand:
