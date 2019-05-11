@@ -1,3 +1,11 @@
+## 2.9.39
+
+Currently in development; minor release to fix issues in v2.9.38.
+
+* [Fixes reading _non-EV1_ MIFARE Ultralight cards](https://github.com/micolous/metrodroid/pull/384) (used by [[Clipper]] single-ride tickets and others)
+* [Fixes reading old T-Money dump files](https://github.com/micolous/metrodroid/pull/389) that don't have `<extra-records>` tag
+* [Adds support](https://github.com/micolous/metrodroid/pull/382) for Touch 'n Go :malaysia:
+
 ## 2.9.38
 
 **Beta roll-out in Google Play Store**
