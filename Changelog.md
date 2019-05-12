@@ -1,3 +1,9 @@
+## 2.9.40
+
+Minor release to fix issues in v2.9.38.
+
+* [Fixes reading MIFARE Ultralight C cards](https://github.com/micolous/metrodroid/pull/397)
+
 ## 2.9.39
 
 **Beta roll-out in Google Play Store**, minor release to fix issues in v2.9.38.
