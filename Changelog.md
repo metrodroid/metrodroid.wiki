@@ -1,6 +1,6 @@
 ## 2.9.39
 
-Currently in development; minor release to fix issues in v2.9.38.
+**Beta roll-out in Google Play Store**, minor release to fix issues in v2.9.38.
 
 * [Fixes reading _non-EV1_ MIFARE Ultralight cards](https://github.com/micolous/metrodroid/pull/384) (used by [[Clipper]] single-ride tickets and others)
 * [Fixes reading old T-Money dump files](https://github.com/micolous/metrodroid/pull/389) that don't have `<extra-records>` tag
@@ -9,7 +9,7 @@ Currently in development; minor release to fix issues in v2.9.38.
 
 ## 2.9.38
 
-**Beta roll-out in Google Play Store**
+**Will be replaced by v2.9.39.**
 
 * [Adds support](https://github.com/micolous/metrodroid/pull/374) for Otago Gocard :new_zealand:
 * [Adds support](https://github.com/micolous/metrodroid/pull/374) for Rotorua SmartRide :new_zealand:
