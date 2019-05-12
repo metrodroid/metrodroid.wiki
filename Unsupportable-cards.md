@@ -1,6 +1,6 @@
 Following cards can't be supported for various reasons. This is not definitive as somebody might come up with novel approach to support them.
 
-# Fully-locked Mifare Plus SL3
+## Fully-locked Mifare Plus SL3
 
 Until we have a reliable way to crack MiFare Plus operating in SL3 mode or agency agrees to allow reading, following cards can't be read:
 
@@ -8,7 +8,7 @@ Until we have a reliable way to crack MiFare Plus operating in SL3 mode or agenc
 * Recent Washington D.C. Smartrip
 * Minsk metro card
 
-# Fully-locked Mifare DESFire
+## Fully-locked Mifare DESFire
 
 Until we have a reliable way to crack DESFire or agency agrees to allow reading, following cards can't be read:
 
@@ -25,7 +25,7 @@ While there are known DESFire attacks, the needed hardware is in hundreds to tho
 
 Cards marked with (1) can't even be programmatically identified without a key
 
-# Encrypted cards
+## Encrypted cards
 
 Following cards look like containing just a high-entropy blob:
 
@@ -34,3 +34,12 @@ Following cards look like containing just a high-entropy blob:
 * Single-trip Ekarta in Yekaterinburg, Russia (Mifare Ultralight)
 
 Note: it may turn out that the encryption is weak or even just an obfuscation and can be decrypted. But more dumps with detailed annotations are needed to figure it out.
+
+## Magstripe (magnetic stripe) tickets
+
+Reading magstripe tickets requires additional hardware for most phones, and these tickets are being replaced by RFID-based cards, so it is not a priority.
+
+Examples of magstripe-only tickets:
+
+* Adelaide and Hobart's Crouzet tickets (replaced)
+* New York MetroCard (Cubic)
