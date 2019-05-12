@@ -56,11 +56,11 @@ A typical key file has the following format:
   "keys": [
     { /* key for sector 0 */
       "type": "KeyA",          /* or "KeyB" */
-      "key": "010203040506",   /* 6 byte, Base16 encoded string of the key for sector 0 */
+      "key": "010203040506"    /* 6 byte, Base16 encoded string of the key for sector 0 */
     },
     { /* key for sector 1 */
       "type": "KeyA",          /* or "KeyB" */
-      "key": "102030405060",   /* 6 byte, Base16 encoded string of the key for sector 1 */
+      "key": "102030405060"    /* 6 byte, Base16 encoded string of the key for sector 1 */
     },
     /* ... other sectors... */
   ]
@@ -73,11 +73,11 @@ There is no requirement for every sector to be supplied, or for them to be in th
 
 JSON key files _may_ have an association with a particular card (`TagId`). One can override this association during the key import process.  However, once imported, the link cannot be modified.
 
-## Static JSON
+### Static JSON
 
 This file type is supported by Metrodroid v2.9.36 and later.
 
-A typical key file has the following format:
+This is a variant of the **JSON** format, which allows the same key to be used for multiple cards. This is useful for storing keys where the issuer doesn't implement key diversification.
 
 ```js
 {
@@ -87,12 +87,12 @@ A typical key file has the following format:
     { /* sector 0 key */
       "type": "KeyA",          /* or "KeyB" */
       "key": "010203040506",   /* 6 byte, Base16 encoded string of the key for sector 0 */
-      "sector": 0,             /* sector this key applies to */
+      "sector": 0              /* sector this key applies to */
     },
     { /* other sector 0 key */
       "type": "KeyA",          /* or "KeyB" */
       "key": "102030405060",   /* 6 byte, Base16 encoded string of the key for sector 1 */
-      "sector": 0,             /* sector this key applies to */
+      "sector": 0              /* sector this key applies to */
     },
     /* ... other sectors... */
   ]
@@ -101,6 +101,42 @@ A typical key file has the following format:
 
 > **Note:** Comments have been added to this example as an aid, but JSON does not support comments and these will need to be removed.
 
+### Transformed keys
+
+This option is supported by Metrodroid v2.9.39 and later.
+
+This instructs Metrodroid to apply a key diversification function (KDF) to the given keys:
+
+* `none` (default, if not specified): does nothing
+* `touchngo`: [[Touch 'n Go]] KDF (Malaysia), see [tng2json.py](https://github.com/micolous/metrodroid/blob/master/extra/tng2json.py)
+
+Keys may be have an additional transform parameter:
+
+```js
+{
+  "KeyType": "MifareClassicStatic",
+  "Description": "a human-readable label",
+  "keys": [
+    {
+      "type": "KeyA",          /* or "KeyB" */
+      "key": "010203040506",   /* 6 byte, Base16 encoded string of the key for sector 0 */
+      "sector": 0,             /* sector this key applies to */
+      "transform": "none"      /* default behaviour: perform no transformation */
+    },
+    { /* other sector 0 key */
+      "type": "KeyA",          /* or "KeyB" */
+      "key": "102030405060",   /* 6 byte, Base16 encoded string of the key for sector 1 */
+      "sector": 1,             /* sector this key applies to */
+      "transform": "touchngo"  /* perform transform for Touch 'n Go KDF */
+    },
+    /* ... other sectors... */
+  ]
+}
+```
+
+> **Note:** Comments have been added to this example as an aid, but JSON does not support comments and these will need to be removed.
+
+> **Note:** This only really makes sense for use with [Static JSON keys](#static-json-keys).
 
 ## See also
 
