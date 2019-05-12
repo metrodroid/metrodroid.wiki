@@ -119,6 +119,7 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 * [[Zolotaya Korona]] (Multiple cities)
 
 ## :singapore: Singapore
+* [[CEPAS]] (Singapore interoperable transit card standard)
 * [[EZ-Link]]
 * [[NETS FlashPay]]
 * Single-trip [[MRT cards|Unsupportable cards]]
