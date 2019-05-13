@@ -6,6 +6,7 @@ Some cards are listed here for reference. _This is not a list of supported cards
 
 DESFire ID<br>(little-endian) | MFC ID<br>([AN10787][AN10787]) | System
 ----------------|----------|--------
+`0x000001`      | n/a      | Madrid Public Transit Card
 `0x0011f2`      | `0x2110` | [[Myki]] (1)
 `0x004055`      | n/a      | [[AT HOP]]
 `0x010000`      | n/a      | Invalid/reserved, but used by Compass DESFire
