@@ -136,6 +136,7 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 ## :thailand: Thailand
 
 * [[RabbitCard|Unsupportable cards]]
+* [[BEM Card|Unsupportable cards]]
 
 ## :tr: Turkey
 
