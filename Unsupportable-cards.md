@@ -18,7 +18,7 @@ Until we have a reliable way to crack DESFire or agency agrees to allow reading,
 * Prague OpenCard/Litacka
 * Madrid Red Card
 * NY/NJ PATH SmartLink
-* Thailand Rabbitcard (1)
+* Thailand Rabbitcard
 * Compass multi-trip, Vancouver (1)
 
 While there are known DESFire attacks, the needed hardware is in hundreds to thousands of dollars.
@@ -30,7 +30,6 @@ Cards marked with (1) can't even be programmatically identified without a key
 Following cards look like containing just a high-entropy blob:
 
 * Pittsburgh's "PortAuthority Connectix" (Mifare Ultralight)
-* Single-trip MRT Singapore (Mifare Ultralight)
 * Single-trip Ekarta in Yekaterinburg, Russia (Mifare Ultralight)
 
 Note: it may turn out that the encryption is weak or even just an obfuscation and can be decrypted. But more dumps with detailed annotations are needed to figure it out.
