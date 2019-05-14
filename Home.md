@@ -90,7 +90,9 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 * [[Rav-Kav]]
 
 ## :it: Italy
-* [[RicaricaMi]]
+* [[RicaricaMi]] (Milan)
+* [[Carta Mobile]] (Pisa)
+* [[Venezia Unica]]
 
 ## :indonesia: Indonesia
 * [[Kartu Multi-Trip]] (Jakarta, Indonesia)
@@ -98,6 +100,10 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 ## :jp: Japan
 * [[IC (including Hayakaken, ICOCA, Kitaca, manaca, nimoka, PASMO, SUGOCA, Suica and TOICA)|IC (Japan)]]
 * [[Edy|Edy]]
+
+## :malaysia: Malaysia
+* [[Touch 'n Go|TouchnGo]]
+* [[KomuterLink]]
 
 ## :netherlands: Netherlands
 * [[OV-chipkaart]]
