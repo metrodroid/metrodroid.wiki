@@ -101,6 +101,6 @@ Block 2. In bits. All is BE.
 | 112 | 127   | 16     | CRC-16
 
 
-**As of Metrodroid 2.9.30, this reader is _disabled by default_.**  This is because there is no identifying "magic" on the card, and very little is known about the content of the card.  It must be explicitly enabled in the [[MIFARE Classic Fallback Reader]] setting.
+** Between Metrodroid 2.9.30 and 2.9.38, this reader was _disabled by default_.**   It must be explicitly enabled in the [[MIFARE Classic Fallback Reader]] setting or update to newest Metrodroid.
 
 
