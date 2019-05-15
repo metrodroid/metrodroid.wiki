@@ -1,4 +1,4 @@
-Tartu Bus card in a NDEF card on Mifare Classic. It contains two records:
+Tartu Bus card in a [[NDEF]] card on Mifare Classic. It contains two records:
 
 1. A custom record of type pillet.ee:ekaart:2
 2. Cryptographic signature of first record
