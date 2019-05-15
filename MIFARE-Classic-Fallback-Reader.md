@@ -10,6 +10,4 @@ This is accessible in the preferences, under `MIFARE Classic` -> `Fallback reade
 
 If a reader is chosen that is incorrect for the card, garbage information may be displayed, or the reader may crash.
 
-## Readers that require fallback mode
-
-* [[Bilhete Único]]
+As of 2.9.40 this setting is not required for any card
