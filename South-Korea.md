@@ -33,8 +33,8 @@ AID              | Name        | Operator
 -----------------|-------------|-------------------------
 `a0000004520001` | Config DF   | _all_ except [[Snapper]] and Cashbee
 `d4100000030001` | [[Snapper]] | Korea Smart Card Corp and Snapper Services Ltd.
-`d4100000030001` | T-Money     | Korea Smart Card Corp
-`d4100000140001` | Cashbee     | (formerly EB)
+[`d4100000030001`](#d4100000030001) | T-Money     | Korea Smart Card Corp
+[`d4100000140001`](#d4100000140001) | Cashbee     | (formerly EB)
 `d4100000300001` | MOIBA       | Korea Mobile Industry Association
 `d4106509900020` | K-CASH      | Korea Financial Telecommunications & Clearings Institute
 
@@ -139,6 +139,21 @@ Start byte | End byte | Length | Meaning
 44         | 45       | 2      | (reserved for future use) Always zero
 
 ##### File 5
+
+### d4100000140001
+
+The main **Cashbee** application (ADF), which implements KS X 6924.
+
+Selecting the application returns the `FCI` (BER TLV tag `6f`).
+
+TODO: finish writing this
+
+#### Additional commands
+
+CLA    | INS    | P1     | P2     | Name        | Description 
+-------|--------|--------|--------|-------------|-------------
+`0x90` | `0x4c` | `0x00` | `0x00` | Get Balance | Returns 4 bytes, the pre-paid card's balance.
+
 
 ## IDs
 
