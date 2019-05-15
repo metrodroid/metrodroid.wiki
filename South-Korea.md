@@ -34,7 +34,7 @@ AID              | Name        | Operator
 `a0000004520001` | Config DF   | _all_ except [[Snapper]] and Cashbee
 `d4100000030001` | [[Snapper]] | Korea Smart Card Corp and Snapper Services Ltd.
 [`d4100000030001`](#d4100000030001) | T-Money     | Korea Smart Card Corp
-[`d4100000140001`](#d4100000140001) | Cashbee     | (formerly EB)
+[`d4100000140001`](#d4100000140001) | Cashbee     | EB Card Corporation
 `d4100000300001` | MOIBA       | Korea Mobile Industry Association
 `d4106509900020` | K-CASH      | Korea Financial Telecommunications & Clearings Institute
 
