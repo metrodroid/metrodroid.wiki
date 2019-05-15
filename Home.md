@@ -69,7 +69,7 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 
 ## :czech_republic: Czechia
 
-* [[OpenCard/Litacka|Unsupportable_cards]]
+* [[OpenCard/Litacka|Unsupportable cards]]
 
 ## :estonia: Estonia
 
