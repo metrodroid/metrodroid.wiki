@@ -41,6 +41,10 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 
 * [[NDEF]], an NFC Forum standard for encoding data on various contactless smartcard media.
 
+* [[RKF]], a multi-agency standard used across Scandinavia
+
+* [[EMV]], a standard used on bank cards
+
 ## :australia: Australia
 * [[Go card|Go (SEQ)]] (South-east QLD)
 * [[Greencard]] (TAS)
@@ -66,6 +70,10 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 ## :cn: China (People's Republic of)
 * [[Octopus]] (:hong_kong: Hong Kong)
 * [[Shenzhen Tong]] (Shenzhen, Guangdong Province)
+* [[Beijing Metro Card]]
+* [[Wuhan Tong]]
+* [[City Union]]
+* [[TUnion]]
 
 ## :czech_republic: Czechia
 
@@ -82,6 +90,7 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 ## :fr: France
 
 * [[Intercode (including Navigo, Envibus and many others)|Intercode]]
+* [[Selecta (vending machines)|Selecta]]
 
 ## :ireland: Ireland (Republic of)
 * [[Leap]]
@@ -116,6 +125,10 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 * [[Metrocard|Metrocard (Christchurch)]] (Christchurch)
 * [[Snapper]] (Wellington)
 * [[Travelcard|Travelcard (Wellington)]] (Greater Wellington)
+
+## 🇵🇹  Portugal
+
+* [[Lisboa Viva]]
 
 ## :ru: Russia
 * [[Ekarta]] (Ekaterinburg)
@@ -163,7 +176,9 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 * [[CharlieCard]] (Boston, MA)
 * [[Clipper]] (San Francisco Bay Area, CA)
 * [[Go-To Card|Go-To (Minneapolis)]] (Minneapolis, MN)
+* [[Metro Q]] (Houston, TX)
 * [[ORCA]] (Seattle, WA)
+* [[Sun Card]] (SunRail, Florida)
 * [[Transit Access Pass]] (Los Angeles, CA)
 * [[Trimet Hop Fastpass|TrimetHopFastPass]] (Portland, Oregon)
 * [[NY/NJ PATH SmartLink|Unsupportable cards]]
