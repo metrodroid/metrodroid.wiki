@@ -43,19 +43,23 @@ Cubic often uses similar infrastructure for different deployments, with minor va
 * [[Go-To Card|Go-To (Minneapolis)]] (Minneapolis, MN, USA)
 * [[Transit Access Pass]] (Los Angeles, CA, USA)
 
+### Former deployments
+
+* [[Breeze]] blue cards (Atlanta, GA, USA). Since replaced with DESFire.
+
 ### Unconfirmed, possible deployments ###
 
 From Page 3 of [Introducing Cubic](https://www.cubic.com/Portals/0/Publications/IntroducingCubic-NorthAmerica.pdf) (deleted), [Cubic Corporation Overview Dec 2014](https://www.cubic.com/Portals/0/Files/Investor-Relations/Cubic_CS_December_FinalC.pdf) (deleted), [Cubic Transportation Systems Overview Brochure](https://www.cubic.com/sites/default/files/Cubic_CTS_Overview_Brochure.pdf)
 
 * Charmcard (Baltimore, MA)
 * Compass Card (San Diego)
-* MARTA Breeze (Atlanta)
 * Miami Easy Card
 * Modena, Italy
 * PATCO Freedom Card
 * EASY Card (Florida)
 
 Possible former deployments:
+
 * first-generation Oyster (replaced with 2nd generation)
 * SmarTrip (Washington, DC, installed 1999, Replaced with fully locked MiFare Plus SL3)
 * ChicagoCard (changed to Ventra)
@@ -68,6 +72,7 @@ These all appear to have similar Value-Add machines to other Nextfare deployment
 
 Following deployments are Desfire without freely readable sectors. Presumably it's Cubic DESFire:
 
+* [[Breeze]] silver cards (Atlanta, GA, USA)
 * PATH SmartLink
 * second-generation [[Oyster]]
 * Compass (Vancouver)
