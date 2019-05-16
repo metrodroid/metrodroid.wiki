@@ -45,7 +45,15 @@ Cubic often uses similar infrastructure for different deployments, with minor va
 
 ### Former deployments
 
+Confirmed:
+
 * [[Breeze]] blue cards (Atlanta, GA, USA). Since replaced with DESFire.
+
+Possible former deployments:
+
+* [[Oyster]] 1st-generation (replaced with DESFire based system)
+* SmarTrip (Washington, DC, installed 1999, Replaced with fully locked MiFare Plus SL3)
+* ChicagoCard (changed to Ventra)
 
 ### Unconfirmed, possible deployments ###
 
@@ -58,24 +66,24 @@ From Page 3 of [Introducing Cubic](https://www.cubic.com/Portals/0/Publications/
 * PATCO Freedom Card
 * EASY Card (Florida)
 
-Possible former deployments:
-
-* first-generation Oyster (replaced with 2nd generation)
-* SmarTrip (Washington, DC, installed 1999, Replaced with fully locked MiFare Plus SL3)
-* ChicagoCard (changed to Ventra)
-
 These all appear to have similar Value-Add machines to other Nextfare deployments.
 
-> **Note:** [[Clipper]] (San Francisco), [[Opal]] (Sydney), cards are a different, DESFire-based system. Ventra uses Mastercard for cards. Jojo in Sweden follows RKF standard. 
+> **Note:** Jojo in Sweden follows RKF standard. 
 
 ### DESFire-based deployments
 
-Following deployments are Desfire without freely readable sectors. Presumably it's Cubic DESFire:
+Following deployments are Cubic NextFare on DESFire **without freely readable sectors**:
 
 * [[Breeze]] silver cards (Atlanta, GA, USA)
-* PATH SmartLink
-* second-generation [[Oyster]]
 * Compass (Vancouver)
+* PATH SmartLink
+* [[Oyster]] 2nd generation (London, UK)
+* [[Ventra]] (Chicago, IL, USA) - reusable cards with 19-digit card numbers
+
+These are different, and have custom data layouts with some freely-readable data:
+
+* [[Clipper]] (San Francisco, CA, USA) - possibly based on ERG
+* [[Opal]] (Sydney, NSW, AU) - Cubic is part of _Pearl Consortium_, uses a custom schema developed by/for TfNSW
 
 ## Block layout ##
 
