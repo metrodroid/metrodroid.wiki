@@ -10,7 +10,7 @@ Clipper Ultralight| yes| yes    | N/A     | yes     | yes    |  no | yes        
 Easycard    | yes      | no    | yes     | no      | yes    | yes  | no            | yes      | none          |
 Edy         | yes      | yes    | yes     | no      | yes    | yes  | no            | no       | none          |
 ERG/Christchurch Metrocard/Manly         | yes      | yes    | yes     | no      | yes    | yes  | no            | no       | tech.info     |
-EZ-Link     | yes      | yes    | yes     | no      | yes    | yes  | no            | yes      | none          |
+EZ-Link/NETS Flashpay     | yes      | yes    | yes     | no      | yes    | yes  | no            | yes      | none          |
 HSL         | yes      | yes    | yes     | no      | yes    | yes  | no            | no       | none          |
 Intercode   | yes      | yes    | N/A     | yes     | yes    | yes  | yes           | yes      | plenty        |
 KMT         | yes      | yes    | yes     | no      | yes    | yes  | no            | yes      | counters, last transaction amount          |
@@ -33,14 +33,19 @@ Orca        | yes      | yes    | yes     | no      | yes    | yes  | no        
 OVChipkaart | yes      | no     | yes     | yes     | yes    | yes  | yes           | yes      | a lot         |
 Podorozhnik | yes      | yes    | yes     | no      | yes    | yes  | no            | yes      | counters      |
 Rav-Kav     | yes      | yes    | yes     | yes     | yes    | yes  | yes            | yes      | card type, holder info, issuer        |
-RicaricaMi  | yes      | yes    | yes     | yes     | yes    | yes  | yes           | yes      | date of issue, ticket counters, validity zone (per ticket)        |
-ATM Milan   | yes      | yes    | yes     | yes     | yes    | yes  | yes           | yes      | holder birthdate, date of issue, plan counters, validity zone (per plan)        |
-RKF         | yes      | yes    | yes     | yes     | yes    | yes  | no           | yes      | none        |
+RicaricaMi  | yes      | yes    | N/A     | yes     | yes    | yes  | yes           | yes      | date of issue, ticket counters, validity zone (per ticket)        |
+ATM Milan   | yes      | yes    | N/A     | yes     | yes    | yes  | yes           | yes      | holder birthdate, date of issue, plan counters, validity zone (per plan)        |
+RKF (multiple cards in Scandinavia)         | yes      | yes    | yes     | yes     | yes    | yes  | no           | yes      | none        |
 Selecta     | yes      | yes    | yes     | no      | no     | no   | no            | no       | none          |
 Smartrider/MyWay  | yes      | yes    | yes     | no      | yes    | no   | no            | no       | none          |
 Suica       | yes      | no     | yes     | yes     | yes    | yes  | no            | yes      | none          |
 T-Money     | yes      | yes    | yes     | no      | yes    | yes  | no            | no       | Date (written on card) |
+Touch 'n Go | yes      | yes    | yes     | yes     | yes    | yes  | no            | yes      | none          |
 Troika      | yes      | yes    | yes     | yes     | yes    | no   | yes           | yes      | tech.info on unknown |
+Waikato     | yes  | yes    | yes     | no      | yes    | yes  | no            | no       | none          |
+Rotorua     | yes  | yes    | yes     | no      | yes    | yes  | no            | no       | none          |
+Otago Go    | yes  | yes    | yes     | no      | yes    | yes  | no            | no       | none          |
+Zolotaya korona (multiple cities)| yes | yes | yes | no | yes | yes | no | no | Card type, refill counter  |
 
 Legend:
 
@@ -61,3 +66,5 @@ For following cards only very limited info is shown:
 * Trimet Hop Fastpass: very few data is stored
 * Tartu Bus Card: very few data is stored
 * Sunrail Suncard: very few data is stored
+* MRT (Singapore) Ultralight: card locked
+* 
