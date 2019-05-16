@@ -3,6 +3,7 @@
 Cubic Nextfare has multiple versions.  The most common (and oldest) is [[MIFARE Classic|Cubic Nextfare MFC]].
 
 All numbers on the card are stored as little-endian.
+Full reverse engineered specification is available from http://www.lenrek.net/experiments/compass-tickets/
 
 ## Identifying a Cubic installation
 
