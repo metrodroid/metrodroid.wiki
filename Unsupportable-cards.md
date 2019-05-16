@@ -14,6 +14,7 @@ Until we have a reliable way to crack MiFare Plus operating in SL3 mode or agenc
 Until we have a reliable way to crack DESFire or agency agrees to allow reading, following cards can't be read:
 
 * BEM Card (Thailand)
+* [[Breeze]] (Atlanta, GA, USA) (1)
 * [[Christchurch Metrocard|Metrocard (Christchurch)]] second-generation (DESFire) cards
 * Oyster, London
 * Prague OpenCard/Litacka
