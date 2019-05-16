@@ -1,7 +1,7 @@
 # Reasonably well supported cards
 
 Card     | Identify | Serial | Balance | Expiry  | Trips  | Refills | Subscriptions | Stations | Other Info    |
----------|----------|--------|---------|---------|--------|---------|---------------|----------|---------------|
+---------|----------|--------|---------|---------|--------|---------|---------------|----------|---------------|    
 Adelaide Metrocard| yes | yes | no     | yes     | yes    | no      | yes           | yes      | issuer, issue date, tech.info |
 Bilhete Unico| yes  | yes       | yes  | no      | yes    | yes  | no            | no       | counters, Date 1     |
 CharlieCard | yes   | yes       | yes  | yes     | yes    | yes  | no            | numeric  | 2nd serial    |
@@ -15,6 +15,7 @@ HSL         | yes      | yes    | yes     | no      | yes    | yes  | no        
 Intercode   | yes      | yes    | N/A     | yes     | yes    | yes  | yes           | yes      | plenty        |
 KMT         | yes      | yes    | yes     | no      | yes    | yes  | no            | yes      | counters, last transaction amount          |
 Kiev metrocard     | yes      | yes     | no     | yes     | no     | no   | no            | no       | none          |
+KomuterLink | yes   | yes    | yes     | no      | yes    | yes     | no            | no       | issue date    |
 Leap        | yes      | yes    | yes     | yes     | yes    | yes  | no            | yes      | Issuer, Counters |
 Lisboa Viva | yes      | yes    | yes     | yes     | yes    | no   | yes           | yes      | plenty        |
 Mobib       | yes      | yes    | N/A     | yes     | yes    | yes  | yes           | yes      | card type, holder info, issue date, counters        |
@@ -24,6 +25,7 @@ Shenzhen Tong  | yes   | yes    | yes     | yes     | yes    | yes  | no        
 Beijing Card  | yes   | yes    | yes     | yes     | yes    | yes  | no            | no      | none          |
 Wuhan Tong  | yes   | yes    | yes     | yes     | yes    | yes  | no            | no      | none          |
 CityUnion  | yes   | yes    | yes     | yes     | yes    | yes  | no            | no      | none          |
+Snapper Plus |yes   | yes    | yes     | yes     | yes    | yes     | no            | no       | a lot         |
 T-Union  | yes   | yes    | yes     | yes     | yes    | yes  | no            | no      | none          |
 MetroQ     | yes      | yes     | yes     | yes     | no     | no   | no            | no       | none          |
 Octopus     | yes      | no     | yes     | no      | no     | no   | no            | no       | none          |
@@ -31,6 +33,7 @@ Opal        | yes      | yes    | yes     | no      | yes*   | no   | no        
 Opus        | yes      | yes    | N/A     | yes     | yes    | yes  | yes           | lines    | holder info, issuer, tech.info        |
 Orca        | yes      | yes    | yes     | no      | yes    | yes  | no            | yes      | none          |
 OVChipkaart | yes      | no     | yes     | yes     | yes    | yes  | yes           | yes      | a lot         |
+OVC Ultralight | yes | no    | no      | no      | yes    | no      | no            | no       | none          |
 Podorozhnik | yes      | yes    | yes     | no      | yes    | yes  | no            | yes      | counters      |
 Rav-Kav     | yes      | yes    | yes     | yes     | yes    | yes  | yes            | yes      | card type, holder info, issuer        |
 RicaricaMi  | yes      | yes    | N/A     | yes     | yes    | yes  | yes           | yes      | date of issue, ticket counters, validity zone (per ticket)        |
