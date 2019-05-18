@@ -63,4 +63,6 @@ This is used to place pins on the maps shown in the application.
 ## Working with dumps
 ### base16_to_bin.py
 
-This parses a hexdump (base16 encoding) and makes a binary file out of it.
+**Removed in [PR#403](https://github.com/micolous/metrodroid/pull/403).**  [Use `xxd -r -p` instead](https://linux.die.net/man/1/xxd).
+
+This parsed a hexdump (base16 encoding) and makes a binary file out of it.
