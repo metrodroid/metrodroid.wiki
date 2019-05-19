@@ -1,5 +1,7 @@
 ## 2.9.40
 
+**10% Production rollout in Google Play Store (2019-05-19)**
+
 **Beta roll-out in Google Play Store**, minor release to fix issues in v2.9.38 and v2.9.39.
 
 * [Fixes reading MIFARE Ultralight C cards](https://github.com/micolous/metrodroid/pull/397)
