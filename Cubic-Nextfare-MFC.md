@@ -52,8 +52,8 @@ Confirmed:
 Possible former deployments:
 
 * [[Oyster]] 1st-generation (replaced with DESFire based system)
-* SmarTrip (Washington, DC, installed 1999, Replaced with fully locked MiFare Plus SL3)
-* ChicagoCard (changed to Ventra)
+* [[SmarTrip]] (Washington, DC, installed 1999, Replaced with fully locked MiFare Plus SL3)
+* ChicagoCard (changed to [[Ventra]])
 
 ### Unconfirmed, possible deployments ###
 
