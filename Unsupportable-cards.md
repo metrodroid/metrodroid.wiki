@@ -4,10 +4,10 @@ Following cards can't be supported for various reasons. This is not definitive a
 
 Until we have a reliable way to crack MiFare Plus operating in SL3 mode or agency agrees to allow reading, following cards can't be read:
 
-* Kyiv metro cards manufactured in 2016 or later.
-* Recent Washington D.C. Smartrip
+* Kyiv metro cards manufactured in 2016 or later
 * Minsk metro card
-* Old [[Snapper Classic|Snapper]]
+* Washington, DC [[SmarTrip]] cards issued in 2012 or later
+* Wellington [[Snapper "classic" cards|Snapper]]
 
 ## Fully-locked Mifare DESFire
 
