@@ -21,9 +21,7 @@ These are **not** readable either by Metrodroid or the official Opal App.
 
 ### Contactless (EMV) payment
 
-Opal supports paying by credit cards (Mastercard, Visa) that support EMV.
-
-These are **not** readable either by Metrodroid or the official Opal App.
+Opal supports paying by credit cards (Mastercard, Visa) that support contactless [[EMV]].
 
 ## File `0x7` Format
 
