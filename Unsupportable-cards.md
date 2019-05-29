@@ -31,7 +31,7 @@ Cards marked with (1) can't even be programmatically identified without a key
 
 Following cards look like containing just a high-entropy blob:
 
-* Pittsburgh's "PortAuthority Connectix" (Mifare Ultralight)
+* Pittsburgh's "PortAuthority Connectix", single trip (Mifare Ultralight) and stored value (Mifare Classic, encrypted by parts)
 * Single-trip Ekarta in Yekaterinburg, Russia (Mifare Ultralight)
 
 Note: it may turn out that the encryption is weak or even just an obfuscation and can be decrypted. But more dumps with detailed annotations are needed to figure it out.
