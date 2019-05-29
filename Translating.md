@@ -8,6 +8,8 @@ The source files contain many contextual comments.  If you have any questions, p
 
 **Do not submit machine translations.**  Most services expressly prohibit use in this way, and this generally results in a poor quality translation.
 
+**Do not update the source text through Weblate.**  Please submit a pull request through GitHub instead.
+
 The translations are divided into two components (sections):
 
 * [Market][] ([market.xml][]): These are what is submitted to the Google Play Store.
