@@ -37,8 +37,6 @@ Minor release to fix issues in v2.9.38 and v2.9.39.
 
 ## 2.9.37
 
-**100% Production rollout in Google Play Store**
-
 * [Adds support](https://github.com/micolous/metrodroid/pull/224) for Beijing, Wuhan Tong, City Union and TUnion :cn: 
 * [Adds support](https://github.com/micolous/metrodroid/pull/220) for [[Clipper]] Ultralight cards :us:
 * [Adds support](https://github.com/micolous/metrodroid/pull/217) for [[Kiev metro card]] :ukraine: 
