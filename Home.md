@@ -31,11 +31,11 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 
     Agencies that use this have a 16 digit serial number printed or engraved on the card starting with "0160".
 
-  * [[Nextfare MFD|Cubic Nextfare MFD]], currently used by [[Breeze]] (Atlanta), [[Compass]] (Vancouver), and others.
+  * [[Nextfare MFD|Cubic Nextfare MFD]], currently used by [[Breeze]], [[Compass]], and others.
 
     Agencies that use this have a 16 digit serial number on the card starting with "0164".
 
-  * [[Nextfare MFU|Cubic Nextfare MFU]], currently used for single-use tickets on [[Compass]] (Vancouver), [[Ventra]] (Chicago) and others.
+  * [[Nextfare MFU|Cubic Nextfare MFU]], currently used for single-use tickets on [[Compass]], [[Ventra]] and others.
 
     Agencies that use this have a 20 digit serial number printed on the ticket, starting with "0001".  These are typically made of paper/card.
 
