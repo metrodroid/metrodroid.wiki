@@ -1,4 +1,4 @@
-**Cubic Nextfare** is a ticketing platform.  This document describes the format used by systems on Mifare Classic.
+**[[Cubic]] Nextfare** is a ticketing platform.  This document describes the format used by systems on Mifare Classic.
 
 Generic support for cards on the Cubic Nextfare platform is added in Metrodroid 2.9.29.
 
@@ -8,19 +8,13 @@ Encryption keys are unique for each sector and each individual card. Two cards o
 
 All numbers on the card are stored as little-endian.
 
-## Identifying a Cubic installation
-
-### On the card itself
+## Identifying a Cubic Nextfare MFC card
 
 * Card serial numbers start with "0160", and have 16 digits. (eg: `0160 1234 5678 9012`)
 * The card serial number can be printed (for older cards) or engraved (for newer cards).
 * The [card magic identifier](#card-magic-identifier) on the card.
 
-> **Note:** These only apply to Nextfare on MIFARE Classic. Newer systems use different numbering.
-
-### Infrastructure
-
-See [[Cubic]].
+> **Note:** These only apply to Nextfare on MIFARE Classic. [[Other systems use different numbering|Cubic]].
 
 ## Deployments (cities)
 
