@@ -19,7 +19,9 @@ This contains information about smart card formats.  This is *not* a list of sup
 
 See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_of_smart_cards)
 
-## General systems
+## Platforms
+
+Ticketing platforms that operate in more than one country, or with more than one "deployment". 
 
 * [[Calypso]], an ISO 7816-based smartcard standard used by [[Mobib]], [[Opus]] and others.
 
