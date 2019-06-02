@@ -14,12 +14,12 @@ Card          | Location               | Media type / system
 ------------- | ---------------------- | --------------
 [[Breeze]] 1G | Atlanta, GA, US        | [[Cubic Nextfare MFC]], coloured blue
 [[Breeze]] 2G | Atlanta, GA, US        | [[Cubic Nextfare MFD]], coloured silver
-[[Clipper]]   | San Francisco, CA, US  | [[**custom** DESFire system, possibly by ERG\|Clipper]]
+[[Clipper]]   | San Francisco, CA, US  | [[custom DESFire system, possibly by ERG\|Clipper]]
 [[Compass]]   | Vancouver, BC, CA      | [[Cubic Nextfare MFD]]
 Jojo          | Sweden                 | [[RKF]] standard
 [[Go card\|Go (SEQ)]] | Brisbane, QLD, AU | [[Cubic Nextfare MFC]]
 [[Go-To card\|Go-To (Minneapolis)]] | Minneapolis, MN, US | [[Cubic Nextfare MFC]]
-[[Opal]]      | Sydney, NSW, AU        | [[**custom** schema developed by/for TfNSW\|Opal]]
+[[Opal]]      | Sydney, NSW, AU        | [[custom schema developed by/for TfNSW\|Opal]]
 [[Oyster]] 1G | London, UK             | MIFARE Classic with [[custom block layout\|Oyster]]
 [[Oyster]] 2G | London, UK             | [[fully-locked\|unsupportable cards]] MIFARE DESFire with different file layout to [[Nextfare MFD\|Cubic Nextfare MFD]].
 [[SmartLink]] | New Jersey and New York, US | (to be confirmed: [[Cubic Nextfare MFD]])
