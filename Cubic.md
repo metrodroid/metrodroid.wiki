@@ -6,18 +6,20 @@ Their flagship system is **Nextfare**.  There are multiple types of Nextfare car
 * [[Nextfare on MIFARE DESFire|Cubic Nextfare MFD]].  These are normally [[fully locked, and unsupportable|unsupportable cards]].
 * [[Nextfare on MIFARE Ultralight|Cubic Nextfare MFU]].
 
+In addition, they have worked on some systems that follow custom specifications.
+
 ## Known deployments
 
-Card          | Location               | Description
+Card          | Location               | Media type / system
 ------------- | ---------------------- | --------------
 [[Breeze]] 1G | Atlanta, GA, US        | [[Cubic Nextfare MFC]], coloured blue
 [[Breeze]] 2G | Atlanta, GA, US        | [[Cubic Nextfare MFD]], coloured silver
-[[Clipper]]   | San Francisco, CA, US  | Custom DESFire system, possibly by ERG
+[[Clipper]]   | San Francisco, CA, US  | [[**custom** DESFire system, possibly by ERG\|Clipper]]
 [[Compass]]   | Vancouver, BC, CA      | [[Cubic Nextfare MFD]]
 Jojo          | Sweden                 | [[RKF]] standard
 [[Go card\|Go (SEQ)]] | Brisbane, QLD, AU | [[Cubic Nextfare MFC]]
 [[Go-To card\|Go-To (Minneapolis)]] | Minneapolis, MN, US | [[Cubic Nextfare MFC]]
-[[Opal]]      | Sydney, NSW, AU        | Cubic is part of _Pearl Consortium_, uses [[a custom schema developed by/for TfNSW\|Opal]]
+[[Opal]]      | Sydney, NSW, AU        | [[**custom** schema developed by/for TfNSW\|Opal]]
 [[Oyster]] 1G | London, UK             | MIFARE Classic with [[custom block layout\|Oyster]]
 [[Oyster]] 2G | London, UK             | [[fully-locked\|unsupportable cards]] MIFARE DESFire with different file layout to [[Nextfare MFD\|Cubic Nextfare MFD]].
 [[SmartLink]] | New Jersey and New York, US | (to be confirmed: [[Cubic Nextfare MFD]])
