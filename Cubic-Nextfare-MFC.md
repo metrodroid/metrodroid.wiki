@@ -20,22 +20,7 @@ All numbers on the card are stored as little-endian.
 
 ### Infrastructure
 
-Cubic often uses similar infrastructure for different deployments, with minor variations. Devices have Cubic branding.
-
-* Fareboxes / ticket validators:
-
-  * No buttons: [BNE](https://commons.wikimedia.org/wiki/File:GoCard_Reader.jpeg)
-  * With buttons: [LAX](https://commons.wikimedia.org/wiki/File:TAP_Machine.jpg) [MSP](https://flic.kr/p/BmVX7h) [MSP](https://flic.kr/p/7LGJty) [MSP](https://flic.kr/p/9WzwoG) 
-
-* Ticket / value-add machines: [BNE](https://flic.kr/p/78HeZY) [BNE](https://flic.kr/p/5ethwW) [LAX](https://flic.kr/p/24og7Y1) [MSP](https://flic.kr/p/BmVX7h) [MSP](https://flic.kr/p/9WzwoG) [ORD](https://flic.kr/p/Gea8wf) [YVR](https://flic.kr/p/WTdiJs)
-
-* Turnstiles / ticket gates:
-  
-  * LED + Dot Matrix display, paddles: [BNE](https://flic.kr/p/47NAZA) [LON](https://flic.kr/p/rRQMKV) [LON](https://flic.kr/p/PdDDmm) [SFO](https://flic.kr/p/DnF88p) [SFO](https://flic.kr/p/J62GVP)
-  * Colour LCD, ADA version: [LAX](https://flic.kr/p/cKP7au)
-  * Colour LCD, paddles: [LON](https://flic.kr/p/BUqoj8) [SYD](https://nnimgt-a.akamaihd.net/transform/v1/crop/frm/storypad-T2qzwWtn9D8xSkq8dmRgdc/6d6e0eed-2d29-4575-99d6-dd7abeb8dbac.jpg/r0_3_1200_678_w1200_h678_fmax.jpg)
-
-> **Note:** This also applies to deployments where MIFARE Classic is _not_ used.
+See [[Cubic]].
 
 ## Deployments (cities)
 
@@ -66,29 +51,6 @@ From Page 3 of [Introducing Cubic](https://www.cubic.com/Portals/0/Publications/
 * EASY Card (Florida)
 
 These all appear to have similar Value-Add machines to other Nextfare deployments.
-
-### DESFire-based deployments
-
-Following deployments are Cubic NextFare on DESFire **without freely readable sectors**:
-
-* [[Breeze]] silver cards (Atlanta, GA, USA)
-* Compass (Vancouver)
-* PATH SmartLink
-* [[Ventra]] (Chicago, IL, USA) - reusable cards with 19-digit card numbers
-
-### Non-standard deployments
-
-These systems were deployed by Cubic, but are different to other installations:
-
-* [[Clipper]] (San Francisco, CA, USA) - possibly based on ERG
-* Jojo (Sweden) uses RKF standard
-* [[Opal]] (Sydney, NSW, AU) - Cubic is part of _Pearl Consortium_, uses a custom schema developed by/for TfNSW
-* [[Oyster]] (London, UK):
-  * 1st generation (MIFARE Classic) uses a custom block layout
-  * 2nd generation (MIFARE DESFire) is [[fully locked|unsupportable cards]], and has a different file layout and card numbering to other [[Cubic Nextfare MFD]] systems.
-
-These are different, and have custom data layouts with some freely-readable data:
-
 
 ## Block layout ##
 
