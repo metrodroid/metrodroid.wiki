@@ -59,8 +59,8 @@ First | Last | Length | Field description
 Identifier     | System
 -------------- | -----------------------------------------
 `010101010101` | [[Transit Access Pass]], [[Breeze]], [[Go-To (Minneapolis)]] (see below)
-`202122230101` | [[Go card|Go (SEQ)]] (old cards)
-`5A5B20212223` | [[Go card|Go (SEQ)]]
+`202122230101` | [[Go card\|Go (SEQ)]] (old cards)
+`5A5B20212223` | [[Go card\|Go (SEQ)]]
 
 Identifier `01 01 01 01 01 01` is shared between many operators.  Using Block 2, the difference can be mostly detected:
 
