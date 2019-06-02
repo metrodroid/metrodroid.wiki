@@ -6,4 +6,4 @@ Singapore Standard (SS) 418 documents the communications protocol.
 
 Support for these cards was inherited from FareBot, but has since been extended.
 
-Because these cards are Type B, some devices don't communicate with them properly.  [There are also protocol implementation bugs](https://github.com/micolous/metrodroid/issues/366#issuecomment-489089666) in ~[[NETS Flashpay]]~ all Singapore cards which cause Android devices to not detect them correctly.
+Because these cards are Type B, some devices don't communicate with them properly.  [There are also protocol implementation bugs](https://github.com/micolous/metrodroid/issues/366#issuecomment-489089666) in **all Singapore cards** which causes Android devices to not detect them correctly.
