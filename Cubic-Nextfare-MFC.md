@@ -1,4 +1,4 @@
-**[[Cubic]] Nextfare** is a ticketing platform.  This document describes the format used by systems on Mifare Classic.
+**[[Cubic]] Nextfare** is a ticketing platform.  This document describes the format used by systems on MIFARE Classic.
 
 Generic support for cards on the Cubic Nextfare platform is added in Metrodroid 2.9.29.
 
@@ -32,19 +32,6 @@ Possible former deployments:
 
 * [[SmarTrip]] (Washington, DC, installed 1999, Replaced with fully locked MiFare Plus SL3)
 * ChicagoCard (changed to [[Ventra]])
-
-### Unconfirmed, possible deployments ###
-
-From Page 3 of [Introducing Cubic](https://www.cubic.com/Portals/0/Publications/IntroducingCubic-NorthAmerica.pdf) (deleted), [Cubic Corporation Overview Dec 2014](https://www.cubic.com/Portals/0/Files/Investor-Relations/Cubic_CS_December_FinalC.pdf) (deleted), [Cubic Transportation Systems Overview Brochure](https://www.cubic.com/sites/default/files/Cubic_CTS_Overview_Brochure.pdf)
-
-* Charmcard (Baltimore, MA)
-* Compass Card (San Diego)
-* Miami Easy Card
-* Modena, Italy
-* PATCO Freedom Card
-* EASY Card (Florida)
-
-These all appear to have similar Value-Add machines to other Nextfare deployments.
 
 ## Block layout ##
 
