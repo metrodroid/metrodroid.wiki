@@ -67,8 +67,6 @@ From Page 3 of [Introducing Cubic](https://www.cubic.com/Portals/0/Publications/
 
 These all appear to have similar Value-Add machines to other Nextfare deployments.
 
-> **Note:** Jojo in Sweden follows RKF standard, [[Oyster]] uses a custom layout.
-
 ### DESFire-based deployments
 
 Following deployments are Cubic NextFare on DESFire **without freely readable sectors**:
@@ -76,13 +74,21 @@ Following deployments are Cubic NextFare on DESFire **without freely readable se
 * [[Breeze]] silver cards (Atlanta, GA, USA)
 * Compass (Vancouver)
 * PATH SmartLink
-* [[Oyster]] 2nd generation (London, UK)
 * [[Ventra]] (Chicago, IL, USA) - reusable cards with 19-digit card numbers
+
+### Non-standard deployments
+
+These systems were deployed by Cubic, but are different to other installations:
+
+* [[Clipper]] (San Francisco, CA, USA) - possibly based on ERG
+* Jojo (Sweden) uses RKF standard
+* [[Opal]] (Sydney, NSW, AU) - Cubic is part of _Pearl Consortium_, uses a custom schema developed by/for TfNSW
+* [[Oyster]] (London, UK):
+  * 1st generation (MIFARE Classic) uses a custom block layout
+  * 2nd generation (MIFARE DESFire) is [[fully locked|unsupportable cards]], and has a different file layout and card numbering to other [[Cubic Nextfare MFD]] systems.
 
 These are different, and have custom data layouts with some freely-readable data:
 
-* [[Clipper]] (San Francisco, CA, USA) - possibly based on ERG
-* [[Opal]] (Sydney, NSW, AU) - Cubic is part of _Pearl Consortium_, uses a custom schema developed by/for TfNSW
 
 ## Block layout ##
 
