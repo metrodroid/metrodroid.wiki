@@ -9,6 +9,8 @@ Oyster has two types of card media:
 
   The newer DESFire cards have no freely readable sectors, so until there is work on breaking the authentication system on DESFire, [[this won't be supported in Metrodroid|Unsupportable cards]].
 
+In addition, single-use TfL tickets are either [[magnetic-stripe|unsupportable cards]] or Aztec Barcodes.
+
 Unless otherwise specified, all values here are little endian.
 
 ## Oyster Classic
