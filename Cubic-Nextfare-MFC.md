@@ -37,7 +37,7 @@ Cubic often uses similar infrastructure for different deployments, with minor va
 
 > **Note:** This also applies to deployments where MIFARE Classic is _not_ used.
 
-## Deployments (cities) ##
+## Deployments (cities)
 
 * [[Go card|Go (SEQ)]] (Brisbane / South East QLD, AU)
 * [[Go-To Card|Go-To (Minneapolis)]] (Minneapolis, MN, USA)
@@ -51,7 +51,6 @@ Confirmed:
 
 Possible former deployments:
 
-* [[Oyster]] 1st-generation (replaced with DESFire based system)
 * [[SmarTrip]] (Washington, DC, installed 1999, Replaced with fully locked MiFare Plus SL3)
 * ChicagoCard (changed to [[Ventra]])
 
@@ -68,7 +67,7 @@ From Page 3 of [Introducing Cubic](https://www.cubic.com/Portals/0/Publications/
 
 These all appear to have similar Value-Add machines to other Nextfare deployments.
 
-> **Note:** Jojo in Sweden follows RKF standard. 
+> **Note:** Jojo in Sweden follows RKF standard, [[Oyster]] uses a custom layout.
 
 ### DESFire-based deployments
 
@@ -90,27 +89,38 @@ These are different, and have custom data layouts with some freely-readable data
 Sector | Block | Content
 ------ | ----- | --------------------
 0      | 1     | Card magic identifier
-0      | 2     | Empty
+0      | 2     | Secondary magic identifier
 1      | 0-1   | Balance
 1      | 2     | Configuration
 2      | 0-2   | Top-up
 3      | 0-2   | Travel Pass
 5-8    | 0-2   | Tap record
 
-## Card magic identifier ##
+## Card magic identifier
+
+Block 1:
 
 First | Last | Length | Field description
 -----:|-----:|-------:|------------------------------------
 1     | 8    | 8      | Magic: `16 18 1A 1B 1C 1D 1E 1F`
 9     | 15   | 6      | System Identifier
 
-### System Identifiers ###
+### System Identifiers
 
-Identifier          | System
-------------------- | -----------------------------------------
-`01 01 01 01 01 01` | Los Angeles TAP card
-`20 21 22 23 01 01` | [[Go card SEQ, AU|Go (SEQ)]] (old cards)
-`5A 5B 20 21 22 23` | [[Go card SEQ, AU|Go (SEQ)]]
+Identifier     | System
+-------------- | -----------------------------------------
+`010101010101` | [[Transit Access Pass]], [[Breeze]], [[Go-To (Minneapolis)]] (see below)
+`202122230101` | [[Go card|Go (SEQ)]] (old cards)
+`5A5B20212223` | [[Go card|Go (SEQ)]]
+
+Identifier `01 01 01 01 01 01` is shared between many operators.  Using Block 2, the difference can be mostly detected:
+
+Block 2 content                    | System
+---------------------------------- | ---------------------------------
+`00000000000000000000000000000000` | [[Transit Access Pass]], [[Breeze]]
+`3f332211c0ccddee3f33221101fe01fe` | [[Go-To (Minneapolis)]]
+
+[[Breeze]] MFC cards are no longer issued or valid for travel.
 
 ## Serial number ##
 
@@ -118,7 +128,7 @@ The card serial number is 16 digits, typically printed in groups of 4 digits.
 
 First | Last | Length | Field description
 -----:|-----:|-------:|------------------------------------------------------------------
-1     | 3    | 3      | Always `016`
+1     | 3    | 3      | Always `0160`
 4     | 15   | 12     | Mifare UID, printed as 32-bit little-endian integer
 16    | 16   | 1      | [Luhn check digit](https://en.wikipedia.org/wiki/Luhn_algorithm).
 
