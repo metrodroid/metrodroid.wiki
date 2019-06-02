@@ -1,6 +1,6 @@
 **Oyster** is a public transit smartcard used in London, UK, administered by Transport for London (TfL).  It is _different_ to the national [[ITSO]] card.
 
-The system was developed by Cubic, but uses a different card format to other Cubic systems.
+The system was developed by [[Cubic]], but uses a different card format to other [[Cubic]] systems.
 
 Oyster has two types of card media:
 
