@@ -25,17 +25,19 @@ See also: [List of smart cards (Wikipedia)](https://en.wikipedia.org/wiki/List_o
 
   Cards come in many different designs, but typically also have a contact interface.  May also have a mag-stripe.
 
-* [[Cubic Nextfare MFC]], used by [[Go card|Go (SEQ)]], [[Transit Access Pass]] and others.
+* [[Cubic]] has developed the Nextfare platform, as well as other custom solutions:
 
-  Agencies that use this have a 16 digit serial number printed or engraved on the card starting with "0160".
+  * [[Cubic Nextfare MFC]], used by [[Go card|Go (SEQ)]], [[Transit Access Pass]] and others.
 
-* [[Cubic Nextfare MFD]], used by [[Breeze]] (Atlanta), [[Compass]] (Vancouver), and others.
+    Agencies that use this have a 16 digit serial number printed or engraved on the card starting with "0160".
 
-  Agencies that use this have a 16 digit serial number on the card starting with "0164".
+  * [[Cubic Nextfare MFD]], used by [[Breeze]] (Atlanta), [[Compass]] (Vancouver), and others.
 
-* [[Cubic Nextfare MFU]], for single-use tickets on [[Compass]] (Vancouver), [[Ventra]] (Chicago) and others.
+    Agencies that use this have a 16 digit serial number on the card starting with "0164".
 
-  Agencies that use this have a 20 digit serial number printed on the ticket, starting with "0001".  These are typically made of paper/card, and used for "single use" tickets.
+  * [[Cubic Nextfare MFU]], for single-use tickets on [[Compass]] (Vancouver), [[Ventra]] (Chicago) and others.
+
+    Agencies that use this have a 20 digit serial number printed on the ticket, starting with "0001".  These are typically made of paper/card, and used for "single use" tickets.
 
 * [[ERG MFC]], used by [[Manly Fast Ferry]], [[Metrocard (Christchurch)]] and others.
 
