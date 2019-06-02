@@ -2,9 +2,9 @@
 
 Their flagship system is **Nextfare**.  There are multiple types of Nextfare card media:
 
-* [[Nextfare on MIFARE Classic|Cubic Nextfare MFC]].
-* [[Nextfare on MIFARE DESFire|Cubic Nextfare MFD]].  These are normally [[fully locked, and unsupportable|unsupportable cards]].
-* [[Nextfare on MIFARE Ultralight|Cubic Nextfare MFU]].
+* [[Nextfare on MIFARE Classic|Cubic Nextfare MFC]]
+* [[Nextfare on MIFARE DESFire|Cubic Nextfare MFD]] (this is normally [[fully locked, and thus unsupportable|unsupportable cards]])
+* [[Nextfare on MIFARE Ultralight|Cubic Nextfare MFU]]
 
 In addition, they have worked on some systems that follow custom specifications.
 
