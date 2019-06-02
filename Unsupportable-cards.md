@@ -16,7 +16,7 @@ Until we have a reliable way to crack DESFire or agency agrees to allow reading,
 * BEM Card (Thailand)
 * [[Breeze]] (Atlanta, GA, USA) (1)
 * [[Christchurch Metrocard|Metrocard (Christchurch)]] second-generation (DESFire) cards
-* Oyster, London
+* [[London Oyster|Oyster]] second-generation (DESFire) cards
 * Prague OpenCard/Litacka
 * Madrid Red Card
 * NY/NJ PATH SmartLink
