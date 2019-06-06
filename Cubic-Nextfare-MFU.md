@@ -22,7 +22,6 @@ All numbers on the card are stored as little-endian. Full reverse engineered spe
 
 From Page 3 of [Introducing Cubic](https://www.cubic.com/Portals/0/Publications/IntroducingCubic-NorthAmerica.pdf) (deleted), [Cubic Corporation Overview Dec 2014](https://www.cubic.com/Portals/0/Files/Investor-Relations/Cubic_CS_December_FinalC.pdf) (deleted), [Cubic Transportation Systems Overview Brochure](https://www.cubic.com/sites/default/files/Cubic_CTS_Overview_Brochure.pdf)
 
-* Brisbane / South East QLD, AU
 * Minneapolis, MN, USA
 * Los Angeles, CA, USA
 * Charmcard (Baltimore, MA)
@@ -38,3 +37,4 @@ From Page 3 of [Introducing Cubic](https://www.cubic.com/Portals/0/Publications/
 These all appear to have similar Value-Add machines to other Nextfare deployments.
 
 > **Note:** London, UK uses magnetic system
+> **Note:** Brisbane uses paper tickets without any NFC
