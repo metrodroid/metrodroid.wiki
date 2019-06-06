@@ -21,11 +21,9 @@ Until we have a reliable way to crack DESFire or agency agrees to allow reading,
 * Madrid Red Card
 * NY/NJ PATH SmartLink
 * Thailand Rabbitcard
-* Compass multi-trip, Vancouver (1)
+* Compass multi-trip, Vancouver
 
 While there are known DESFire attacks, the needed hardware is in hundreds to thousands of dollars.
-
-Cards marked with (1) can't even be programmatically identified without a key
 
 ## Encrypted cards
 
