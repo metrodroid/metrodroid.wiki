@@ -2,7 +2,32 @@
 
 Currently in development.
 
-(TODO: add notes here)
+* [Adds support for EMV (credit / debit) cards](https://github.com/micolous/metrodroid/pull/379)
+* [Adds support](https://github.com/micolous/metrodroid/pull/387) for Komuterlink :malaysia:
+* [Adds support](https://github.com/micolous/metrodroid/pull/442) for Pisa Carta Mobile and single-use tickets :it:
+* [Adds support](https://github.com/micolous/metrodroid/pull/447) for Metromoney :georgia:
+* [Adds new stations for EZ-Link from Farebot](https://github.com/micolous/metrodroid/pull/385)
+* [Adds new stations for ORCA from Farebot](https://github.com/micolous/metrodroid/pull/386)
+* [Fixes an issue where PortAuthority cards would be detected as CharlieCard with bogus values](https://github.com/micolous/metrodroid/pull/429). PortAuthority is not supported at this time.
+* [Fixes issues with some Mobib cards](https://github.com/micolous/metrodroid/pull/446)
+* [Adds support for importing MFC dumps](https://github.com/micolous/metrodroid/pull/388)
+* [Adds support for some DESFire cards with locked directory lists](https://github.com/micolous/metrodroid/pull/438)
+* Several readers now use a new "raw fields" option (available in developer settings)
+* Many refactorings and cleanups
+
+**Known issues:**
+
+* [Some Singapore (CEPAS) cards are not detected by Android](https://github.com/micolous/metrodroid/issues/366). This is caused by a combination of bugs in the card firmware and Android. This appears to _primarily_ impact NETS FlashPay cards, but some EZ-Link cards are _also_ impacted.
+
+  It _might_ be possible to work around this issue in Metrodroid by implementing _reader mode_, but this requires significant changes to Metrodroid to implement.  _Reader mode_ [gives more direct control of the NFC controller][reader-mode], preventing Android from attempting to scan for NDEF tags (before it hands over control to an application).
+
+  Cards with this bug have two detectable symptoms:
+
+  1. When using Metrodroid: holding the card to a device does not read at all, and there is no audible indication that a card was detected.  However, there is communication between the card and the device (which [can be detected with an ISO 14443B sniffer](https://github.com/micolous/metrodroid/issues/366#issuecomment-489089666)).
+
+  2. When using NXP TagInfo when set to use _reader mode_: when holding the card to a device, [TagInfo will detect the same card repeatedly](https://github.com/micolous/metrodroid/issues/366#issuecomment-489283883) (about once per second).
+
+[reader-mode]: https://developer.android.com/reference/android/nfc/NfcAdapter.html#enableReaderMode(android.app.Activity,%2520android.nfc.NfcAdapter.ReaderCallback,%2520int,%2520android.os.Bundle)
 
 ## 2.9.40
 
