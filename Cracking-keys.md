@@ -10,6 +10,47 @@ This information is intended to help give some pointers about the actual crackin
 
 Mifare Classic is used by many older public transit smartcard systems.
 
+Following cards use static keys:
+
+* [[Metro Q]]
+* [[Charlie Card]]
+* [[Troika]]
+* [[Podorozhnik]]
+* [[Zolotaya Korona]] (but exact keys differ per deployment)
+* [[Kiev]]
+* [[Otago_Go]]
+* [[Waikato]] (default keys)
+* [[MetroMoney]]
+* [[RicaricaMi]]
+* [[Tarragona]]
+* [[RKF]] (but exact keys differ per deployment)
+* [[Tartu]] (default keys)
+* [[Tolyatti]] cards
+* [[Kazan]] cards
+* [[SunCard]]
+* [[Warsaw Karta Mijeska]]
+* [[Alicante]]
+
+Following cards use partially diversified keys. It means that some keys are diversified but at east some keys
+are static and hence they're offline crackable:
+
+* [[Strelka]]
+* [[OV-chipkaart]]
+* [[ERG]], including [[Manly_Fast_Ferry]] and [[Chc_Metrocard]]
+* [[SmartRider]]
+* [[Komuterlink]]
+* [[Strizh]]
+* [[Siticard]]
+* [[Gautrain]]
+* [[Crimea]] cards
+
+Following cards use fully diversified keys:
+
+* [[Nextfare]] including [[SeqGo]], [[LaxTap]] and [[MspGoto]]
+* [[EasyCard]]
+* [[Bilhete_Unico]]
+* [[Touch_n_Go]]. But key diversification algorithm is known, see extra/tng2json.py file
+
 There is a newer revision of the card, Mifare Plus, which can emulate Mifare Classic cards ~without the~ with less security flaws.  Unfortunately, there's not always an easy way to tell what card you have, so at worst you may be out some money.  On some of the transit card pages, there may be a way to check based on the appearance of the card -- but these are specific to each agency.
 
 In order to continue, you'll need a Linux computer with a libnfc-compatible NFC device.  You'll also need to be familiar with compiling software on Linux, and fetching specific git versions of things.
