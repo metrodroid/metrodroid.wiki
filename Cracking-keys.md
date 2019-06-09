@@ -19,7 +19,7 @@ Following cards use static keys:
 * [[Zolotaya Korona]] (but exact keys differ per deployment)
 * [[Kiev Metro Card]]
 * [[Otago_Go]]
-* [[BUSIT]] and [[Rotorua key|BUSIT]] (default keys)
+* [[BUSIT]] and [[Rotorua Smartride|BUSIT]] (default keys)
 * [[MetroMoney]]
 * [[RicaricaMi]]
 * [[Tarragona]]
