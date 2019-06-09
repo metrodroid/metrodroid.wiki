@@ -13,18 +13,18 @@ Mifare Classic is used by many older public transit smartcard systems.
 Following cards use static keys:
 
 * [[Metro Q]]
-* [[Charlie Card]]
+* [[CharlieCard]]
 * [[Troika]]
 * [[Podorozhnik]]
 * [[Zolotaya Korona]] (but exact keys differ per deployment)
-* [[Kiev]]
+* [[Kiev Metro Card]]
 * [[Otago_Go]]
-* [[Waikato]] (default keys)
+* [[BUSIT]] and [[Rotorua key|BUSIT]] (default keys)
 * [[MetroMoney]]
 * [[RicaricaMi]]
 * [[Tarragona]]
 * [[RKF]] (but exact keys differ per deployment)
-* [[Tartu]] (default keys)
+* [[TartuBus]] (default keys)
 * [[Tolyatti]] cards
 * [[Kazan]] cards
 * [[SunCard]]
@@ -36,7 +36,7 @@ are static and hence they're offline crackable:
 
 * [[Strelka]]
 * [[OV-chipkaart]]
-* [[ERG]], including [[Manly_Fast_Ferry]] and [[Chc_Metrocard]]
+* [[ERG MFC]], including [[Manly Fast Ferry]] and [[Metrocard (Christchurch)]]
 * [[SmartRider]]
 * [[Komuterlink]]
 * [[Strizh]]
@@ -46,9 +46,9 @@ are static and hence they're offline crackable:
 
 Following cards use fully diversified keys:
 
-* [[Nextfare]] including [[SeqGo]], [[LaxTap]] and [[MspGoto]]
+* [[Cubic Nextfare MFC]] including [[Go (SEQ)]], [[Transit Access Card]] and [[MspGoto]]
 * [[EasyCard]]
-* [[Bilhete_Unico]]
+* [[Bilhete Único]]
 * [[Touch_n_Go]]. But key diversification algorithm is known, see extra/tng2json.py file
 
 There is a newer revision of the card, Mifare Plus, which can emulate Mifare Classic cards ~without the~ with less security flaws.  Unfortunately, there's not always an easy way to tell what card you have, so at worst you may be out some money.  On some of the transit card pages, there may be a way to check based on the appearance of the card -- but these are specific to each agency.
