@@ -47,9 +47,7 @@ Sector | Block | Content
 11     | 2     | zero-filled
 12     | 0-2   | unknown, somehow related to bus
 13-15  | 0-2   | filler
-16-24  | 0-2   | zero filled
-25-29  | 0-2   | key unknown
-30-39  | 0-2   | zero filled
+16-39  | 0-2   | zero filled
 
 For card combined with [[Troika]] there are following changes:
 
