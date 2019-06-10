@@ -41,15 +41,19 @@ Ticketing platforms that operate in more than one country, or with more than one
 
     Agencies that use this have a 20 digit serial number printed on the ticket, starting with "0001".  These are typically made of paper/card.
 
-* [[ERG MFC]], used by [[Manly Fast Ferry]], [[Metrocard (Christchurch)]] and others.
+* [[EMV]], a standard used on bank cards (American Express, Mastercard, Visa and others)
+
+* [[ERG MFC]], used by [[Manly Fast Ferry]], [[Metrocard (Christchurch)]] and others (acquired by Vix)
 
   Agencies that use these cards typically have ERG branding on ticket validators. [[Clipper]] has some ERG ticket validators in use, but is a different system.
+
+* [[Gemalto]], used by [[EasyCard (Taipei)]] (acquired by [[Thales]])
 
 * [[NDEF]], an NFC Forum standard for encoding data on various contactless smartcard media.
 
 * [[RKF]], a multi-agency standard used across Scandinavia
 
-* [[EMV]], a standard used on bank cards
+* [[Thales]], used by [[AT HOP]], [[Nol]] and others
 
 ## :australia: Australia
 * [[Go card|Go (SEQ)]] (South-east QLD)
