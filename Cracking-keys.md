@@ -27,7 +27,7 @@ Following cards use static keys:
 * [[TartuBus]] (default keys)
 * [[Tolyatti]] cards
 * [[Kazan]] cards
-* [[SunCard]]
+* [[SunCard]] (defaut keys)
 * [[Warsaw Karta Mijeska]]
 * [[Alicante]]
 * [[Selecta]] (default keys)
