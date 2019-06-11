@@ -30,6 +30,7 @@ Following cards use static keys:
 * [[SunCard]]
 * [[Warsaw Karta Mijeska]]
 * [[Alicante]]
+* [[Selecta]] (default keys)
 
 Following cards use partially diversified keys. It means that some keys are diversified but at east some keys
 are static and hence they're offline crackable:
