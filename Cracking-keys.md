@@ -44,12 +44,12 @@ are static and hence they're offline crackable:
 * [[Siticard]]
 * [[Gautrain]]
 * [[Crimea]] cards
+* [[Bilhete Único]]
 
 Following cards use fully diversified keys:
 
 * [[Cubic Nextfare MFC]] including [[Go (SEQ)]], [[Transit Access Card]] and [[MspGoto]]
 * [[EasyCard]]
-* [[Bilhete Único]]
 * [[Touch_n_Go]]. But key diversification algorithm is known, see extra/tng2json.py file
 
 There is a newer revision of the card, Mifare Plus, which can emulate Mifare Classic cards ~without the~ with less security flaws.  Unfortunately, there's not always an easy way to tell what card you have, so at worst you may be out some money.  On some of the transit card pages, there may be a way to check based on the appearance of the card -- but these are specific to each agency.
