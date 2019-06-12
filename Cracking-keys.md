@@ -31,6 +31,7 @@ Following cards use static keys:
 * [[Warsaw Karta Mijeska]]
 * [[Alicante]]
 * [[Selecta]] (default keys)
+* [[Bonobus (Cadiz)]]
 
 Following cards use partially diversified keys. It means that some keys are diversified but at east some keys
 are static and hence they're offline crackable:
