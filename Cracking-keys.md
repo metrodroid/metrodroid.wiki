@@ -10,6 +10,12 @@ This information is intended to help give some pointers about the actual crackin
 
 Mifare Classic is used by many older public transit smartcard systems.
 
+Following cards use default keys (All-ff, All-zero, MAD or NDEF keys):
+* [[BUSIT]] and [[Rotorua Smartride|BUSIT]]
+* [[TartuBus]]
+* [[SunCard]]
+* [[Selecta]]
+
 Following cards use static keys:
 
 * [[Metro Q]]
@@ -19,18 +25,14 @@ Following cards use static keys:
 * [[Zolotaya Korona]] (but exact keys differ per deployment)
 * [[Kiev Metro Card]]
 * [[Otago_Go]]
-* [[BUSIT]] and [[Rotorua Smartride|BUSIT]] (default keys)
 * [[MetroMoney]]
 * [[RicaricaMi]]
 * [[Tarragona]]
 * [[RKF]] (but exact keys differ per deployment)
-* [[TartuBus]] (default keys)
 * [[Tolyatti]] cards
 * [[Kazan]] cards
-* [[SunCard]] (defaut keys)
 * [[Warsaw Karta Mijeska]]
 * [[Alicante]]
-* [[Selecta]] (default keys)
 * [[Bonobus (Cadiz)]]
 
 Following cards use partially diversified keys. It means that some keys are diversified but at east some keys
