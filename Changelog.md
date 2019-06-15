@@ -6,6 +6,7 @@ Currently in development.
 * [Adds support](https://github.com/micolous/metrodroid/pull/387) for Komuterlink :malaysia:
 * [Adds support](https://github.com/micolous/metrodroid/pull/442) for Pisa Carta Mobile and single-use tickets :it:
 * [Adds support](https://github.com/micolous/metrodroid/pull/447) for Metromoney :georgia:
+* [Adds support](https://github.com/micolous/metrodroid/pull/434) for first-generation [[Oyster]] :gb:
 * [Adds support](https://github.com/micolous/metrodroid/pull/462) for Hafilat :united_arab_emirates:
 * [Reads the serial number of Nol](https://github.com/micolous/metrodroid/pull/460) :united_arab_emirates:
 * [Adds new stations for EZ-Link from Farebot](https://github.com/micolous/metrodroid/pull/385)
