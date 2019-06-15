@@ -8,7 +8,7 @@ There are two generations of Breeze Cards:
 
   Metrodroid presently (and erroneously) detects these as [[Transit Access Pass]] cards (another [[Cubic Nextfare MFC]] system).
 
-* **Silver cards** (20 digit serial number, starting with `0162`): These are MIFARE DESFire card with no freely readable files, and are [[unsupportable|Unsupportable cards]].
+* **Silver cards** (20 digit serial number, starting with `0162`): These are [[Cubic Nextfare on MIFARE DESFire|Cubic Nextfare MFD]] cards with no freely readable files, and are [[unsupportable|Unsupportable cards]].
 
   Because they use an invalid [[DESFire Application ID|DESFire Application IDs]] (`0x010000`), they cannot even be detected correctly!
 
