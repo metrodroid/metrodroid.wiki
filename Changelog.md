@@ -2,10 +2,12 @@
 
 Currently in development.
 
-* [Adds support for EMV (credit / debit) cards](https://github.com/micolous/metrodroid/pull/379)
+* [Adds support for EMV (credit / debit) cards](https://github.com/micolous/metrodroid/pull/379) :earth_africa:
 * [Adds support](https://github.com/micolous/metrodroid/pull/387) for Komuterlink :malaysia:
 * [Adds support](https://github.com/micolous/metrodroid/pull/442) for Pisa Carta Mobile and single-use tickets :it:
 * [Adds support](https://github.com/micolous/metrodroid/pull/447) for Metromoney :georgia:
+* [Adds support](https://github.com/micolous/metrodroid/pull/462) for Hafilat :united_arab_emirates:
+* [Reads the serial number of Nol](https://github.com/micolous/metrodroid/pull/460) :united_arab_emirates:
 * [Adds new stations for EZ-Link from Farebot](https://github.com/micolous/metrodroid/pull/385)
 * [Adds new stations for ORCA from Farebot](https://github.com/micolous/metrodroid/pull/386)
 * [Fixes an issue where PortAuthority cards would be detected as CharlieCard with bogus values](https://github.com/micolous/metrodroid/pull/429). PortAuthority is not supported at this time.
