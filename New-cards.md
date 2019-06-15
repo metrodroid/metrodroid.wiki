@@ -57,39 +57,43 @@ This means that cards in use at one agency can have a completely different forma
 
 Some practical examples of this, and other complexities:
 
-* [[Clipper]] had its operating contract change during operation, and both ERG (old vendor) and Cubic (new vendor) equipment is in active use.
+* **[[Clipper]]** had its operating contract change during operation, and both ERG (old vendor) and [[Cubic]] (new vendor) equipment is in active use.
 
-* [[Oyster]] uses Cubic Nextfare, but has multiple generations of cards in deployment (MIFARE Classic and DESFire).
+* **[[Breeze]]** uses a [[Cubic]] Nextfare system, but changed from the [[MIFARE Classic|Cubic Nextfare MFC]] version to the [[DESFire|Cubic Nextfare MFD]] version in 2017 (which [[allows no data access|unsupportable cards]]).
 
-* [[Opal]] and 2nd-generation [[Oyster]] cards are both built by Cubic on MIFARE DESFire, but [[Oyster]] allows no data access.
+* **[[Opal]]** and 2nd-generation **[[Oyster]]** cards are both built by [[Cubic]] on MIFARE DESFire, but [[Oyster]] allows no data access.  Both are completely different to [[Cubic's other DESFire systems|Cubic Nextfare MFD]].
 
-* [[Metrocard (Christchurch)]] switched to INIT in around 2015, and their readers work with both the older [[ERG MFC]] system and their new DESFire cards which allow no data access.
+* **[[Metrocard (Christchurch)]]** switched to INIT in around 2015, and their readers work with both the older [[ERG MFC]] system and their new DESFire cards which [[allow no data access|unsupportable cards]].
 
-* [[Shenzhen Tong]] has both FeliCa cards that are similar to Hong Kong's [[Octopus]], and a new generation of cards that is similar to what is used in other cities in China.
+* **[[Shenzhen Tong]]** has both FeliCa cards that are similar to Hong Kong's **[[Octopus]]**, and a new generation of cards that is similar to what is used in other cities in China.
 
-* [[Myki]] was developed entirely from scratch, because of [reasons](https://www.audit.vic.gov.au/report/operational-effectiveness-myki-ticketing-system).
+* **[[Myki]]** was developed entirely from scratch, because of [reasons](https://www.audit.vic.gov.au/report/operational-effectiveness-myki-ticketing-system).
 
 Sometimes, you get some (small) wins in other places:
 
-* Los Angeles TAP card was easier to understand because of the work that went into reverse engineering Brisbane's Go Card.  They both are [[Cubic Nextfare MFC]] systems, and findings from Los Angeles (with very detailed logs and dumps provided by a Metrodroid user) helped with Brisbane.
+* **[[Los Angeles' TAP card|Transit Access Pass]]** was easier to understand because of the work that went into reverse engineering Brisbane's Go Card.  They both are [[Cubic Nextfare MFC]] systems, and findings from Los Angeles (with very detailed logs and dumps provided by a Metrodroid user) helped with Brisbane.
 
-* [[Metrocard (Christchurch)]] was easier to understand because of work that went into reverse engineering the [[Manly Fast Ferry]] smartcard.  They are both [[ERG MFC]] systems.
+* **[[Metrocard (Christchurch)]]** was easier to understand because of work that went into reverse engineering the **[[Manly Fast Ferry]]** smartcard.  They are both [[ERG MFC]] systems.
 
-* [[Metrocard (Adelaide)]] uses a variant of the [[Calypso]] format, despite there being no apparent mandate for it.
+* **[[Metrocard (Adelaide)]]** uses a variant of the [[Calypso]] format, despite there being no apparent mandate for it.
 
 Sometimes it's a mixed bag:
 
-* [[Snapper]] "plus" cards implement a modified version of the South Korean [[T-Money]] application. This made it easier to read (after fixing some bugs), but the modifications require custom code.
+* The **United Kingdom** has a [[national interoperability standard for railcards|ITSO]] which is **not** used by [[the largest operator|Oyster]], and supports multiple card media (making implementation complex).
+
+* **[[South Korea]]** has a national transit card system (One Card All Pass), which is implemented by **[[T-Money]]** and others.  However, the documentation is only available in Korean, and is spread between (paid) standards documents, federal legislation, and Bank of Korea publications.
+
+* **[[Snapper]]** "plus" cards implement a modified version of the South Korean **[[T-Money]]** application. This made it easier to read (after fixing some bugs), but the modifications require custom code.
 
 ### What about standards?
 
-There are a few different standards for interoperability (eg: Calypso, CEPAS, IC, ITSO, KS6923), but these are an exception.  Only a small number of governments actually have these requirements.
+There are a few different standards for interoperability (eg: Calypso, CEPAS, IC, Intercode, ITSO, KSX6923), but these are an exception.  Only a small number of governments actually have these requirements.
 
 ### What other information is required to support a card?
 
 Once the data is accessible, it must then be understood so that it can be made human-readable.
 
-This is a extremely time consuming process, sometimes taking weeks of full-time work to complete, depending on the complexity of the data stored on the card.
+This is an extremely time consuming process, sometimes taking weeks of full-time work to complete, depending on the complexity of the data stored on the card.
 
 In order to support a new card, one would need:
 
@@ -101,13 +105,13 @@ In order to support a new card, one would need:
 
 * To actually visit the city where the cards are used, in order to observe different states that the card is in, and different assertions (this often involves visiting different stations, or sitting on a train and making backups of the card).
 
-In some rare circumstances, the public transit agency will document the card format.  This makes it significantly easier to support.  As an example of this, [HSL in Finland published documentation about their card format](http://dev.hsl.fi/#travel-card).  However, one would still need example data to test the code against with known values.
+In some rare circumstances, the public transit agency will document the card format in English.  This makes it significantly easier to support.  As an example of this, [HSL in Finland published documentation about their card format](http://dev.hsl.fi/#travel-card).  However, one would still need example data to test the code against with known values.
 
 ## A cry for help
 
 If you are interested in reverse engineering cards, and want to write new providers, patches are happily accepted.  There are [[some useful tools to help in the "extra" folder|Reverse engineering]] in this source repository which will allow you to find the data's structure.
 
-If you understand the format to the point you can either write some documentation and/or demo code that reads dumps from the cards, I'm happy to help get the code into Java (and within Metrodroid's frameworks.  This normally needs a large amount of data for each format to validate edge cases: tens of card dumps from many cards for simple balance reading, hundreds of card dumps from many cards for more complex trip reading.
+If you understand the format to the point you can either write some documentation and/or demo code that reads dumps from the cards, I'm happy to help get the code into Kotlin (and within Metrodroid's frameworks).  This normally needs a large amount of data for each format to validate edge cases: tens of card dumps from many cards for simple balance reading, hundreds of card dumps from many cards for more complex trip reading.
 
 ## Ultimatums will be met with apathy
 
