@@ -64,7 +64,7 @@ It is not known how ambiguous times are handled (eg: 02:01 on the day DST ends).
 ### Modes of transport
 ID  | Description
 ---:|------------
-0   | Rail
+0   | Rail (including Metro)
 1   | Ferry or Light Rail
 2   | Bus
 3-7 | (reserved)
