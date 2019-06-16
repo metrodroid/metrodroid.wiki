@@ -14,14 +14,14 @@ Until we have a reliable way to crack MiFare Plus operating in SL3 mode or agenc
 Until we have a reliable way to crack DESFire or agency agrees to allow reading, following cards can't be read:
 
 * BEM Card (Thailand)
-* [[Breeze]] (Atlanta, GA, USA) (1)
+* [[Breeze]] (Atlanta, GA, USA) (Nextfare MFD)
 * [[Christchurch Metrocard|Metrocard (Christchurch)]] second-generation (DESFire) cards
 * [[London Oyster|Oyster]] second-generation (DESFire) cards
 * Prague OpenCard/Litacka
 * Madrid Red Card
 * NY/NJ PATH SmartLink
 * Thailand Rabbitcard
-* Compass multi-trip, Vancouver
+* Compass multi-trip, Vancouver (Nextfare MFD)
 
 While there are known DESFire attacks, the needed hardware is in hundreds to thousands of dollars.
 
