@@ -13,9 +13,11 @@ Currently in development.
 * [Adds new stations for ORCA from Farebot](https://github.com/micolous/metrodroid/pull/386)
 * [Fixes an issue where PortAuthority cards would be detected as CharlieCard with bogus values](https://github.com/micolous/metrodroid/pull/429). PortAuthority is not supported at this time.
 * [Fixes issues with some Mobib cards](https://github.com/micolous/metrodroid/pull/446)
-* [Adds support for importing MFC dumps](https://github.com/micolous/metrodroid/pull/388)
+* [Adds support for importing binary MFC dump files](https://github.com/micolous/metrodroid/pull/388)
 * [Adds support for some DESFire cards with locked directory lists](https://github.com/micolous/metrodroid/pull/438)
 * Several readers now use a new "raw fields" option (available in developer settings)
+* Work-around [incorrect reporting of MIFARE Classic support on Google Pixel 3 and 3a](https://issuetracker.google.com/issues/135168804). They all support MIFARE Classic!
+* Adds artwork for many supported cards.
 * Many refactorings and cleanups
 
 **Known issues:**
