@@ -8,6 +8,7 @@ Until we have a reliable way to crack MiFare Plus operating in SL3 mode or agenc
 * Minsk metro card
 * Washington, DC [[SmarTrip]] cards issued in 2012 or later
 * Wellington [[Snapper "classic" cards|Snapper]]
+* Reloadable BakuCard/Bakikart (single-ride cards are MFU and readable)
 
 ## Fully-locked Mifare DESFire
 
