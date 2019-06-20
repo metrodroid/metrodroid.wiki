@@ -36,13 +36,13 @@ Currently in development.
 
   It _might_ be possible to work around this issue in Metrodroid by implementing _reader mode_, [which gives more direct control of the NFC controller][reader-mode] (preventing Android from triggering these bugs in the card).  However, this requires significant changes to Metrodroid to implement.
 
-* The [[Oyster]] card reader shows transaction event date and time, but does not show what they are or how much they cost.  This reader is still under active development.
+* The **[[Oyster]]** card reader shows transaction event date and time, but does not show what they are or how much they cost.  This reader is still under active development.
 
   Second-generation cards (issued after 2009-12, which have a "D" in the printed lower-left corner of the card) are [[fully locked DESFire cards with no readable sectors|unsupportable cards]].
 
   This also does not work with [[ITSO]]-compatible travelcards, even if you have loaded a TfL season ticket on the card.
 
-* The [[EMV]] card reader does not read transactions from all bank cards -- this is a limitation of the card itself.
+* The **[[EMV]]** card reader does not read transactions from all bank cards -- this is a limitation of the card itself.
 
   Merchant identification is generally _not_ available.
 
