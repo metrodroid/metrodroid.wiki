@@ -22,15 +22,19 @@ Currently in development.
 
 **Known issues:**
 
-* [Some Singapore (CEPAS) cards are not detected by Android](https://github.com/micolous/metrodroid/issues/366). This is caused by a combination of bugs in the card firmware and Android. This appears to _primarily_ impact NETS FlashPay cards, but some EZ-Link cards are _also_ impacted.
-
-  It _might_ be possible to work around this issue in Metrodroid by implementing _reader mode_, but this requires significant changes to Metrodroid to implement.  _Reader mode_ [gives more direct control of the NFC controller][reader-mode], preventing Android from attempting to scan for NDEF tags (before it hands over control to an application).
+* [Some Singapore (CEPAS) cards are not detected by Android](https://github.com/micolous/metrodroid/issues/366). This is caused by a combination of bugs in the card firmware and Android. This appears to _primarily_ impact NETS FlashPay cards, but some EZ-Link cards (eg: Singapore Tourist Pass) are _also_ impacted.
 
   Cards with this bug have two detectable symptoms:
 
   1. When using Metrodroid: holding the card to a device does not read at all, and there is no audible indication that a card was detected.  However, there is communication between the card and the device (which [can be detected with an ISO 14443B sniffer](https://github.com/micolous/metrodroid/issues/366#issuecomment-489089666)).
 
-  2. When using NXP TagInfo when set to use _reader mode_: when holding the card to a device, [TagInfo will detect the same card repeatedly](https://github.com/micolous/metrodroid/issues/366#issuecomment-489283883) (about once per second).
+     The same symptom can be seen in NXP TagInfo with _reader mode off_.
+
+  2. When using NXP TagInfo with _reader mode on_: when holding the card to a device, [TagInfo will detect the same card repeatedly](https://github.com/micolous/metrodroid/issues/366#issuecomment-489283883) (about once per second).
+
+  In some devices (eg: Pixel 3a), the issue **can crash the NFC stack on the phone**.  Fixing it requires either turning NFC off and then on again, or using another app in _reader mode_.
+
+  It _might_ be possible to work around this issue in Metrodroid by implementing _reader mode_, but this requires significant changes to Metrodroid to implement.  _Reader mode_ [gives more direct control of the NFC controller][reader-mode], preventing Android from attempting to scan for NDEF tags (before it hands over control to an application).  This may work better with CEPAS cards, which don't implement ISO 7816 application selection properly.
 
 [reader-mode]: https://developer.android.com/reference/android/nfc/NfcAdapter.html#enableReaderMode(android.app.Activity,%2520android.nfc.NfcAdapter.ReaderCallback,%2520int,%2520android.os.Bundle)
 
