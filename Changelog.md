@@ -18,11 +18,11 @@ Currently in development.
 * Several readers now use a new "raw fields" option (available in developer settings)
 * Work-around [incorrect reporting of MIFARE Classic support on Google Pixel 3 and 3a](https://issuetracker.google.com/issues/135168804). They all support MIFARE Classic!
 * Adds artwork for many supported cards.
-* Many refactorings and cleanups
+* Many refactorings and cleanups.
 
 **Known issues:**
 
-* [Some Singapore (CEPAS) cards are not detected by Android](https://github.com/micolous/metrodroid/issues/366). This is caused by a combination of bugs in the card firmware and Android. This appears to _primarily_ impact NETS FlashPay cards, but some EZ-Link cards (eg: Singapore Tourist Pass) are _also_ impacted.
+* [Some **Singapore (CEPAS)** cards are not detected by Android](https://github.com/micolous/metrodroid/issues/366). This is caused by a combination of bugs in the card firmware and Android. This appears to _primarily_ impact NETS FlashPay cards, but some EZ-Link cards (eg: Singapore Tourist Pass) are _also_ impacted.
 
   Cards with this bug have two detectable symptoms:
 
@@ -32,9 +32,19 @@ Currently in development.
 
   2. When using NXP TagInfo with _reader mode on_: when holding the card to a device, [TagInfo will detect the same card repeatedly](https://github.com/micolous/metrodroid/issues/366#issuecomment-489283883) (about once per second).
 
-  In some devices (eg: Pixel 3a), the issue **can crash the NFC stack on the phone**.  Fixing it requires either turning NFC off and then on again, or using another app in _reader mode_.
+  In some devices (eg: Google Pixel 3a), trying to read one of these cards **can crash the NFC stack on the phone**.  Fixing it requires either turning NFC off and then on again, using another app (which implements _reader mode_), or rebooting the device.
 
-  It _might_ be possible to work around this issue in Metrodroid by implementing _reader mode_, but this requires significant changes to Metrodroid to implement.  _Reader mode_ [gives more direct control of the NFC controller][reader-mode], preventing Android from attempting to scan for NDEF tags (before it hands over control to an application).  This may work better with CEPAS cards, which don't implement ISO 7816 application selection properly.
+  It _might_ be possible to work around this issue in Metrodroid by implementing _reader mode_, [which gives more direct control of the NFC controller][reader-mode] (preventing Android from triggering these bugs in the card).  However, this requires significant changes to Metrodroid to implement.
+
+* The [[Oyster]] card reader shows transaction event date and time, but does not show what they are or how much they cost.  This reader is still under active development.
+
+  Second-generation cards (issued after 2009-12, which have a "D" in the printed lower-left corner of the card) are [[fully locked DESFire cards with no readable sectors|unsupportable cards]].
+
+  This also does not work with [[ITSO]]-compatible travelcards, even if you have loaded a TfL season ticket on the card.
+
+* The [[EMV]] card reader does not read transactions from all bank cards -- this is a limitation of the card itself.
+
+  Merchant identification is generally _not_ available.
 
 [reader-mode]: https://developer.android.com/reference/android/nfc/NfcAdapter.html#enableReaderMode(android.app.Activity,%2520android.nfc.NfcAdapter.ReaderCallback,%2520int,%2520android.os.Bundle)
 
