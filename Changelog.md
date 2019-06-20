@@ -1,6 +1,10 @@
+## 2.9.42
+
+In development
+
 ## 2.9.41
 
-Currently in development.
+**Beta rollout in Google Play Store (2019-06-20)**
 
 * [Adds support for EMV (credit / debit) cards](https://github.com/micolous/metrodroid/pull/379) :earth_africa:
 * [Adds support](https://github.com/micolous/metrodroid/pull/387) for Komuterlink :malaysia:
