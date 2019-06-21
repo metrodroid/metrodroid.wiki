@@ -55,6 +55,10 @@ Ticketing platforms that operate in more than one country, or with more than one
 
 * [[Thales]], used by [[AT HOP]], [[Nol]] and others
 
+* [[Umarsh]] used in multiple cities in Russia
+
+* [[Zolotaya Korona]] used in multiple cities in Russia
+
 ## :australia: Australia
 * [[Go card|Go (SEQ)]] (South-east QLD)
 * [[Greencard]] (TAS)
@@ -141,10 +145,10 @@ Ticketing platforms that operate in more than one country, or with more than one
 * [[Lisboa Viva]]
 
 ## :ru: Russia
-* [[Ekarta]] (Ekaterinburg)
 * [[Podorozhnik]] (Saint Petersburg)
 * [[Strelka]] (Moscow)
 * [[Troika]] (Moscow)
+* [[Umarsh]], including Ekarta (Ekaterinburg), Siticard (Nizhniy Novgorod) and many other cities
 * [[Zolotaya Korona]] (Multiple cities)
 
 ## :singapore: Singapore
