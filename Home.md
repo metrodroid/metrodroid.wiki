@@ -148,6 +148,10 @@ Ticketing platforms that operate in more than one country, or with more than one
 * [[Podorozhnik]] (Saint Petersburg)
 * [[Strelka]] (Moscow)
 * [[Troika]] (Moscow)
+* [[Kazan]]
+* [[Tolyatti]]
+* [[Tyumen]]
+* [[Vologda]]
 * [[Umarsh]], including Ekarta (Ekaterinburg), Siticard (Nizhniy Novgorod) and many other cities
 * [[Zolotaya Korona]] (Multiple cities)
 
