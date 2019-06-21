@@ -100,6 +100,10 @@ Ticketing platforms that operate in more than one country, or with more than one
 
 ## :finland: Finland
 * [[HSL]] (Helsinki)
+* [[Tempereen matkakortti]]
+* [[Waltti]]
+* [[Turku]]
+* [[Matkahuolto]]
 
 ## :fr: France
 
