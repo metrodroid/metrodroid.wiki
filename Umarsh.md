@@ -4,6 +4,7 @@ Website: umarsh.com
 
 ## Deployments
 
+They have a range of deployments in Russia and nearby regions
 Confirmed:
 
 * Ekarta (Yekaterinburg)
@@ -34,7 +35,7 @@ Likely:
 * Novosibirsk (Новосибирск)
 * Orlovskaya oblast' (Орловская область)
 * Tobolsk (Тобольск)
-* Оmsk (Омск)
+* Omsk (Омск)
 * Barnaul (Барнаул)
 * Ryazan (Рязань)
 * Volgograd (Волгоград)
@@ -43,8 +44,8 @@ Likely:
 * Perm (Пермь)
 * Saransk (Саранск)
 * Volzhsk (Волжск)
-* Samarkand (Самарканд)
-* TezCard (Fergana/Фергана)
+* Samarkand (Самарканд), Uzbekistan
+* TezCard (Fergana/Фергана), Uzbekistan
 
 Possible in deployment:
 * Tolyatti (Тольятти)
