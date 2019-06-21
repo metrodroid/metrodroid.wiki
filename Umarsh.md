@@ -55,4 +55,45 @@ Former:
 
 ## Keys and sectors
 
+Each card has 3 kinds of sectors:
+
+* Header/Sector 0. It's zero-filled. Key A is static per deployment. Key B is diversified
+* Encrypted sector. All sectors which are not ticket sectors. High-entropy blob or zero-filled. Encrypted data or just random. Keys A and B are both static per deployment.
+* Ticket sector. Sector 8 and sometimes also sector 7. Key A is static per deployment. Key B is diversified. Key B is required to read this sector
+
 ## Ticket layout
+
+Block 0 is a value block with value 0x7fffffff or 0x7ffffffe and address 7f. It's a one-way counter, decrement only, purpose not entirely clear
+
+Block 1:
+
+Everything is big-endian
+
+| Start bit | End bit | Length in bits | Purpose
+|-----------|---------|----------------|---------------
+| 0         | 23      | 24             | Deployment ID
+| 24        | 39      | 16             | ??
+| 40        | 55      | 16             | Total trips
+| 56        | 63      | 8              | Refill counter
+| 64        | 66      | 3              | High 3 bits of region number
+| 67        | 95      | 29             | Serial number
+| 96        | 99      | 4              | ??
+| 100       | 103     | 4              | Low 4 bits of region number
+| 104       | 127     | 24             | Tariff number
+
+Block 2
+
+Everything is big-endian
+
+| Start bit | End bit | Length in bits | Purpose
+|-----------|---------|----------------|---------------
+| 0         | 15      | 16             | Expiry date
+| 16        | 23      | 8              | ??
+| 24        | 47      | 24             | Machine ID
+| 48        | 63      | 16             | Last refill date
+| 64        | 64      | 1              | ??
+| 65        | 79      | 15             | Balance, in trips or rubles
+| 80        | 87      | 8              | ??
+| 88        | 127     | 24             | Hash
+
+Date is a packed date with 7 bits for year (based on 2000), 4 for month and 5 for day
