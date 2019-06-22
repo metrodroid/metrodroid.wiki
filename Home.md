@@ -55,7 +55,7 @@ Ticketing platforms that operate in more than one country, or with more than one
 
 * [[Thales]], used by [[AT HOP]], [[Nol]] and others
 
-* [[Umarsh]] used in multiple cities in Russia
+* [[Umarsh]] used in multiple cities in Russia and nearby regions
 
 * [[Zolotaya Korona]] used in multiple cities in Russia
 
