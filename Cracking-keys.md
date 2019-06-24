@@ -44,7 +44,7 @@ are static and hence they're offline crackable:
 * [[SmartRider]]
 * [[Komuterlink]]
 * [[Gautrain]]
-* [[Umarsh]] cards
+* [[Umarsh]] cards (but static keys are different per deployment)
 * [[Bilhete Único]]
 
 Following cards use fully diversified keys:
