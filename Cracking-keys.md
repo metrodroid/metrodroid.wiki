@@ -43,10 +43,8 @@ are static and hence they're offline crackable:
 * [[ERG MFC]], including [[Manly Fast Ferry]] and [[Metrocard (Christchurch)]]
 * [[SmartRider]]
 * [[Komuterlink]]
-* [[Strizh]]
-* [[Siticard]]
 * [[Gautrain]]
-* [[Crimea]] cards
+* [[Umarsh]] cards
 * [[Bilhete Único]]
 
 Following cards use fully diversified keys:
