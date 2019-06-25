@@ -8,7 +8,7 @@
 
 * Removes broken "copy all" / "share all" buttons from Card List screen. You can still copy and share single cards, and save either a single or all cards.
 
-[See 2.9.41 notes below for complete changes since 2.9.40](#2941).
+[See 2.9.41 notes below for complete changes since 2.9.40 and release notes](#2941).
 
 ## 2.9.41
 
