@@ -21,6 +21,7 @@ In development
 * [Adds support for some DESFire cards with locked directory lists](https://github.com/micolous/metrodroid/pull/438)
 * Several readers now use a new "raw fields" option (available in developer settings)
 * Work-around [incorrect reporting of MIFARE Classic support on Google Pixel 3 and 3a](https://issuetracker.google.com/issues/135168804). They all support MIFARE Classic!
+* Fixed: On Android 4.3 and later, [now opens "NFC settings" instead of "wireless settings" when NFC is turned off](https://github.com/micolous/metrodroid/commit/306e56be2a87d0ef20bb223b23a71b8a43c1c410).
 * Adds artwork for many supported cards.
 * Many refactorings and cleanups.
 
