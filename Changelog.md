@@ -1,10 +1,10 @@
 ## 2.9.43
 
-In development
+**In development**
 
 ## 2.9.42
 
-Minor release to fix issue in 2.9.41:
+**In development.** Minor release to fix issue in 2.9.41:
 
 * Removes broken "copy all" / "share all" buttons from Card List screen. You can still copy and share single cards, and save either a single or all cards.
 
