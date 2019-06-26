@@ -6,7 +6,7 @@
 
 **Beta rollout in Google Play Store (2019-06-26).**
 
-Minor release to fix issues in v2.9.41:
+Minor release to fix issue in v2.9.41:
 
 * Removes broken "copy all" / "share all" buttons from Card List screen. You can still copy and share single cards, and save either a single or all cards.
 
