@@ -4,7 +4,9 @@
 
 ## 2.9.42
 
-**In development.** Minor release to fix:
+**Beta rollout in Google Play Store (2019-06-26).**
+
+Minor release to fix issues in v2.9.41:
 
 * Removes broken "copy all" / "share all" buttons from Card List screen. You can still copy and share single cards, and save either a single or all cards.
 
@@ -12,7 +14,7 @@
 
 ## 2.9.41
 
-**Beta rollout in Google Play Store (2019-06-20)**
+**Replaced by 2.9.42.**
 
 * [Adds support for EMV (credit / debit) cards](https://github.com/micolous/metrodroid/pull/379) :earth_africa:
 * [Adds support](https://github.com/micolous/metrodroid/pull/387) for Komuterlink :malaysia:
