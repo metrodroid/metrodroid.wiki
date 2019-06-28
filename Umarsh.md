@@ -48,7 +48,7 @@ Likely:
 * Samarkand (Самарканд), Uzbekistan
 * TezCard (Fergana/Фергана), Uzbekistan
 
-Possible in deployment:
+Possible in progress deployments:
 * Tolyatti (Тольятти)
 
 Former:
@@ -73,7 +73,9 @@ Everything is big-endian
 
 | Start bit | End bit | Length in bits | Purpose
 |-----------|---------|----------------|---------------
-| 0         | 23      | 24             | Deployment ID
+| 0         | 7       | 8 | ?? |
+| 8         | 23      | 16             
+ | Card expiry date
 | 24        | 39      | 16             | ??
 | 40        | 55      | 16             | Total trips
 | 56        | 63      | 8              | Refill counter
