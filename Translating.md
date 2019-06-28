@@ -6,33 +6,34 @@ Thanks for your interest in translating Metrodroid!
 
 The source files contain many contextual comments.  If you have any questions, please open an issue on GitHub, and we can help to figure this out.
 
-**Do not submit machine translations.**  Most services expressly prohibit use in this way, and this generally results in a poor quality translation.
+There are two key rules for translating:
 
-**Do not update the source text through Weblate.**  Please submit a pull request through GitHub instead.
+1. **Do not submit machine translations.**  Most machine translation services expressly prohibit use in this way, and this generally results in a poor quality translation.
+
+2. **Do not update the source text through Weblate.**  Please submit a pull request through GitHub instead.
 
 The translations are divided into two components (sections):
 
 * [Market][] ([market.xml][]): These are what is submitted to the Google Play Store.
+
 * [Strings][] ([strings.xml][]): These are strings that Metrodroid itself uses.
 
-These are explained in detail below:
+These are explained in detail below.  There is also [some guidance for developers](#for-developers).
 
 ## Market (Google Play Store)
 
 **Source file:** [market.xml][] (this contains lots of comments!)
 
-This will get updates of what the _next_ version has, before it is actually released.  The intent is that translation will be done sometime _before_ the next release is actually cut, and then when the release cut (and pushed), the translated strings are ready to go!
+This will get updates of what the _next_ version has, before it is actually released.  The intent is that translation will be done sometime _before_ the next release is actually cut, and then when the release cut (and pushed to production), the translated strings are ready to go!
 
 The [market.xml][] file contains lots of comments describing different limitations of the Play Store, and how I'd like translators to approach these strings.
 
-The most important strings here are:
+To submit a translation to the Google Play store, these strings _must_ be translated at minimum:
 
-1. `market_title`
+1. `market_title` (see also [Metrodroid's name](#metrodroids-name))
 2. `market_short_desc`
 3. `market_long_desc` (this changes whenever there is a new card)
 4. `market_changelog_generic`
-
-These are the minimum of what I need to add a language on the Play Store.
 
 There are other `market_changelog_${number}` strings here -- only translate whatever the **highest** number is.  Don't bother translating the others, as I normally don't update _old_ releases.
 
@@ -42,7 +43,51 @@ There are other `market_changelog_${number}` strings here -- only translate what
 
 This contains the translations for Metrodroid itself, and there are a _lot_ of strings.
 
-I'd strongly recommend before starting that you use Metrodroid, as it will give you some idea about the context of these strings and which ones someone is likely to see.
+Please use Metrodroid and scan some of your transit cards with it, as it will give you some idea of context, and which strings someone is likely to see.
+
+Special topics:
+
+* [Metrodroid's name](#metrodroids-name)
+* [Company and brand names](#company-and-brand-names)
+* [Agency or card-specific strings](#agency-or-card-specific-strings)
+
+### Metrodroid's name
+
+The string `app_name`, and several market strings contains the application name.  This needs to be used consistently across the app.
+
+This name _must not_ be translated, but _may_ be [transliterated][] if the Latin alphabet is not widely used for app names in the language:
+
+Language or script | Name
+------------------ | ----------------
+English            | Metrodroid
+Latin script       | Metrodroid
+Russian            | Метродроид
+Cyrillic script    | (transliterate per national convention)
+Japanese           | Metrodroid (do not transliterate)
+Chinese            | (transliterate)
+Korean             | Metrodroid (do not transliterate)
+
+### Company and brand names
+
+Company and brand names have a comment like:
+
+> Translators: This is a company name.
+
+There may be an extra comment with the company name in the native (non-English) language, or a link to their website or Wikipedia page.
+
+1. _Follow the company's style for your language._
+
+   If the company does not have _any_ official materials released in your language, then skip to the next rule.
+
+   If the company translates their name in materials released in your language (eg: their website, promotional materials), translate it.  Otherwise, don't.
+
+2. _For company names with an English name, use their English name._
+
+   Generally, we'll enter their native name in advance (outside of Weblate).
+
+   If a company name does not have a translation or transliteration in your language, don't invent one.
+
+If the string is the same in both your language and English, just don't enter a translation.
 
 ### Agency or card-specific strings
 
@@ -120,7 +165,9 @@ To reduce the risk of this issue:
 
 * at least both `en_rUK` and `en_rUS` need to be entered for every string that differs
 
-## Compatibility locales
+## For developers
+
+### Compatibility locales
 
 Metrodroid includes symlinks to improve compatibility with different versions of Android:
 
@@ -130,7 +177,7 @@ Metrodroid includes symlinks to improve compatibility with different versions of
 
 This means that these language codes will be identical.
 
-## Activating new locales
+### Activating new locales
 
 To activate a new locale, it needs to be added to `build.gradle`.
 
@@ -145,3 +192,4 @@ To activate a new locale, it needs to be added to `build.gradle`.
 [a7rr]: https://developer.android.com/guide/topics/resources/multilingual-support.html#postN
 [ame]: https://en.wikipedia.org/wiki/Comparison_of_American_and_British_English
 [green-window]: https://en.wikipedia.org/wiki/MARS_(ticket_reservation_system)
+[transliterated]: https://en.wikipedia.org/wiki/Transliteration
