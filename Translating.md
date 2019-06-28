@@ -71,23 +71,46 @@ Korean             | Metrodroid (do not transliterate)
 
 Company and brand names have a comment like:
 
-> Translators: This is a company name.
+* Translators: This is a company name.
+* Translators: This is a ticketing system in ...
 
 There may be an extra comment with the company name in the native (non-English) language, or a link to their website or Wikipedia page.
 
-1. _Follow the company's style for your language._
+Generally speaking:
+
+1. _Check for any specific translator note for the company._
+
+   This may have reference or context that is helpful.
+
+2. _Follow the company's style for your language._
 
    If the company does not have _any_ official materials released in your language, then skip to the next rule.
 
-   If the company translates their name in materials released in your language (eg: their website, promotional materials), translate it.  Otherwise, don't.
+   If the company translates or transliterates their name in materials released in your language (eg: their website, promotional materials), use that.  Otherwise, don't.
 
-2. _For company names with an English name, use their English name._
+   Do not use this if the materials are the product of machine translation.
 
-   Generally, we'll enter their native name in advance (outside of Weblate).
+   _Example:_ [[Opal]] uses `澳宝卡 (Opal Card)` in their Simplified Chinese media (ie: both English and a transliteration).
+
+3. _For company names with an official English name, use their English name._
+
+   Generally, we'll enter their native name(s) in advance (outside of Weblate).
 
    If a company name does not have a translation or transliteration in your language, don't invent one.
 
-If the string is the same in both your language and English, just don't enter a translation.
+   _Example:_ The Chinese company `复旦微电子集团` is named `Fudan Microelectronics` in English. In German, this should be `Fudan Microelectronics`, not `Fudan Mikroelektronik` (which only appears in machine translations).
+
+4. _For company names with no official English name, but has an official name written in a Latin script, keep it when using a Latin script._
+
+   _Example:_ The Italian company `Azienda Trasporti Milanesi` does not have an English name, and should not be literally translated (`Milan Transport Company`).
+
+5. _For company names with no name in your script, just keep the original company name._
+
+Goals and rationale for name choices:
+
+* Consistency with existing use by the company
+* Creating new names, translations or transliterations can lead to confusion -- this may be just nonsense for another reader
+* Most company names have a version of their name in English or another language that uses a Latin script
 
 ### Agency or card-specific strings
 
