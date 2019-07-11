@@ -6,7 +6,7 @@
 
 **Beta rollout in Google Play Store (2019-06-26).**
 
-**10% Production rollout in Google Play Store (2019-07-07).**
+**100% Production rollout in Google Play Store (2019-07-11).**
 
 Minor release to fix issue in v2.9.41:
 
