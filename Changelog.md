@@ -15,6 +15,8 @@
 * [Now shows both MIFARE Classic keys in raw view when available](https://github.com/micolous/metrodroid/pull/465)
 * [Fixes reading MIFARE Classic dumps inside a ZIP file](https://github.com/micolous/metrodroid/pull/508)
 * [Fixes the "share all" function from the card list screen](https://github.com/micolous/metrodroid/pull/503)
+* [Fix a crash on incomplete MIFARE Classic read](https://github.com/micolous/metrodroid/pull/530)
+* [Workaround a bug in Android 9 where selecting "NFC settings" goes to the wrong screen](https://github.com/micolous/metrodroid/pull/523)
 * Adds some new card artwork
 * Many under-the-hood cleanups and bug fixes
 
