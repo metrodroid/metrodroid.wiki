@@ -22,7 +22,7 @@
 
 ### Known issues
 
-* [Some **CEPAS (Singapore)** cards cannot be read due to a bug in some cards' firmware](#singapore-cepas)
+* [Some **CEPAS (Singapore)** cards cannot be read due to a bug in their firmware](#singapore-cepas)
 * [**Oyster** support is still limited](#oyster)
 
 ## 2.9.42
