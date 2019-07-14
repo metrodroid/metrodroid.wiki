@@ -8,7 +8,7 @@
 * [Adds support](https://github.com/micolous/metrodroid/pull/483) for Umarsh cards (Crimea Trolleybus and many cities in Russia)
 * [Adds support](https://github.com/micolous/metrodroid/pull/499) for Warszawska Karta Miejska :poland:
 * [Adds monthly and yearly subscription codes for RicaricaMi](https://github.com/micolous/metrodroid/pull/482) :it:
-* [Adds support for travel passes on Touch n' Go](https://github.com/micolous/metrodroid/pull/506) :malaysia:
+* [Adds support for travel passes on Touch n' Go](https://github.com/micolous/metrodroid/pull/506) and treats road tolls natively :malaysia:
 * [Adds Samara garden-dacha cards and Orenburg cards for Zolotaya Korona](https://github.com/micolous/metrodroid/pull/484) :ru:
 * [Adds support for Troika's Druzhinnik cards](https://github.com/micolous/metrodroid/pull/509) :ru:
 * [Various Intercode (France) improvements](https://github.com/micolous/metrodroid/pull/485) :fr:
