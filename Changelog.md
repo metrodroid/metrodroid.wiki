@@ -2,6 +2,22 @@
 
 **In development**
 
+* [Adds support](https://github.com/micolous/metrodroid/pull/487) for Amiibo :jp:
+* [Adds support](https://github.com/micolous/metrodroid/pull/473) for Kazan transport card :ru:
+* [Adds support](https://github.com/micolous/metrodroid/pull/514) for Santiago de Chile bip! :chile:
+* [Adds support](https://github.com/micolous/metrodroid/pull/483) for Umarsh cards (Crimea Trolleybus and many cities in Russia)
+* [Adds support](https://github.com/micolous/metrodroid/pull/499) for Warszawska Karta Miejska :poland:
+* [Adds monthly and yearly subscription codes for RicaricaMi](https://github.com/micolous/metrodroid/pull/482) :it:
+* [Adds support for travel passes on Touch n' Go](https://github.com/micolous/metrodroid/pull/506) :malaysia:
+* [Adds Samara garden-dacha cards and Orenburg cards for Zolotaya Korona](https://github.com/micolous/metrodroid/pull/484) :ru:
+* [Adds support for Troika's Druzhinnik cards](https://github.com/micolous/metrodroid/pull/509) :ru:
+* [Various Intercode (France) improvements](https://github.com/micolous/metrodroid/pull/485) :fr:
+* [Now shows both MIFARE Classic keys in raw view when available](https://github.com/micolous/metrodroid/pull/465)
+* [Fixes reading MIFARE Classic dumps inside a ZIP file](https://github.com/micolous/metrodroid/pull/508)
+* [Fixes the "share all" function from the card list screen](https://github.com/micolous/metrodroid/pull/503)
+* Adds some new card artwork
+* Many under-the-hood cleanups and bug fixes
+
 ## 2.9.42
 
 **Beta rollout in Google Play Store (2019-06-26).**
