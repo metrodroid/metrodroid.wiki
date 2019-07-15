@@ -22,11 +22,16 @@ Metrodroid and many other projects refer to all of these as "Suica", but there a
 
 ## Planned IC related work in Metrodroid
 
-* Remove unused functionality in nfc-felica-lib (in progress).
-* Merge nfc-felica-lib into Metrodroid's core.
-* Document nfc-felica-lib in English.
-* Document IC details in English.
+* Document IC details in English
 * [[Updating Suica database]]
+
+**Past, finished work**
+
+* Remove unused functionality in nfc-felica-lib
+* Merge nfc-felica-lib into Metrodroid's core
+* Document nfc-felica-lib in English (partially done, but stopped)
+* Rewrite nfc-felica-lib with protocol model similar to other cards (`FelicaProtocol`)
+* Document new `FelicaProtocol`
 
 ## Resources
 
