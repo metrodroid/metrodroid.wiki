@@ -11,6 +11,7 @@
 * [Adds support for travel passes on Touch n' Go](https://github.com/micolous/metrodroid/pull/506) and treats road tolls natively :malaysia:
 * [Adds Samara garden-dacha cards and Orenburg cards for Zolotaya Korona](https://github.com/micolous/metrodroid/pull/484) :ru:
 * [Adds support for Troika's Druzhinnik cards](https://github.com/micolous/metrodroid/pull/509) :ru:
+* [Fixes incorrect times on Kartu Multi Trip](https://github.com/micolous/metrodroid/pull/522) :indonesia:
 * [Various Intercode (France) improvements](https://github.com/micolous/metrodroid/pull/485) :fr:
 * [Now shows both MIFARE Classic keys in raw view when available](https://github.com/micolous/metrodroid/pull/465)
 * [Fixes reading MIFARE Classic dumps inside a ZIP file](https://github.com/micolous/metrodroid/pull/508)
