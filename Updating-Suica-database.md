@@ -67,7 +67,7 @@ There are few railway companies in Japan who have open data:
 
 * [Tokyo Challenge](https://tokyochallenge.odpt.org/) (includes JR East data) is an annual open data contest, available for limited times (2017-12 to 2018-03), and registration is closed.  Only some rail companies provided data.  There was an award ceremony in May 2018, but that doesn't mean that the data will always be open.
 
-* There is one company (Jorudan) who aggregates GTFS data for Japan, but this costs money and has license conditions.
+* There is one company (Jorudan) who aggregates GTFS data for Japan, but this costs money and would have license conditions that aren't compatible with Metrodroid's distribution.
 
 ## OSM/Nominatum
 
