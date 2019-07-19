@@ -45,6 +45,8 @@ Yamanote line | 山手 | Yamate
 
 etc.
 
+_Suspect that the present data is the product of machine translation._
+
 ## Farebot / Google Translate
 
 **State:** rejected; requires closed API (Google Translate) which has quality issues
