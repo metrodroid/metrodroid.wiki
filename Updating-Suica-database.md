@@ -32,6 +32,11 @@ Nice to have:
 * station name in kana
 * additional transliterations (Korean, Chinese, Russian...)
 
+Modern station signage examples for Shimbashi station on two different lines:
+
+* https://commons.wikimedia.org/wiki/File:JREast-Yamanote-line-JY29-Shimbashi-station-sign-20170928-151916.jpg
+* https://commons.wikimedia.org/wiki/File:JREast-Tokaido-main-line-JT02-Shimbashi-station-sign-20161112-111240.jpg
+
 To support some of these features would require modifications to MdST.  Need to figure out a way to handle the transliterations better.
 
 ## Issues with present data
