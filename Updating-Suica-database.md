@@ -2,7 +2,7 @@
 
 There's a database for the IC cards in Metrodroid, but it's quite old.  We should update this, and make things better.
 
-# Upstream data
+## Upstream data
 
 Source: http://www.denno.net/SFCardFan/index.php
 
@@ -12,7 +12,7 @@ The file is mojibake (unreadable) in LibreOffice. The encoding is actually cp932
 
 None of the files have romaji transliterations of the place names. :(
 
-# Data sources
+## Data sources
 
 We need some data source for translating the station names.
 
@@ -55,17 +55,17 @@ However, [this is a bunch of Ruby scripts that pass the station names through Go
 
 ## GTFS data
 
-**State:** rejected; no open data available
+**State:** rejected; very limited open data available
 
-There are few railway companies in Japan who have open data.
+There are few railway companies in Japan who have open data:
 
-There is a contest using some open data, between Dec 2017 and March 2018, but registration is closed (and only some companies participated).
+* [The Japanese government developed a GTFS-JP standard](https://www.gtfs.jp/) (`GTFS` with Japan-specific extensions)
 
-There is an award ceremony in May 2018, but that doesn't mean that the data will always be open.
+* [Some smaller operators are opening their GTFS data](https://tshimada291.sakura.ne.jp/transport/gtfs-list.html)
 
-https://tokyochallenge.odpt.org/
+* [Tokyo Challenge](https://tokyochallenge.odpt.org/) (includes JR East data) is an annual open data contest, available for limited times (2017-12 to 2018-03), and registration is closed.  Only some rail companies provided data.  There was an award ceremony in May 2018, but that doesn't mean that the data will always be open.
 
-There is another company who has a commercial GTFS solution for Japan, but this costs money.
+* There is one company (Jorudan) who aggregates GTFS data for Japan, but this costs money and has license conditions.
 
 ## OSM/Nominatum
 
