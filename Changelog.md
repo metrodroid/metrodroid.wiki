@@ -94,8 +94,6 @@ Merchant identification is generally _not_ available.
 
 ## 2.9.40
 
-**100% Production rollout in Google Play Store (2019-05-30)**
-
 Minor release to fix issues in v2.9.38 and v2.9.39.
 
 * [Fixes reading MIFARE Ultralight C cards](https://github.com/micolous/metrodroid/pull/397)
