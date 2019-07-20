@@ -1,6 +1,6 @@
 ## 2.9.43
 
-**Beta rollout to Google Play Store (2019-07-20)**
+**Beta rollout in Google Play Store (2019-07-20).**
 
 * [Adds support](https://github.com/micolous/metrodroid/pull/487) for Amiibo :jp:
 * [Adds support](https://github.com/micolous/metrodroid/pull/473) for Kazan transport card :ru:
@@ -27,8 +27,6 @@
 * [**Oyster** support is still limited](#oyster)
 
 ## 2.9.42
-
-**Beta rollout in Google Play Store (2019-06-26).**
 
 **100% Production rollout in Google Play Store (2019-07-11).**
 
