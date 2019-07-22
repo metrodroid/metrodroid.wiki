@@ -22,8 +22,13 @@ Start (nibbles) | End (nibbles) | Length (nibbles)  | Description
 ----------------|---------------|-------------------|------------
 0               | 2             |  3                | Const: 109
 3               | 14            | 12                | Card serial number without prefix and luhn
-15              | 21            |  7                | Unknown
+15              | 15            |  1                | Type of concessionary fare
+16              | 16            |  1                | Const: 0
+17              | 19            |  3                | Amount of sold cards
+20              | 20            |  1                | Const: 4
+21              | 21            |  1                | Unknown
 22              | 31            | 10                | Usually 0101010101 but on some cards it's different
+27              | 27            |  1                | Money or trips
 
 ## Block 1
 
