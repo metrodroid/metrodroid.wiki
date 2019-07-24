@@ -50,6 +50,7 @@ Special topics:
 * [Metrodroid's name](#metrodroids-name)
 * [Company and brand names](#company-and-brand-names)
 * [Agency or card-specific strings](#agency-or-card-specific-strings)
+* [Translations for English dialects](#translations-for-english-dialects)
 
 ### Metrodroid's name
 
@@ -66,6 +67,7 @@ Cyrillic script    | (transliterate per national convention)
 Japanese           | Metrodroid (do not transliterate)
 Chinese            | (transliterate)
 Korean             | Metrodroid (do not transliterate)
+Hebrew             | מטרו-דרואיד
 
 ### Company and brand names
 
@@ -176,7 +178,7 @@ Some examples of where terminology could differ between agencies:
 * ["page" refers to a page of memory on a storage device][page], rather than a [physical piece of paper][paper]
 * "IDm" is used by FeliCa to mean "Manufacture ID" -- which is a hardware serial number in use by a single card
 
-## Translations for English dialects
+### Translations for English dialects
 
 Metrodroid's primary language is _British_ English.  [This is different to _American_ English][ame].
 
@@ -203,6 +205,16 @@ This means that these language codes will be identical.
 ### Activating new locales
 
 To activate a new locale, it needs to be added to `build.gradle`.
+
+### Station, route, line and agency names
+
+Station names are stored in MdST files (see `extra/mdst/` in the source tree).  The level of localisation on them is very basic, and designates two translations:
+
+1. `local_name`: This is used whenever the system language matches one configured in the MdST header.
+2. `english_name`: This is used at all other times.
+
+In future, this will be extended to support more than two languages and more complex preferences.  But this relies on high quality, multi-lingual data availability (which is rare!)
+
 
 [weblate]: https://hosted.weblate.org/engage/metrodroid/
 [weblate-register]: https://hosted.weblate.org/accounts/register/
