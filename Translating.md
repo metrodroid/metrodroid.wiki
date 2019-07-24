@@ -64,9 +64,9 @@ English            | Metrodroid
 Latin script       | Metrodroid
 Russian            | Метродроид
 Cyrillic script    | (transliterate per national convention)
-Japanese           | Metrodroid (do not transliterate)
-Chinese            | (transliterate)
-Korean             | Metrodroid (do not transliterate)
+Japanese           | (transliterate per national convention)
+Chinese            | (transliterate per national convention)
+Korean             | (transliterate per national convention)
 Hebrew             | מטרו-דרואיד
 
 ### Company and brand names
