@@ -1,3 +1,10 @@
+## 3.0.0
+
+**In development**
+
+* [Fixes a bug where Amiibo would not be detected on some devices](https://github.com/micolous/metrodroid/pull/533)
+
+
 ## 2.9.43
 
 **Beta rollout in Google Play Store (2019-07-20).**
