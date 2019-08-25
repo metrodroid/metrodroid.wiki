@@ -6,11 +6,11 @@
 
 Metrodroid and many other projects refer to all of these as "Suica", but there are multiple, functionally equivalent cards:
 
-* **はやかけん (Hayakaken)**: Fukuoka City Transportation Bureau
+* **Hayakaken (はやかけん)**: Fukuoka City Transportation Bureau
 * **ICOCA (イコカ)**: JR West (Kansai region)
 * **Kitaca (キタカ)**: JR Hokkaidō
 * **manaca (マナカ)**: non-JR operators in Nagoya
-* **nimoka (ニモカ)**: Nishi-Nippon Railroad (Fukuoka)
+* **nimoca (ニモカ)**: Nishi-Nippon Railroad (Fukuoka)
 * **PASMO (パスモ)**: non-JR operators in Tokyo
 * **SUGOCA (スゴカ)**: JR Kyūshū
 * **Suica (スイカ)**: JR East (Tokyo and eastern Japan)
