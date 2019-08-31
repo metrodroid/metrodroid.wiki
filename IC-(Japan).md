@@ -1,24 +1,28 @@
 ![iclogo](https://user-images.githubusercontent.com/246847/42729824-dc8c3824-8827-11e8-88aa-02bc1730242b.gif)
 
-**IC** is a [network of interoperable pre-paid transit cards used across Japan](https://www.jnto.go.jp/eng/arrange/transportation/ic_card.html), promoted by [Japan Railways Group (JR) companies](https://en.wikipedia.org/wiki/Japan_Railways_Group) and other local operators.  Complete interoperability started on 2013-03-23.  All cards use Sony FeliCa media.
+**IC** (**I**ntelligent **C**ard) is a [network of interoperable pre-paid transit cards used across Japan](https://www.jnto.go.jp/eng/arrange/transportation/ic_card.html), promoted by [Japan Railways Group (JR) companies](https://en.wikipedia.org/wiki/Japan_Railways_Group) and other local operators.  Complete interoperability started on 2013-03-23.  All cards use Sony FeliCa media.
 
 > **Note:** There are also [other Japanese cards](https://en.wikipedia.org/wiki/File:ICCard_Connection_en.svg) which cannot be used in the IC network, and are not supported by Metrodroid.
 
 Metrodroid and many other projects refer to all of these as "Suica", but there are multiple, functionally equivalent cards:
 
-* **Hayakaken (はやかけん)**: Fukuoka City Transportation Bureau
-* **ICOCA (イコカ)**: JR West (Kansai region)
-* **Kitaca (キタカ)**: JR Hokkaidō
-* **manaca (マナカ)**: non-JR operators in Nagoya
-* **nimoca (ニモカ)**: Nishi-Nippon Railroad (Fukuoka)
-* **PASMO (パスモ)**: non-JR operators in Tokyo
-* **SUGOCA (スゴカ)**: JR Kyūshū
-* **Suica (スイカ)**: JR East (Tokyo and eastern Japan)
-* **TOICA (トイカ)**: JR Central
+Name          | Serial<br>Prefix | Issuer
+------------------------ | -- | --------
+**Hayakaken (はやかけん)** | FC | Fukuoka City Transportation Bureau
+**ICOCA (イコカ)**        | JW | JR West (Kansai region)
+**Kitaca (キタカ)**       | ?  | JR Hokkaidō
+**manaca (マナカ)**       | ?  | non-JR operators in Nagoya
+**nimoca (ニモカ)**       | NR | Nishi-Nippon Railroad (Fukuoka)
+**PASMO (パスモ)**        | PB | non-JR operators in Tokyo
+**SUGOCA (スゴカ)**       | ?  | JR Kyūshū
+**Suica (スイカ)**        | JE | JR East (Tokyo and eastern Japan)
+**TOICA (トイカ)**        | ?  | JR Central
 
 **PiTaPa (ピタパ)** (Surutto Kansai Conference) is part of the IC network, but does not have an electronic money function.  Instead, it is a post-pay card where all transactions are deducted from a linked bank account at the end of each month.
 
-> **Note:** With the exception of _Hayakaken (はやかけん)_, all card names use Latin characters (rōmaji) when in Japanese text, and the name of the card is printed most prominently in Latin characters.
+> **Note:** With the exception of _Hayakaken (はやかけん)_, all card names use their English name when in Japanese text, and the name of the card is printed only in English.
+
+> **Note:** The katakana `カ` in rōmaji is `ka`, but this is an abbreviation of the English word "card".
 
 ## Planned IC related work in Metrodroid
 
