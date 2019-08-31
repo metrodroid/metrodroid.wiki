@@ -4,7 +4,7 @@ There are standards for many kinds of cards:
 
 * ISO 7816-4 on ISO 14443-A (14a/NfcA) and 14443-B (14b/NfcB) card media
 * MIFARE Classic
-* FeliCa
+* [[FeliCa]]
 
 This isn't a transit card standard, and Metrodroid doesn't support this format.  However, the Android OS itself will try to read NDEF cards and take action on them (eg: open URL in web browser, launch Android application...)
 
