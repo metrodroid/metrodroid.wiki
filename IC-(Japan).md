@@ -1,6 +1,8 @@
 ![iclogo](https://user-images.githubusercontent.com/246847/42729824-dc8c3824-8827-11e8-88aa-02bc1730242b.gif)
 
-**IC** (**I**ntelligent **C**ard) is a [network of interoperable pre-paid transit cards used across Japan](https://www.jnto.go.jp/eng/arrange/transportation/ic_card.html), promoted by [Japan Railways Group (JR) companies](https://en.wikipedia.org/wiki/Japan_Railways_Group) and other local operators.  Complete interoperability started on 2013-03-23.  All cards use Sony FeliCa media.
+**IC** (**I**ntelligent **C**ard) is a [network of interoperable pre-paid transit cards used across Japan](https://www.jnto.go.jp/eng/arrange/transportation/ic_card.html), promoted by [Japan Railways Group (JR) companies](https://en.wikipedia.org/wiki/Japan_Railways_Group) and other local operators.  Complete interoperability started on 2013-03-23.
+
+All cards use [[Sony FeliCa|FeliCa]] media.
 
 > **Note:** There are also [other Japanese cards](https://en.wikipedia.org/wiki/File:ICCard_Connection_en.svg) which cannot be used in the IC network, and are not supported by Metrodroid.
 
