@@ -9,6 +9,7 @@ DESFire ID<br>(little-endian) | MFC ID<br>([AN10787][AN10787]) | System
 `0x000001`      | n/a      | Madrid Public Transit Card
 `0x0011f2`      | `0x2110` | [[Myki]] (1)
 `0x004055`      | n/a      | [[AT HOP]]
+`0x004078`      | n/a      | [[Nol]]
 `0x010000`      | n/a      | Invalid/reserved, but used by Compass DESFire and [[Breeze]] DESFire
 `0x1120ef`      | n/a      | [[HSL]]
 `0x1602a0`      | n/a      | [[ITSO]]
@@ -25,7 +26,7 @@ DESFire ID<br>(little-endian) | MFC ID<br>([AN10787][AN10787]) | System
 `0xb006f2`      | `0x206b` | [[Metrocard (Adelaide)]] (ACS)
 `0xe010f2`      | `0x210e` | [[TrimetHopFastPass]]
 `0xf010f2`      | `0x210f` | [[Myki]] (2)
-`0xffffff`      | `0xffff` | Reserved, but used by [[AT HOP]], [[Orca]] ...
+`0xffffff`      | `0xffff` | Reserved, but used by [[AT HOP]], [[Nol]], [[Orca]] ...
 
 * ⛔️: There is a registered MFC Application ID, but doesn't follow [AN10787][AN10787] correctly.
 
