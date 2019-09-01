@@ -15,9 +15,24 @@ FeliCa cards are divided into _systems_ (~applications), which contain a collect
 
 In addition, there are _areas_ (~partitions), which are used to manage storage allocation and act as another layer of key management.  These aren't important for Metrodroid -- we only ever dump _systems_ and _services_ directly.
 
+### Manufacture ID (IDm) and Parameter (PMm)
+
+Both the IDm and PMm are 8 bytes long.
+
+IDm is similar to a UID on other cards:
+
+First | Last | Length | Description
+----- | ---- | ------ | ------------------------
+0     | 1    | 2      | Manufacturer code *️⃣ 
+2     | 7    | 6      | Card identification number
+
+* *️⃣ the upper 4 bits of the 0th byte of the IDm indicates the _system code index_
+
 ### Systems
 
+_System codes_ are 2 bytes.  The [FeliCa user's manual][felica-manual] declares several reserved system codes.
 
+_Systems_ have a _physical index_ and a _logical naming_.
 
 ### Services
 
