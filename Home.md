@@ -194,6 +194,11 @@ Ticketing platforms that operate in more than one country, or with more than one
 * [[Kiev metro card]]
 * [[Kharkiv metro card]]
 
+## :united_arab_emirates: United Arab Emirates
+
+* [[Hafilat]] (Abu Dhabi)
+* [[Nol]] (Dubai)
+
 ## :gb: United Kingdom
 * [[ITSO]] (national system)
 * [[Oyster]] (London)
