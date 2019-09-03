@@ -205,3 +205,45 @@ However 0x2e, 0x2f and 0x30 are unconfirmed
 # Single-trip
 
 Single-trips are per-agency. Most buses give at most a paper receipt. BART, Caltrain and VTA use magnetic card for single trip. So far the only NFC single-ride ticket are Muni's and GGF's "Paper Clipper" on Mifare Ultralight. Its format is a mixture between Clipper and Cubic MFU structures.
+
+## General structure
+
+Page    | Purpose
+-------:|--------
+0-2     | Manufacturer data
+3       | Serial-number, big endian
+4-5     | Header
+6-10    | Transaction 1
+11-15   | Transaction 2
+
+## Header
+
+All offsets are in bits, big-endian
+
+First   | Length | Last    | Value
+-------:|-------:|--------:|-------
+0       |  8     | 7       | Always 0x13
+8       |  8     | 15      | Ticket type
+16      | 16     | 31      | ??
+32      | 16     | 47      | Product code
+48      | 16     | 63      | Base/Expiry date, in days since 1990
+
+## Transaction
+
+All offsets are in bits, big-endian
+
+First   | Length | Last    | Value
+-------:|-------:|--------:|-------
+0       |  7     | 6       | Transaction counter
+7       |  17    | 23      | Transaction type
+24      |  17    | 40      | Transaction time, in minutes before base day
+41      |  17    | 57      | Station ID
+58      |  10    | 67      | ???
+68      |  5     | 73      | Agency ID
+74      |  6     | 79      | ???
+80      |  4     | 83      | Balance sequence counter
+84      |  6     | 89      | Number of remaining trips
+90      | 10     | 99      | ???
+100     | 10     | 109     | Transfer expiry timestamp
+110     | 18     | 127     | ???
+128     | 32     | 159     | Hash
