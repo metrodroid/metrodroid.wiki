@@ -6,7 +6,7 @@
 * Adds support for [Waltti](https://github.com/metrodroid/metrodroid/pull/588) :finland:
 * Adds translations for Brazillian Portuguese (@MarlonColhado), ... **(TODO add other new langs)**
 * [Fix null trips with SLaccess](https://github.com/metrodroid/metrodroid/pull/578)
-* [Fix issue where Amiibo would not be detected on some devices](https://github.com/micolous/metrodroid/pull/533)
+* [Fix issue where Amiibo would not be detected on some devices](https://github.com/metrodroid/metrodroid/pull/533)
 * [Fix issue where currency values could not be read by a screen reader](https://github.com/metrodroid/metrodroid/pull/574)
 * [Fix showing passenger count when no company name is present](https://github.com/metrodroid/metrodroid/pull/546)
 * [Fix unsupported plurals that have no explicit numeral](https://github.com/metrodroid/metrodroid/pull/558)
@@ -23,22 +23,22 @@
 
 **100% Production rollout in Google Play Store (2019-07-28).**
 
-* [Adds support](https://github.com/micolous/metrodroid/pull/487) for Amiibo :jp:
-* [Adds support](https://github.com/micolous/metrodroid/pull/473) for Kazan transport card :ru:
-* [Adds support](https://github.com/micolous/metrodroid/pull/514) for Santiago de Chile bip! :chile:
-* [Adds support](https://github.com/micolous/metrodroid/pull/483) for Umarsh cards (Crimea Trolleybus and many cities in Russia)
-* [Adds support](https://github.com/micolous/metrodroid/pull/499) for Warszawska Karta Miejska :poland:
-* [Adds monthly and yearly subscription codes for RicaricaMi](https://github.com/micolous/metrodroid/pull/482) :it:
-* [Adds support for travel passes on Touch n' Go](https://github.com/micolous/metrodroid/pull/506) and treats road tolls natively :malaysia:
-* [Adds Samara garden-dacha cards and Orenburg cards for Zolotaya Korona](https://github.com/micolous/metrodroid/pull/484) :ru:
-* [Adds support for Troika's Druzhinnik cards](https://github.com/micolous/metrodroid/pull/509) :ru:
-* [Fixes incorrect times on Kartu Multi Trip](https://github.com/micolous/metrodroid/pull/522) :indonesia:
-* [Various Intercode (France) improvements](https://github.com/micolous/metrodroid/pull/485) :fr:
-* [Now shows both MIFARE Classic keys in raw view when available](https://github.com/micolous/metrodroid/pull/465)
-* [Fixes reading MIFARE Classic dumps inside a ZIP file](https://github.com/micolous/metrodroid/pull/508)
-* [Fixes the "share all" function from the card list screen](https://github.com/micolous/metrodroid/pull/503)
-* [Fix a crash on incomplete MIFARE Classic read](https://github.com/micolous/metrodroid/pull/530)
-* [Workaround a bug in Android 9 where selecting "NFC settings" goes to the wrong screen](https://github.com/micolous/metrodroid/pull/523)
+* [Adds support](https://github.com/metrodroid/metrodroid/pull/487) for Amiibo :jp:
+* [Adds support](https://github.com/metrodroid/metrodroid/pull/473) for Kazan transport card :ru:
+* [Adds support](https://github.com/metrodroid/metrodroid/pull/514) for Santiago de Chile bip! :chile:
+* [Adds support](https://github.com/metrodroid/metrodroid/pull/483) for Umarsh cards (Crimea Trolleybus and many cities in Russia)
+* [Adds support](https://github.com/metrodroid/metrodroid/pull/499) for Warszawska Karta Miejska :poland:
+* [Adds monthly and yearly subscription codes for RicaricaMi](https://github.com/metrodroid/metrodroid/pull/482) :it:
+* [Adds support for travel passes on Touch n' Go](https://github.com/metrodroid/metrodroid/pull/506) and treats road tolls natively :malaysia:
+* [Adds Samara garden-dacha cards and Orenburg cards for Zolotaya Korona](https://github.com/metrodroid/metrodroid/pull/484) :ru:
+* [Adds support for Troika's Druzhinnik cards](https://github.com/metrodroid/metrodroid/pull/509) :ru:
+* [Fixes incorrect times on Kartu Multi Trip](https://github.com/metrodroid/metrodroid/pull/522) :indonesia:
+* [Various Intercode (France) improvements](https://github.com/metrodroid/metrodroid/pull/485) :fr:
+* [Now shows both MIFARE Classic keys in raw view when available](https://github.com/metrodroid/metrodroid/pull/465)
+* [Fixes reading MIFARE Classic dumps inside a ZIP file](https://github.com/metrodroid/metrodroid/pull/508)
+* [Fixes the "share all" function from the card list screen](https://github.com/metrodroid/metrodroid/pull/503)
+* [Fix a crash on incomplete MIFARE Classic read](https://github.com/metrodroid/metrodroid/pull/530)
+* [Workaround a bug in Android 9 where selecting "NFC settings" goes to the wrong screen](https://github.com/metrodroid/metrodroid/pull/523)
 * Adds some new card artwork
 * Many under-the-hood cleanups and bug fixes
 
@@ -61,37 +61,37 @@ Minor release to fix issue in v2.9.41:
 
 **Replaced by 2.9.42.**
 
-* [Adds support for EMV (credit / debit) cards](https://github.com/micolous/metrodroid/pull/379) :earth_africa:
-* [Adds support](https://github.com/micolous/metrodroid/pull/387) for Komuterlink :malaysia:
-* [Adds support](https://github.com/micolous/metrodroid/pull/442) for Pisa Carta Mobile and single-use tickets :it:
-* [Adds support](https://github.com/micolous/metrodroid/pull/447) for Metromoney :georgia:
-* [Adds support](https://github.com/micolous/metrodroid/pull/434) for first-generation [[Oyster]] :gb:
-* [Adds support](https://github.com/micolous/metrodroid/pull/462) for Hafilat :united_arab_emirates:
-* [Reads the serial number of Nol](https://github.com/micolous/metrodroid/pull/460) :united_arab_emirates:
-* [Adds new stations for EZ-Link from Farebot](https://github.com/micolous/metrodroid/pull/385)
-* [Adds new stations for ORCA from Farebot](https://github.com/micolous/metrodroid/pull/386)
-* [Fixes an issue where PortAuthority cards would be detected as CharlieCard with bogus values](https://github.com/micolous/metrodroid/pull/429). PortAuthority is not supported at this time.
-* [Fixes issues with some Mobib cards](https://github.com/micolous/metrodroid/pull/446)
-* [Adds support for importing binary MFC dump files](https://github.com/micolous/metrodroid/pull/388)
-* [Adds support for some DESFire cards with locked directory lists](https://github.com/micolous/metrodroid/pull/438)
+* [Adds support for EMV (credit / debit) cards](https://github.com/metrodroid/metrodroid/pull/379) :earth_africa:
+* [Adds support](https://github.com/metrodroid/metrodroid/pull/387) for Komuterlink :malaysia:
+* [Adds support](https://github.com/metrodroid/metrodroid/pull/442) for Pisa Carta Mobile and single-use tickets :it:
+* [Adds support](https://github.com/metrodroid/metrodroid/pull/447) for Metromoney :georgia:
+* [Adds support](https://github.com/metrodroid/metrodroid/pull/434) for first-generation [[Oyster]] :gb:
+* [Adds support](https://github.com/metrodroid/metrodroid/pull/462) for Hafilat :united_arab_emirates:
+* [Reads the serial number of Nol](https://github.com/metrodroid/metrodroid/pull/460) :united_arab_emirates:
+* [Adds new stations for EZ-Link from Farebot](https://github.com/metrodroid/metrodroid/pull/385)
+* [Adds new stations for ORCA from Farebot](https://github.com/metrodroid/metrodroid/pull/386)
+* [Fixes an issue where PortAuthority cards would be detected as CharlieCard with bogus values](https://github.com/metrodroid/metrodroid/pull/429). PortAuthority is not supported at this time.
+* [Fixes issues with some Mobib cards](https://github.com/metrodroid/metrodroid/pull/446)
+* [Adds support for importing binary MFC dump files](https://github.com/metrodroid/metrodroid/pull/388)
+* [Adds support for some DESFire cards with locked directory lists](https://github.com/metrodroid/metrodroid/pull/438)
 * Several readers now use a new "raw fields" option (available in developer settings)
 * Work-around [incorrect reporting of MIFARE Classic support on Google Pixel 3 and 3a](https://issuetracker.google.com/issues/135168804). They all support MIFARE Classic!
-* Fixed: On Android 4.3 and later, [now opens "NFC settings" instead of "wireless settings" when NFC is turned off](https://github.com/micolous/metrodroid/commit/306e56be2a87d0ef20bb223b23a71b8a43c1c410).
+* Fixed: On Android 4.3 and later, [now opens "NFC settings" instead of "wireless settings" when NFC is turned off](https://github.com/metrodroid/metrodroid/commit/306e56be2a87d0ef20bb223b23a71b8a43c1c410).
 * Adds artwork for many supported cards.
 * Many refactorings and cleanups.
 
 ### Known issues
 #### Singapore CEPAS
 
-[Some **Singapore (CEPAS)** cards are not detected by Android](https://github.com/micolous/metrodroid/issues/366). This is caused by a combination of bugs in the card firmware and Android. This appears to _primarily_ impact NETS FlashPay cards, but some EZ-Link cards (eg: Singapore Tourist Pass) are _also_ impacted.
+[Some **Singapore (CEPAS)** cards are not detected by Android](https://github.com/metrodroid/metrodroid/issues/366). This is caused by a combination of bugs in the card firmware and Android. This appears to _primarily_ impact NETS FlashPay cards, but some EZ-Link cards (eg: Singapore Tourist Pass) are _also_ impacted.
 
 Cards with this bug have two detectable symptoms:
 
-1. When using Metrodroid: holding the card to a device does not read at all, and there is no audible indication that a card was detected.  However, there is communication between the card and the device (which [can be detected with an ISO 14443B sniffer](https://github.com/micolous/metrodroid/issues/366#issuecomment-489089666)).
+1. When using Metrodroid: holding the card to a device does not read at all, and there is no audible indication that a card was detected.  However, there is communication between the card and the device (which [can be detected with an ISO 14443B sniffer](https://github.com/metrodroid/metrodroid/issues/366#issuecomment-489089666)).
 
    The same symptom can be seen in NXP TagInfo with _reader mode off_.
 
-2. When using NXP TagInfo with _reader mode on_: when holding the card to a device, [TagInfo will detect the same card repeatedly](https://github.com/micolous/metrodroid/issues/366#issuecomment-489283883) (about once per second).
+2. When using NXP TagInfo with _reader mode on_: when holding the card to a device, [TagInfo will detect the same card repeatedly](https://github.com/metrodroid/metrodroid/issues/366#issuecomment-489283883) (about once per second).
 
 In some devices (eg: Google Pixel 3a), trying to read one of these cards **can crash the NFC stack on the phone**.  Fixing it requires either turning NFC off and then on again, using another app (which implements _reader mode_), or rebooting the device.
 
@@ -117,31 +117,31 @@ Merchant identification is generally _not_ available.
 
 Minor release to fix issues in v2.9.38 and v2.9.39.
 
-* [Fixes reading MIFARE Ultralight C cards](https://github.com/micolous/metrodroid/pull/397)
+* [Fixes reading MIFARE Ultralight C cards](https://github.com/metrodroid/metrodroid/pull/397)
 
 ## 2.9.39
 
 **Replaced by v2.9.40.** Minor release to fix issues in v2.9.38.
 
-* [Fixes reading _non-EV1_ MIFARE Ultralight cards](https://github.com/micolous/metrodroid/pull/384) (used by [[Clipper]] single-ride tickets and others)
-* [Fixes reading old T-Money dump files](https://github.com/micolous/metrodroid/pull/389) that don't have `<extra-records>` tag
-* [Adds support](https://github.com/micolous/metrodroid/pull/382) for Touch 'n Go :malaysia:
+* [Fixes reading _non-EV1_ MIFARE Ultralight cards](https://github.com/metrodroid/metrodroid/pull/384) (used by [[Clipper]] single-ride tickets and others)
+* [Fixes reading old T-Money dump files](https://github.com/metrodroid/metrodroid/pull/389) that don't have `<extra-records>` tag
+* [Adds support](https://github.com/metrodroid/metrodroid/pull/382) for Touch 'n Go :malaysia:
 * Fix issue with hex-encoding integers in raw data displays
 
 ## 2.9.38
 
 **Replaced by v2.9.40.**
 
-* [Adds support](https://github.com/micolous/metrodroid/pull/374) for Otago Gocard :new_zealand:
-* [Adds support](https://github.com/micolous/metrodroid/pull/374) for Rotorua SmartRide :new_zealand:
-* [Adds support](https://github.com/micolous/metrodroid/pull/364) for Waikato [[BUSIT]] :new_zealand:
+* [Adds support](https://github.com/metrodroid/metrodroid/pull/374) for Otago Gocard :new_zealand:
+* [Adds support](https://github.com/metrodroid/metrodroid/pull/374) for Rotorua SmartRide :new_zealand:
+* [Adds support](https://github.com/metrodroid/metrodroid/pull/364) for Waikato [[BUSIT]] :new_zealand:
 * Adds support for Wellington [[Snapper]] :new_zealand:
 * [[Go (SEQ)]]: Add many new station IDs, Go Access and seeQ support :australia:
 * [[Metrocard (Adelaide)]]: Adds new route IDs :australia:
 * [[Metrocard (Christchurch)]]: Add note about new, fully-locked DESFire cards, and bus company names :new_zealand:
 * [[Octopus]]: Fixes wrong balance :hong_kong:
-* [[Podorozhnik]]: [Adds all remaining stations on the St Petersburg Metro](https://github.com/micolous/metrodroid/pull/371) :ru:
-* [Show subscription IDs](https://github.com/micolous/metrodroid/pull/328)
+* [[Podorozhnik]]: [Adds all remaining stations on the St Petersburg Metro](https://github.com/metrodroid/metrodroid/pull/371) :ru:
+* [Show subscription IDs](https://github.com/metrodroid/metrodroid/pull/328)
 * Adds menu item to deduplicate scans
 * New JSON file format used for internally storing cards. Existing XML files can still be read.
 * DESFire: Show MFC AIDs (NXP AN10787) in raw data view.
@@ -150,25 +150,25 @@ Minor release to fix issues in v2.9.38 and v2.9.39.
 
 ## 2.9.37
 
-* [Adds support](https://github.com/micolous/metrodroid/pull/224) for Beijing, Wuhan Tong, City Union and TUnion :cn: 
-* [Adds support](https://github.com/micolous/metrodroid/pull/220) for [[Clipper]] Ultralight cards :us:
-* [Adds support](https://github.com/micolous/metrodroid/pull/217) for [[Kiev metro card]] :ukraine: 
-* [Adds support](https://github.com/micolous/metrodroid/pull/216) for [[Metrocard (Adelaide)]] :australia: 
-* [Adds support](https://github.com/micolous/metrodroid/pull/242) for Orlando SunCard :us:
-* [Adds support](https://github.com/micolous/metrodroid/pull/244) for [[Rejsekort]] :denmark: and Stockholm SLAccess :sweden: 
-* [Adds support](https://github.com/micolous/metrodroid/pull/237) for Selecta :fr:
-* [Adds support](https://github.com/micolous/metrodroid/pull/228) for [[TartuBus]] :estonia: 
+* [Adds support](https://github.com/metrodroid/metrodroid/pull/224) for Beijing, Wuhan Tong, City Union and TUnion :cn: 
+* [Adds support](https://github.com/metrodroid/metrodroid/pull/220) for [[Clipper]] Ultralight cards :us:
+* [Adds support](https://github.com/metrodroid/metrodroid/pull/217) for [[Kiev metro card]] :ukraine: 
+* [Adds support](https://github.com/metrodroid/metrodroid/pull/216) for [[Metrocard (Adelaide)]] :australia: 
+* [Adds support](https://github.com/metrodroid/metrodroid/pull/242) for Orlando SunCard :us:
+* [Adds support](https://github.com/metrodroid/metrodroid/pull/244) for [[Rejsekort]] :denmark: and Stockholm SLAccess :sweden: 
+* [Adds support](https://github.com/metrodroid/metrodroid/pull/237) for Selecta :fr:
+* [Adds support](https://github.com/metrodroid/metrodroid/pull/228) for [[TartuBus]] :estonia: 
 * Adds support for [[Zolotaya Korona]] cards (Krasnodar, Yaroslavl, and other locations) :ru:
 * Detects Prague Litacka :czech_republic:
 * Reads serial on [[AT HOP]] :new_zealand: 
-* [[OVC]]: [Fixes balance retrieval](https://github.com/micolous/metrodroid/pull/260), [switch to EN1545 parser](https://github.com/micolous/metrodroid/pull/263)
-* [Fixes a potential crash when viewing a card with a large number of purses or subscriptions](https://github.com/micolous/metrodroid/pull/261)
+* [[OVC]]: [Fixes balance retrieval](https://github.com/metrodroid/metrodroid/pull/260), [switch to EN1545 parser](https://github.com/metrodroid/metrodroid/pull/263)
+* [Fixes a potential crash when viewing a card with a large number of purses or subscriptions](https://github.com/metrodroid/metrodroid/pull/261)
 * Adds more stop locations for EasyCard and RicaricaMi.
 * Adds support for dumping SFI files on ISO7816 cards.
-* [Works around a bug on Oppo Find7 which incorrectly reported it _didn't_ support MIFARE Classic](https://github.com/micolous/metrodroid/pull/258)
+* [Works around a bug on Oppo Find7 which incorrectly reported it _didn't_ support MIFARE Classic](https://github.com/metrodroid/metrodroid/pull/258)
 * Multiple fixes for importing or exporting large card databases
-* [nfc-felica-lib moved into project proper](https://github.com/micolous/metrodroid/pull/255)
-* [Adds support for importing MIFARE Classic Tool dump files](https://github.com/micolous/metrodroid/pull/252)
+* [nfc-felica-lib moved into project proper](https://github.com/metrodroid/metrodroid/pull/255)
+* [Adds support for importing MIFARE Classic Tool dump files](https://github.com/metrodroid/metrodroid/pull/252)
 * Lots of code cleanup/refactoring
 
 ## 2.9.36
@@ -199,27 +199,27 @@ Minor release to fix issues in v2.9.38 and v2.9.39.
 * Adds support for [[Rav-Kav]] :israel:
 * Adds support for [[T-Money]] :kr:
 * Adds Indonesian and Russian translations.
-* [Multi-purse cards now display all purse balances on the balance screen](https://github.com/micolous/metrodroid/pull/59) (for hybrid [[Podorozhnik]]/[[Troika]] and [[Hu Tong Xing|Octopus]] cards)
-* [[Clipper]]: [Fixes a crash-bug](https://github.com/micolous/metrodroid/pull/49), and adds some new station IDs.
-* [New supported card list design based on Farebot](https://github.com/micolous/metrodroid/pull/57).
+* [Multi-purse cards now display all purse balances on the balance screen](https://github.com/metrodroid/metrodroid/pull/59) (for hybrid [[Podorozhnik]]/[[Troika]] and [[Hu Tong Xing|Octopus]] cards)
+* [[Clipper]]: [Fixes a crash-bug](https://github.com/metrodroid/metrodroid/pull/49), and adds some new station IDs.
+* [New supported card list design based on Farebot](https://github.com/metrodroid/metrodroid/pull/57).
 * Single cards can now be saved to a file on Android 4.4+ from the Advanced Card Info screen.
-* [Storage permissions are no longer requested on Android 4.4+](https://github.com/micolous/metrodroid/pull/50)
-* [Card serial numbers are shown as a subtitle](https://github.com/micolous/metrodroid/pull/56)
-* [Saving files to Google Drive no longer results in empty files](https://github.com/micolous/metrodroid/pull/155)
-* Suica: [Fix a crash when opening the map](https://github.com/micolous/metrodroid/pull/154)
-* EZ-Link: [Various fixes](https://github.com/micolous/metrodroid/pull/152), station list updates
+* [Storage permissions are no longer requested on Android 4.4+](https://github.com/metrodroid/metrodroid/pull/50)
+* [Card serial numbers are shown as a subtitle](https://github.com/metrodroid/metrodroid/pull/56)
+* [Saving files to Google Drive no longer results in empty files](https://github.com/metrodroid/metrodroid/pull/155)
+* Suica: [Fix a crash when opening the map](https://github.com/metrodroid/metrodroid/pull/154)
+* EZ-Link: [Various fixes](https://github.com/metrodroid/metrodroid/pull/152), station list updates
 * MIFARE Ultralight: Empty cards are now handled.
 
 Backend / API changes:
 
 * Adds support for reading ISO 7816 cards and from the [[Calypso]] application.
-* [Improves support for MIFARE Ultralight cards](https://github.com/micolous/metrodroid/pull/47), adds support for NTAG213, NTAG215, NTAG216.
-* CEPAS, HSL, [Orca](https://github.com/micolous/metrodroid/pull/60): Date and time handling clean-ups.
+* [Improves support for MIFARE Ultralight cards](https://github.com/metrodroid/metrodroid/pull/47), adds support for NTAG213, NTAG215, NTAG216.
+* CEPAS, HSL, [Orca](https://github.com/metrodroid/metrodroid/pull/60): Date and time handling clean-ups.
 * `CompatTrip`, `Refill` and `RefillTrip` have been removed.
 * New `TransitBalance` and `TransitCurrency` APIs (all readers have been migrated).
 * `TransitData` now supports multiple balances (`TransitData#getBalances`).
-* [Manufacturing information has been refactored.](https://github.com/micolous/metrodroid/pull/55)
-* [Sharing card data now uses the correct MIME type.](https://github.com/micolous/metrodroid/pull/52)
+* [Manufacturing information has been refactored.](https://github.com/metrodroid/metrodroid/pull/55)
+* [Sharing card data now uses the correct MIME type.](https://github.com/metrodroid/metrodroid/pull/52)
 
 ## 2.9.34 ##
 
@@ -228,7 +228,7 @@ Backend / API changes:
 * [[Opal]]: Fix incorrect travel times on daylight savings time change days.
 * New icon, which has [adaptive shapes on Android O and later](https://developer.android.com/guide/practices/ui_guidelines/icon_design_adaptive.html). The new icon will also display on older versions of Android, but won't adapt in shape. 
 * New transport mode icons, from NotoEmoji, which use vectors.
-* [New station database format (MdST)](https://github.com/micolous/metrodroid/blob/master/extra/mdst/README.md), which reduces on-disk size and removes the need to copy the stop database into the cache.
+* [New station database format (MdST)](https://github.com/metrodroid/metrodroid/blob/master/extra/mdst/README.md), which reduces on-disk size and removes the need to copy the stop database into the cache.
 * Some larger card images have been converted to JPEG to reduce size.
 * Android Support Library now only includes needed components, to reduce size.
 * _Android 5.0 and later:_ When using a screen reader, Metrodroid can now provide hints to it about what language station names are written in using [LocaleSpan](https://developer.android.com/reference/android/text/style/LocaleSpan.html). This improves the pronunciation of place names, particularly in Japanese. This works with Google Talkback.
@@ -248,7 +248,7 @@ Backend / API changes:
 Card reader changes:
 
 * _MIFARE Classic_: Now tries the "other key" for a sector with a known key on file, in case you got Key A/B mixed up. Now picking Key A or B only sets the priority with which it attempts first authentication (which is consistent with the behaviour when "other" keys are tried.  The Key A/B setting is only really useful when permission bits locked down for one of the known keys ([see page 11 and 12 of the datasheet](https://www.nxp.com/docs/en/data-sheet/MF1S50YYX_V1.pdf)), and you get a successful authentication but permission bits say the sector or some of the blocks are not readable.
-* _MIFARE Classic_: Use the standard Android check for MIFARE Classic on the about screen. The previous check incorrectly reported the Google Pixel 2 and Lenovo P2 as not supporting MIFARE Classic, but the cards would still work. [See Issue #40 for details.](https://github.com/micolous/metrodroid/issues/40)
+* _MIFARE Classic_: Use the standard Android check for MIFARE Classic on the about screen. The previous check incorrectly reported the Google Pixel 2 and Lenovo P2 as not supporting MIFARE Classic, but the cards would still work. [See Issue #40 for details.](https://github.com/metrodroid/metrodroid/issues/40)
 * _MIFARE DESFire, MIFARE Ultralight_: Fully locked cards now show a special message (like MIFARE Classic).
 * _MIFARE Ultralight C/EV1:_ Fixes "IOException" message when viewing (fully or partially) locked cards.
 * _MIFARE Ultralight C/EV1:_ Cards are now read to their full length.
@@ -305,7 +305,7 @@ API changes:
 * Now requires Android 4.1 (API Level 16). Map display was broken on earlier versions.
 * Added support for viewing raw FeliCa data.
 * Added support for Mifare Ultralight, including raw data.
-* Fixed an issue where 2 trips in the same month, different days, but same day of week, with no other trips between them, would not show the date header on the earlier trip ([Issue #15](https://github.com/micolous/metrodroid/issues/15))
+* Fixed an issue where 2 trips in the same month, different days, but same day of week, with no other trips between them, would not show the date header on the earlier trip ([Issue #15](https://github.com/metrodroid/metrodroid/issues/15))
 * *Go card:* Added 11 extra stops, thanks to data donations from [Brisbane Coder Club](http://www.meetup.com/Brisbane-Coder-Club/).
 * *Go card:* Implement fare calculation, with [some limitations](https://micolous.github.io/metrodroid/seqgo.html).
 * Added option for custom tile server URLs on map displays.
