@@ -2,8 +2,20 @@
 
 **In development**
 
-* [Fixes a bug where Amiibo would not be detected on some devices](https://github.com/micolous/metrodroid/pull/533)
-
+* Adds support for [iOS 13 beta](https://www.metrodroid.org/metrodroid/ios) :iphone: (on iPhone 7 and later) and an experimental Java SE CLI :coffee:
+* Adds support for [Waltti](https://github.com/metrodroid/metrodroid/pull/588) :finland:
+* Adds translations for Brazillian Portuguese (@MarlonColhado), ... **(TODO add other new langs)**
+* [Fix null trips with SLaccess](https://github.com/metrodroid/metrodroid/pull/578)
+* [Fix issue where Amiibo would not be detected on some devices](https://github.com/micolous/metrodroid/pull/533)
+* [Fix issue where currency values could not be read by a screen reader](https://github.com/metrodroid/metrodroid/pull/574)
+* [Fix showing passenger count when no company name is present](https://github.com/metrodroid/metrodroid/pull/546)
+* [Fix unsupported plurals that have no explicit numeral](https://github.com/metrodroid/metrodroid/pull/558)
+* [Fix zero-date transactions on Troika](https://github.com/metrodroid/metrodroid/pull/541)
+* [Fix layouts with right-to-left languages](https://github.com/metrodroid/metrodroid/pull/573)
+* [Localize Umarsh region codes](https://github.com/metrodroid/metrodroid/pull/549)
+* [Adds support for MIFARE Plus cards](https://github.com/metrodroid/metrodroid/pull/579) (requires encryption keys)
+* [Supported cards list now grouped by region](https://github.com/metrodroid/metrodroid/pull/590)
+* [Adds search function to history](https://github.com/metrodroid/metrodroid/pull/610)
 
 ## 2.9.43
 
