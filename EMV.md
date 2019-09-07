@@ -9,7 +9,7 @@ Cards that implement the protocol include:
 * Union Pay
 * Visa
 
-Open-loop transit payment systems using EMV include:
+Open-loop transit payment systems issuing EMV cards include:
 
 Name   | Location                               | Kernel      | Metrodroid
 ------ | -------------------------------------- | ----------- | --------------------
