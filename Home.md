@@ -170,6 +170,10 @@ Ticketing platforms that operate in more than one country, or with more than one
 * [[NETS FlashPay]]
 * Single-trip [[MRT cards|Unsupportable cards]]
 
+## :south_africa: South Africa
+* [[Gautrain]]
+* [[MyCiti|EMV]]
+
 ## :kr: South Korea
 * [[One Card All Pass / National Compatibility Certification of Transportation Card Equipment|South Korea]] (K-Cash, T-Money and others)
 
