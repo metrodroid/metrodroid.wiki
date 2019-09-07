@@ -2,7 +2,7 @@ Metrodroid is a fork of [FareBot](https://github.com/codebutler/farebot), as the
 
 It all started with adding support for [[Opal]] (Sydney, Australia).  _Then we got a bit carried away..._
 
-* Added support for **70+** new cards, in Australia, Belgium, Canada, Chile, China, Estonia, Finland, France, Georgia, Ireland, Israel, Italy, Malaysia, New Zealand, Poland, Russia, South Korea, Sweden, Turkey, Ukraine, United Arab Emirates, United Kingdom and United States
+* Added support for **70+** new cards, in Australia, Belgium, Canada, Chile, China, Estonia, Finland, France, Georgia, Ireland, Israel, Italy, Malaysia, New Zealand, Poland, Russia, South Africa, South Korea, Sweden, Turkey, Ukraine, United Arab Emirates, United Kingdom and United States
 * Added support for iPhone 7 and later (iOS 13) and Java SE, and ported to Kotlin
 * Many bug fixes and improvements to MIFARE Classic and FeliCa tag reading
 * Added support for ISO 7816-based tags (Calypso, Chinese cards, EMV and KS X 6924)
