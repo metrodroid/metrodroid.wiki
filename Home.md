@@ -218,5 +218,7 @@ Ticketing platforms that operate in more than one country, or with more than one
 * [[Sun Card]] (SunRail, Florida)
 * [[Transit Access Pass]] (Los Angeles, CA)
 * [[Trimet Hop Fastpass|TrimetHopFastPass]] (Portland, Oregon)
-* [[NY/NJ PATH SmartLink|Unsupportable cards]]
+* [[Ventra]] (Chicago, IL)
+
+* [[PATH SmartLink|Unsupportable cards]] (New Jersey and New York)
 * [[PortAuthority Connectix|Unsupportable cards]] (Pittsburgh)
