@@ -195,7 +195,7 @@ Ticketing platforms that operate in more than one country, or with more than one
 
 ## :ukraine: Ukraine
 
-* [[Kiev metro card]]
+* [[Kyiv metro card]]
 * [[Kharkiv metro card]]
 
 ## :united_arab_emirates: United Arab Emirates
