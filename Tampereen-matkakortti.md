@@ -41,6 +41,18 @@ Event codes:
 * `5` = first tap
 * `11` = transfer
 
+* File 4 (personal data)
+
+Start (byte) | Length (bytes) | Meaning
+-------------|----------------|------------
+0            |              6 | ???
+6            |             24 | Holder name
+30           |              4 | ???
+34           |              2 | Holder birth date
+36           |              6 | ???
+42           |              2 | Issue date
+44           |             51 | ???
+
 * File 7 (serial number)
 
 Start (byte) | Length (bytes) | Meaning
