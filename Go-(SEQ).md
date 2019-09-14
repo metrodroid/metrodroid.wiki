@@ -29,7 +29,7 @@ See [[Cubic Nextfare MFC]].
 
 Station IDs are unique and do not match published stop IDs.
 
-Metrodroid's [[station mapping data]] is in [data/seq_go/](https://github.com/micolous/metrodroid/tree/master/data/seq_go).
+Metrodroid's [[station mapping data]] is in [data/seq_go/](https://github.com/metrodroid/metrodroid/tree/master/data/seq_go).
 
 ## Vehicle types ##
 
