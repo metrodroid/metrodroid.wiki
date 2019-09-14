@@ -6,9 +6,7 @@ Typically, it takes on the order of weeks of time investment for each new card s
 
 We write this software for fun (and endorphins), and release it for free.  There's no advertising, and no dollars changing hands.  There's just hundreds of hours of (reverse) engineering effort going into _opening data that should have been open in the first place, just because we can_.
 
-**If you open issues here _only_ asking for a card by name,** not providing _any useful, technical information_, or are otherwise "looking to generate interest in your city's system", _your issue will be removed, and you will be blocked on GitHub_.
-
-Dealing with these things takes up time that could be spent on _improving Metrodroid_.  [It does not spark joy.](https://the-pastry-box-project.net/charlie-robbins/2014-january-5)
+**If you open issues here _only_ asking for a card by name,** not providing _any useful, technical information_, or are otherwise "looking to generate interest in your city's system", [_your issue will be locked and closed._](#ultimatums-will-be-met-with-apathy)
 
 **Conversely,** if you:
 
@@ -17,7 +15,9 @@ Dealing with these things takes up time that could be spent on _improving Metrod
 * have made good quality notes on what you've got
 * need help using tools that are _part of this project_ ([[cracking keys]] doesn't count)
 
-then I'm happy to work with you! :)
+...then I'm happy to work with you! :)
+
+"Reasonable effort" is _intentionally ambiguous_ -- you're not expected to be an expert right away!  Information like "card X parses as card Y but has some fault" _is helpful:_ this sort of discovery lead to implementing support for [[Transit Access Pass]] and [[Cubic Nextfare MFC]].
 
 ## Is a card even supportable?
 
@@ -113,31 +113,23 @@ If you are interested in reverse engineering cards, and want to write new provid
 
 If you understand the format to the point you can either write some documentation and/or demo code that reads dumps from the cards, I'm happy to help get the code into Kotlin (and within Metrodroid's frameworks).  This normally needs a large amount of data for each format to validate edge cases: tens of card dumps from many cards for simple balance reading, hundreds of card dumps from many cards for more complex trip reading.
 
-## Ultimatums will be met with apathy
+## Appendix
 
-If you open a request for a new card, and the _only_ information you provide is the name of it, this literally cannot not be worked on.  _Your issue will be deleted, and you will be blocked from opening further issues._
-
-See _What other information is required to support a card?_ for what information is required to actually start working on this stuff.
-
-Comments like this will be met with apathy:
-
-* I want to find out if anyone else in my city will write it for me!
-
-* My city has X million people living in it!
-
-* My city will be the next host of the Olympics!
-
-* I will give you 1-star reviews if you don't!
-
-* I live in [[Melbourne|Myki]], [which if you didn't know, is the most liveable city in the world](http://www.abc.net.au/news/2016-08-18/melbourne-ranked-worlds-most-liveable-city-for-sixth-year/7761642), [[our public transit card|Myki]] cost more than [Burj Khalifa](https://en.wikipedia.org/wiki/Burj_Khalifa), and so definitely is more sophisticated than your average city and so you must work on it!
-
-**The issue tracker is not a forum for "generating interest",** and issues of this nature will be removed and you will be blocked.  Try local communities or your city's subreddit instead.
-
-## Looking online is cheating
+### Looking online is cheating
 
 If you must query a remote web service for information about the card, then it will not be supported by this program.
 
 This application will only reference data on the card itself.  Most systems that allow online access have mandatory registration, and collect large amounts of personal information in the process.
+
+### Ultimatums will be met with apathy
+
+If you open a request for a new card, and the _only_ information you provide is the name of it, **this literally cannot not be worked on.**
+
+**The issue tracker is not a forum for "generating interest",** and issues of this nature will be closed and locked.  **Ultimatums and blackmail will result in blocks.**  Try local communities or [your city's subreddit](https://www.reddit.com/r/LocationReddits/wiki/index) instead.
+
+**This may seem harsh,** but this is to ensure that _we can actually use our issue tracker,_ and to avoid [problems caused by open source consumerism.](https://the-pastry-box-project.net/charlie-robbins/2014-january-5)
+
+See _What other information is required to support a card?_ for what information is required to actually start working on this stuff.
 
 ## What's next?
 
