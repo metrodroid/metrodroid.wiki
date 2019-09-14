@@ -1,4 +1,4 @@
-![Clipper card image](https://raw.githubusercontent.com/micolous/metrodroid/master/src/main/res/drawable-hdpi/clipper_card.png)
+![Clipper card image](https://raw.githubusercontent.com/metrodroid/metrodroid/master/src/main/res/drawable-hdpi/clipper_card.png)
 
 **Clipper** is a MIFARE DESFire based public transit ticketing system in use by multiple agencies in San Francisco (and the greater Bay Area), CA, USA.
 
