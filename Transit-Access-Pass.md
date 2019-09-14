@@ -1,4 +1,4 @@
-![TAP card image](https://raw.githubusercontent.com/micolous/metrodroid/master/src/main/res/drawable-hdpi/laxtap_card.png)
+![TAP card image](https://raw.githubusercontent.com/metrodroid/metrodroid/master/cardimages/android/drawable-hdpi/laxtap_card.png)
 
 **Transit Access Pass (TAP)** is the smart-card ticketing system used in Los Angeles, CA, USA.
 
