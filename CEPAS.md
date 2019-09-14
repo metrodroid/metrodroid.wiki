@@ -2,7 +2,7 @@
 
 These are ISO 14443 "Type B" cards, which are less common.  They talk a superset of ISO 7816-4, but don't implement ISO 7816-4 AID selection properly. Metrodroid tries to talk CEPAS to all `IsoDep` cards before switching to AID selection.
 
-Singapore Standard (SS) 418 documents the communications protocol.
+Singapore Standard (SS) 518 documents the communications protocol.
 
 Support for these cards was inherited from FareBot, but has since been extended.
 
