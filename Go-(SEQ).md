@@ -1,4 +1,4 @@
-![Go card image](https://raw.githubusercontent.com/micolous/metrodroid/master/src/main/res/drawable-hdpi/seqgo_card.jpeg)
+![Go card image](https://raw.githubusercontent.com/metrodroid/metrodroid/master/cardimages/android/drawable-hdpi/seqgo_card.jpeg)
 
 Go card is the smart-card ticketing system in use in South-East Queensland (Brisbane), Australia. The system is designed by [[Cubic (Nextfare)|Cubic Nextfare MFC]], and it is used on Translink services.
 
