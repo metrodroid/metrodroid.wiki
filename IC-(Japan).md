@@ -13,7 +13,7 @@ Name          | Serial<br>Prefix | Issuer
 ------------------------ | -- | --------
 **Hayakaken (はやかけん)** | FC | Fukuoka City Transportation Bureau
 **ICOCA (イコカ)**        | JW | JR West (Kansai region)
-**Kitaca (キタカ)**       | ?  | JR Hokkaidō
+**Kitaca (キタカ)**       | JH | JR Hokkaidō
 **manaca (マナカ)**       | ?  | non-JR operators in Nagoya
 **nimoca (ニモカ)**       | NR | Nishi-Nippon Railroad (Fukuoka)
 **PASMO (パスモ)**        | PB | non-JR operators in Tokyo
