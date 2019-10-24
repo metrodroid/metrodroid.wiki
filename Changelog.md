@@ -2,7 +2,7 @@
 
 **In development**
 
-* Adds support for [iOS 13](https://www.metrodroid.org/metrodroid/ios) :iphone: (on iPhone 7 and later) and an experimental Java SE CLI :coffee:
+* Adds support for [iOS 13](https://www.metrodroid.org/metrodroid/ios) :iphone: (on iPhone 7 and later) and [an experimental Java SE CLI](https://github.com/metrodroid/metrodroid/tree/master/jvmcli) :coffee:
 * Adds support for [blue HSL cards](https://github.com/metrodroid/metrodroid/pull/539), [Waltti](https://github.com/metrodroid/metrodroid/pull/588) :finland:
 * Adds support for [Cifial cards](https://github.com/metrodroid/metrodroid/pull/623)
 * Adds support for reading serial number of [Fribourg TPF card](https://github.com/metrodroid/metrodroid/pull/615) :switzerland:
