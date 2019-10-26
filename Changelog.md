@@ -6,7 +6,7 @@
 * Adds support for [blue HSL cards](https://github.com/metrodroid/metrodroid/pull/539), [Waltti](https://github.com/metrodroid/metrodroid/pull/588) :finland:
 * Adds support for [Cifial cards](https://github.com/metrodroid/metrodroid/pull/623)
 * Adds support for reading serial number of [Fribourg TPF card](https://github.com/metrodroid/metrodroid/pull/615) :switzerland:
-* Adds translations for Brazillian Portuguese (@MarlonColhado), ... **(TODO add other new langs)**
+* Adds translations for Brazillian Portuguese (@MarlonColhado)
 * [Fix null trips with SLaccess](https://github.com/metrodroid/metrodroid/pull/578)
 * [Fix issue where Amiibo would not be detected on some devices](https://github.com/metrodroid/metrodroid/pull/533)
 * [Fix issue where currency values could not be read by a screen reader](https://github.com/metrodroid/metrodroid/pull/574)
@@ -15,7 +15,7 @@
 * [Fix zero-date transactions on Troika](https://github.com/metrodroid/metrodroid/pull/541)
 * [Fix layouts with right-to-left languages](https://github.com/metrodroid/metrodroid/pull/573)
 * Fixes a couple of crash bugs impacting Android v4.3 and earlier (Jelly Bean)
-* Adds new data for Adelaide Metrocard, Bonobus, Compass, Gautrain, Lisboa Viva, Rav-Kav, RicaricaMi, ORCA, OùRA and  Touch 'n' Go
+* Adds new data for Adelaide Metrocard, Bonobus, Compass, Gautrain, Lisboa Viva, Rav-Kav, RicaricaMi, ORCA, OùRA and Touch 'n' Go
 * [Localize Umarsh region codes](https://github.com/metrodroid/metrodroid/pull/549)
 * [Adds support for MIFARE Plus cards](https://github.com/metrodroid/metrodroid/pull/579) (requires encryption keys)
 * [Supported cards list now grouped by region](https://github.com/metrodroid/metrodroid/pull/590)
