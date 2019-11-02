@@ -1,6 +1,6 @@
 ## 3.0.0
 
-**In development**
+**Beta rollout in Google Play Store (2019-11-02).**
 
 * Adds support for [iOS 13](https://www.metrodroid.org/metrodroid/ios) :iphone: (on iPhone 7 and later) and [an experimental Java SE CLI](https://github.com/metrodroid/metrodroid/tree/master/jvmcli) :coffee:
 * Adds support for [blue HSL cards](https://github.com/metrodroid/metrodroid/pull/539), [Waltti](https://github.com/metrodroid/metrodroid/pull/588) :finland:
@@ -25,8 +25,6 @@
 * Improves parsing of Bonobus and Lisboa Viva cards
 
 ## 2.9.43
-
-**Beta rollout in Google Play Store (2019-07-20).**
 
 **100% Production rollout in Google Play Store (2019-07-28).**
 
