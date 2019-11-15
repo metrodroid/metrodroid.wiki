@@ -1,5 +1,7 @@
 ## 3.0.0
 
+**10% Production rollout in Google Play Store (2019-11-16).**
+
 **Beta rollout in Google Play Store (2019-11-02).**
 
 * Adds support for [iOS 13](https://www.metrodroid.org/metrodroid/ios) :iphone: (on iPhone 7 and later) and [an experimental Java SE CLI](https://github.com/metrodroid/metrodroid/tree/master/jvmcli) :coffee:
