@@ -1,6 +1,6 @@
 ## 3.0.0
 
-**10% Production rollout in Google Play Store (2019-11-16).**
+**100% Production rollout in Google Play Store (2019-11-25).**
 
 **Beta rollout in Google Play Store (2019-11-02).**
 
