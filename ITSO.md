@@ -1,4 +1,4 @@
-ITSO is a national railcard system used in the United Kingdom.  It is a different system to [[Oyster]] (used in London).
+ITSO is a national smart card system used in the United Kingdom.  It is a different system to [[Oyster]] (used in London).
 
 Specifications are available here, but some sections are only available under NDA: https://www.itso.org.uk/services/specification-resources/the-itso-specification/itso-technical-specification/
 
