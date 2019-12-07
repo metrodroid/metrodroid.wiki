@@ -1,4 +1,4 @@
-![Myki card image](https://raw.githubusercontent.com/micolous/metrodroid/master/src/main/res/drawable-hdpi/myki_card.png)
+![Myki card image](https://raw.githubusercontent.com/metrodroid/metrodroid/master/cardimages/android/drawable-hdpi/myki_card.png)
 
 Myki is the smart-card ticketing system in use in the state of Victoria, Australia. It is operated by PTV.
 
