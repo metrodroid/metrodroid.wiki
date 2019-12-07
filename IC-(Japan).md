@@ -57,22 +57,29 @@ The following information is based on information from Dennosuke, and guisa's pa
 
 In general, Suica/ICOCA/PiTaPa/PASMO/TOICA are the same format.  Suica contains two service codes: entrance/exit records and history. The following explanation refers only to the history. The service code is 0x090f (In IruCa the system code changes to 0xde80, but the format is basically the same as those of Suica.)
 
-### Service 0x90f (History)
+### Service 0x090f (History)
 
+Each 16 byte block consists of:
 
-Each entry is 16 bytes. The format is as follows.
+First | Last | Length | Field description | Pre-conditions
+------|------|--------|-------------------|-----
+0     | 0    | 1      | Terminal type (see below)
+1     | 1    | 1      | Processing type (see below)
+2     | 2    | 1      | _unknown_, WDIC says: settlement type
+3     | 3    | 1      | _unknown_, WDIC says: entrance/exit type
+4     | 5    | 2      | Transaction date (7 bit year, 4 bit month, 5 bit day); January = 1
+6     | 7    | 2      | _not used_ | **terminal type** `0x02`
+6     | 7    | 2      | Bus line code | **terminal type** `0x05`
+6     | 7    | 2      | Transaction time (5 bit hour, 6 bit minute) | **terminal type** `0xc7` or `0xc8`
+6     | 7    | 2      | Entry rail line code (1 byte) and station code (1 byte) | **otherwise** 
+8     | 9    | 2      | _not used_ | **terminal type** `0x02`, `0x03`, `0x07`, `0x08`, `0x12 - 0x15`, `0xc7` or `0xc8`
+8     | 9    | 2      | Bus stop code | **terminal type** `0x05`
+8     | 9    | 2      | Exit rail line code (1 byte) and station code (1 byte) | **otherwise**
+10    | 11   | 2      | Balance in JPY (little endian)
+12    | 12   | 1      | _unknown_
+13    | 14   | 2      | Transaction sequence
+15    | 15   | 1      | Region code (for railway stations)
 
-* 0: Terminal Type
-* 1: Processing
-* 2-3: ??
-* 4-5:  Date (first 7 bits are year, next 4 are month, remaining 5 are day)
-* 6 : Entered LineCode
-* 7 : Entered Station Order
-* 8 : Exited LineCode
-* 9 : Exited Station Order
-* 10-11: Balance (little endian)
-* 12-14: Serial Number
-* 15: Region
 
 Only the balance is little endian, so please be cautious.
 
@@ -137,17 +144,22 @@ Processing values are as follows
 
 ### Service 0x108f (Taps log)
 
-This is in service code 108f. Typically 3 entries.
+Typically 3 blocks (entries).
 
-byte 0, nibble 0: 2 = tap off, 0xa=tap on
-byte 0, nibble 1: unknown 
-byte 1: unknown. looks like zero 
-bytes 2,3: station (line/order)
-byte 4: 0x20=tap off, 0x10=tap on
-byte 5: unknown
-bytes 6,7: date
-bytes 8,9: time, in BCD as HHMM
-bytes 10,11: fare on tap off, zero on tap on
+Each 16 byte block consists of:
+
+First | Last | Length | Field description 
+------|------|--------|------------------
+0     | 0    | 1      | bit `0x80` high = tap on, low = tap off, other bits unknown
+1     | 1    | 1      | _unknown_ (zero)
+2     | 3    | 2      | Rail line code
+4     | 4    | 1      | **only for JR East** 0x20=tap off, 0x10=tap on
+5     | 5    | 1      | _unknown_
+6     | 7    | 2      | Transaction date (same as in service 0x090f)
+8     | 8    | 1      | Transaction hour (binary-coded decimal)
+9     | 9    | 1      | Transaction minute (binary-coded decimal)
+10    | 11   | 2      | Fare in JPY (little endian)
+
 
 ## Station Code/Store Code
 
@@ -160,7 +172,7 @@ Station name can be looked up via AreaCode, LineCode and StationCode. In this ca
 
 * over 0x7f : 0 (JR Line)
 * over 0x80 and region is 0: 1 (Kanto (East Japan) public/private railway)
-* over 0x80 and region is 1: 2 (Kansai  (West Japan) public/private railway)
+* over 0x80 and region is 1: 2 (Kansai (West Japan) public/private railway)
  
 ### Store Name
 
