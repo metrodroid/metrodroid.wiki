@@ -42,16 +42,18 @@ List of known system codes:
 System code | Function
 ----------- | ------------------
 `0x__ff`    | 🈯️ :asterisk: _reserved_ (used as a wildcard in Polling commands)
-`0x0003`    | [[IC (Japan)]]
+`0x0003`    | [[IC (Japan)]] _(all variants)_
 `0x04c0`    | [[Edy]] (to be confirmed, contains no services)
 `0x12fc`    | 🈯️ NDEF (NFC Data Exchange Format)
 `0x4___`    | 🈯️ HCE-F (Host Card Emulation)
 `0x8005`    | [[first-generation Shenzhen Tong\|Octopus]]
 `0x8008`    | [[Octopus]]
+`0x86a7`    | [[Suica\|IC (Japan)]] (not present on other [[IC\|IC (Japan)]] cards)
 `0x88b4`    | 🈯️ FeliCa Lite
 `0x90b7`    | [[Kartu Multi-Trip]]
+`0x927a`    | [[Hayakaken\|IC (Japan)]] (not present on other [[IC\|IC (Japan)]] cards)
 `0xaa__`    | 🈯️ JIS X 6319-4:2016
-`0xfe00`    | 🈯️ FeliCa Networks Common Area, [[Edy]]
+`0xfe00`    | 🈯️ FeliCa Networks Common Area, [[Edy]], [[IC (Japan)]]
 `0xfee1`    | 🈯️ FeliCa Plug
 `0xff__`    | :asterisk: _reserved_ (used as a wildcard in Polling commands)
 
