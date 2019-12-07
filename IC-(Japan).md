@@ -92,27 +92,36 @@ In the case of sales of goods or buses, the format changes in the following ways
 
 The terminal type values are as follows:
 
-* 3: Fare Adjustment Machine
-* 4: Portable Terminal
-* 5: vehicle terminal
-* 7: Ticket Machine
-* 8: Ticket Machine
-* 9: Deposit Machine
-* 18: Ticket Machine
-* 20: Ticket Machine, etc.
-* 21: Ticket Machine, etc.
-* 22: Ticket Gate
-* 23: Simple Ticket Gate
-* 24,25: Booth Terminal
-* 26: Ticket Gate Terminal
-* 27: Cellular Phone
-* 28: Connection Adjustment Machine
-* 29: Transfer Adjustment Machine
-* 31: Simple Deposit Machine
-* 70: VIEW ALTTE
-* 72: VIEW ALTTE
-* 199: Sale of Goods Terminal
-* 200: Vending Machine
+Code   | Terminal Type
+-------|------------------
+`0x03` | [Fare adjustment machine](https://matcha-jp.com/en/833)
+`0x04` | Portable
+`0x05` | Vehicle (bus)
+`0x07` | Ticket machine
+`0x08` | Ticket machine
+`0x09` | Quick refill machine (SMART ICOCA? nimoca point exchange machine?)
+`0x12` | Tokyo Monorail ticket machine (or automatic ticket vending machines?)
+`0x13` | Ticket machine, etc
+`0x14` | Ticket machine, etc (maybe station ticket counter?)
+`0x15` | Ticket machine, etc (maybe commuter pass vending machine)
+`0x16` | Turnstile (automatic ticket gate?)
+`0x17` | Ticket validator (simple ticket gate?)
+`0x18` | Ticket booth
+`0x19` | Ticket office (Green Window)
+`0x1a` | Ticket gate terminal ??
+`0x1b` | Mobile phone (PaSoRi?)
+`0x1c` | Connection adjustment machine
+`0x1d` | Transfer adjustment machine
+`0x1f` | Simple deposit machine
+`0x20` | (window terminal / meitetsu?)
+`0x21` | (checkout machine?)
+`0x22` | (window processing machines? simple ticket gates? busses?)
+`0x23` | (shinkansen ticket gate?)
+`0x24` | (in-car supplement ticket issuing machine?)
+`0x46` | [VIEW ALTTE](https://www.jreast.co.jp/card/guide/atm/) (ATM)
+`0x48` | [VIEW ALTTE](https://www.jreast.co.jp/card/guide/atm/) (ATM)
+`0xc7` | Point of sales (also taxis?)
+`0xc8` | Vending machine
 
 Processing values are as follows
 
