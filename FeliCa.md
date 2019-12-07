@@ -23,16 +23,40 @@ IDm is similar to a UID on other cards:
 
 First | Last | Length | Description
 ----- | ---- | ------ | ------------------------
-0     | 1    | 2      | Manufacturer code *️⃣ 
+0     | 1    | 2      | Manufacturer code :asterisk:
 2     | 7    | 6      | Card identification number
 
-* *️⃣ the upper 4 bits of the 0th byte of the IDm indicates the _system code index_
+* :asterisk: the upper 4 bits of the 0th byte of the IDm indicates the _system code index_
 
 ### Systems
 
-_System codes_ are 2 bytes.  The [FeliCa user's manual][felica-manual] declares several reserved system codes.
+_System codes_ are 2 bytes, and are centrally assigned by Sony.  _Systems_ have a _physical index_ and a _logical naming_.  A card may have more than one system code.
 
-_Systems_ have a _physical index_ and a _logical naming_.
+System codes on a card can be discovered by:
+
+* _Polling_ using a wildcard (`0xffff`, `0x__ff` or `0xff__`) and then using _Request System Code_
+* _Polling_ with an explicit, desired system code
+
+List of known system codes:
+
+System code | Function
+----------- | ------------------
+`0x__ff`    | 🈯️ :asterisk: _reserved_ (used as a wildcard in Polling commands)
+`0x0003`    | [[IC (Japan)]]
+`0x12fc`    | 🈯️ NDEF (NFC Data Exchange Format)
+`0x4___`    | 🈯️ HCE-F (Host Card Emulation)
+`0x8005`    | [[first-generation Shenzhen Tong\|Octopus]]
+`0x8008`    | [[Octopus]]
+`0x88b4`    | 🈯️ FeliCa Lite
+`0x90b7`    | [[Kartu Multi-Trip]]
+`0xaa__`    | 🈯️ JIS X 6319-4:2016
+`0xfe00`    | 🈯️ FeliCa Networks Common Area, [[Edy]]
+`0xfee1`    | 🈯️ FeliCa Plug
+`0xff__`    | :asterisk: _reserved_ (used as a wildcard in Polling commands)
+
+* 🈯️ [reserved in FeliCa Technology Code Descriptions][felica-code-descriptions]
+* :asterisk: wildcard in Polling command per [FeliCa User's Manual, Excerpted Edition, Section 4.4.2, Special Instructions][felica-manual]
+* all other codes are observed in the wild
 
 ### Services
 
@@ -63,26 +87,26 @@ _Services_ have both a _physical index_ and _logical naming_. The 0th _physical_
 * ◀️ indicates a response sent by the card
 * `D` indicates a command supported by `DES` and `AES/DES` card
 * 🅰️ indicates a command supported by `AES` and `AES/DES` card
-* *️⃣ indicates a command supported by all cards
+* :asterisk: indicates a command supported by all cards
 * References are to [FeliCa User's Manual, Excepted Edition][felica-manual] where available
 * "redacted" indicates that the documentation is only in the full FeliCa User's manual, not the excerpted edition
 
 Code   | Dir. | Sup. | Description | Reference
 ------ | ---- | ---- | ----------- | ---------
-`0x00` | ▶️    | *️⃣   | Polling     | 4.4.2
-`0x01` | ◀️    | *️⃣   | Polling     | 4.4.2
-`0x02` | ▶️    | *️⃣   | Request service | 4.4.3
-`0x03` | ◀️    | *️⃣   | Request service | 4.4.3
-`0x04` | ▶️    | *️⃣   | Request response | 4.4.4
-`0x05` | ◀️    | *️⃣   | Request response | 4.4.4
-`0x06` | ▶️    | *️⃣   | Read | 4.4.5
-`0x07` | ◀️    | *️⃣   | Read | 4.4.5
-`0x08` | ▶️    | *️⃣   | Write | 4.4.6
-`0x09` | ◀️    | *️⃣   | Write | 4.4.6
-`0x0a` | ▶️    | *️⃣   | Search service code | 4.4.7 (redacted)
-`0x0b` | ◀️    | *️⃣   | Search service code | 4.4.7 (redacted)
-`0x0c` | ▶️    | *️⃣   | Request system code | 4.4.8
-`0x0d` | ◀️    | *️⃣   | Request system code | 4.4.8
+`0x00` | ▶️    | :asterisk: | Polling     | 4.4.2
+`0x01` | ◀️    | :asterisk: | Polling     | 4.4.2
+`0x02` | ▶️    | :asterisk: | Request service | 4.4.3
+`0x03` | ◀️    | :asterisk: | Request service | 4.4.3
+`0x04` | ▶️    | :asterisk: | Request response | 4.4.4
+`0x05` | ◀️    | :asterisk: | Request response | 4.4.4
+`0x06` | ▶️    | :asterisk: | Read | 4.4.5
+`0x07` | ◀️    | :asterisk: | Read | 4.4.5
+`0x08` | ▶️    | :asterisk: | Write | 4.4.6
+`0x09` | ◀️    | :asterisk: | Write | 4.4.6
+`0x0a` | ▶️    | :asterisk: | Search service code | 4.4.7 (redacted)
+`0x0b` | ◀️    | :asterisk: | Search service code | 4.4.7 (redacted)
+`0x0c` | ▶️    | :asterisk: | Request system code | 4.4.8
+`0x0d` | ◀️    | :asterisk: | Request system code | 4.4.8
 `0x10` | ▶️    | `D`  | Authentication 1 | 4.4.9 (redacted)
 `0x11` | ◀️    | `D`  | Authentication 1 | 4.4.9 (redacted)
 `0x12` | ▶️    | `D`  | Authentication 2 (DES) | 4.4.10 (redacted)
@@ -140,6 +164,7 @@ First | Last | Length | Description
 
 
 [felica-manual]: https://www.sony.net/Products/felica/business/tech-support/data/card_usersmanual_2.02.pdf
+[felica-code-descriptions]: https://www.sony.net/Products/felica/business/tech-support/data/M619_FeliCaTechnologyCodeDescriptions_1.4e.pdf
 [tt3.py]: https://github.com/nfcpy/nfcpy/blob/master/src/nfc/tag/tt3.py
 [tt3_sony.py]: https://github.com/nfcpy/nfcpy/blob/master/src/nfc/tag/tt3_sony.py
 
