@@ -43,6 +43,7 @@ System code | Function
 ----------- | ------------------
 `0x__ff`    | 🈯️ :asterisk: _reserved_ (used as a wildcard in Polling commands)
 `0x0003`    | [[IC (Japan)]]
+`0x04c0`    | [[Edy]] (to be confirmed, contains no services)
 `0x12fc`    | 🈯️ NDEF (NFC Data Exchange Format)
 `0x4___`    | 🈯️ HCE-F (Host Card Emulation)
 `0x8005`    | [[first-generation Shenzhen Tong\|Octopus]]
