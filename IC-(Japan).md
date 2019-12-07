@@ -3,6 +3,8 @@
 
 **IC** (**I**ntelligent **C**ard) is a [network of interoperable pre-paid transit cards used across Japan](https://www.jnto.go.jp/eng/arrange/transportation/ic_card.html), promoted by [Japan Railways Group (JR) companies](https://en.wikipedia.org/wiki/Japan_Railways_Group) and other local operators.  Complete interoperability started on 2013-03-23.
 
+This is also known as **Cybernet Standard** (サイバネ規格).
+
 All cards use [[Sony FeliCa|FeliCa]] media.
 
 > **Note:** There are also [other Japanese cards](https://en.wikipedia.org/wiki/File:ICCard_Connection_en.svg) which cannot be used in the IC network, and are not supported by Metrodroid.
@@ -42,15 +44,21 @@ Name          | Serial<br>Prefix | Issuer
 
 ## Resources
 
+* [WDIC: Cybernet Standard](https://www.wdic.org/w/RAIL/%E3%82%B5%E3%82%A4%E3%83%90%E3%83%8D%E8%A6%8F%E6%A0%BC%20%28IC%E3%82%AB%E3%83%BC%E3%83%89%29) (Japanese)
 * [IC cards: Japan National Tourism Oragnization](https://www.jnto.go.jp/eng/arrange/transportation/ic_card.html) (English)
 
-## History blocks
 
 This page was translated from Japanese. The original version is at http://sourceforge.jp/projects/felicalib/wiki/suica
 
 The following information is based on information from Dennosuke, and guisa's package (page3.nifty.com/slokar/pasori/gsuica).
 
+
+## System 0x3
+
 In general, Suica/ICOCA/PiTaPa/PASMO/TOICA are the same format.  Suica contains two service codes: entrance/exit records and history. The following explanation refers only to the history. The service code is 0x090f (In IruCa the system code changes to 0xde80, but the format is basically the same as those of Suica.)
+
+### Service 0x90f (History)
+
 
 Each entry is 16 bytes. The format is as follows.
 
@@ -127,7 +135,7 @@ Processing values are as follows
 * 132: Payment (Third party payment)
 * 133: Payment (Third party admission payment)
 
-## Taps log
+### Service 0x108f (Taps log)
 
 This is in service code 108f. Typically 3 entries.
 
