@@ -5,6 +5,7 @@ In Metrodroid, this is used by:
 * [[Edy]] (Japan)
 * [[IC|IC (Japan)]] (Japan)
 * [[Kartu Multi-Trip]] (Indonesia)
+* [[MRT Jakarta]]
 * [[Octopus]] (Hong Kong), first-generation Shenzhen Tong
 
 [Wikipedia has more detail and a list of users][wikipedia].
@@ -43,17 +44,31 @@ System code | Function
 ----------- | ------------------
 `0x__ff`    | 🈯️ :asterisk: _reserved_ (used as a wildcard in Polling commands)
 `0x0003`    | [[IC (Japan)]] _(all variants)_
+`0x040f`    | nicepass (Japan)
 `0x04c0`    | [[Edy]] (to be confirmed, contains no services)
 `0x12fc`    | 🈯️ NDEF (NFC Data Exchange Format)
 `0x4___`    | 🈯️ HCE-F (Host Card Emulation)
 `0x8005`    | [[first-generation Shenzhen Tong\|Octopus]]
 `0x8008`    | [[Octopus]]
+`0x8074`    | Omi Railway and Bus Card (Japan)
+`0x80de`    | IruCa (Japan)
+`0x80e0`    | IC e-card (Iyo Railway, Japan)
+`0x8157`    | CI-CA (Japan), Randen (?)
+`0x8194`    | Rapica (Japan)
+`0x8287`    | NicoPa (Japan)
+`0x832c`    | ecomyca, passca (Japan)
+`0x852b`    | Waon (Japan)
+`0x862c`    | itappy (Japan)
+`0x865e`    | SAPICA (Japan)
 `0x86a7`    | [[Suica\|IC (Japan)]] (not present on other [[IC\|IC (Japan)]] cards)
 `0x88b4`    | 🈯️ FeliCa Lite
+`0x8b43`    | NORUCA (Japan)
+`0x8b98`    | Randen (Japan)
 `0x90b7`    | [[Kartu Multi-Trip]]
 `0x927a`    | [[Hayakaken\|IC (Japan)]] (not present on other [[IC\|IC (Japan)]] cards)
+`0x9373`    | [[MRT Jakarta]]
 `0xaa__`    | 🈯️ JIS X 6319-4:2016
-`0xfe00`    | 🈯️ FeliCa Networks Common Area, [[Edy]], [[IC (Japan)]]
+`0xfe00`    | 🈯️ [[FeliCa Networks]] Common Area, [[Edy]], [[IC (Japan)]]
 `0xfee1`    | 🈯️ FeliCa Plug
 `0xff__`    | :asterisk: _reserved_ (used as a wildcard in Polling commands)
 
