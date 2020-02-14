@@ -68,6 +68,7 @@ Ticketing platforms that operate in more than one country, or with more than one
 * [[Myki]] (VIC)
 * [[MyWay]] (ACT)
 * [[Opal]] (Sydney, NSW)
+* [[Queensland Driver License]]
 * [[SmartRider]] (Perth, WA)
 * [[Sydney Monorail]] _discontinued_
 * [[T-Card|T-Card (Sydney)]] _discontinued_ (Sydney, NSW)
