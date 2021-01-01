@@ -17,7 +17,7 @@ We write this software for fun (and endorphins), and release it for free.  There
 
 ...then I'm happy to work with you! :)
 
-"Reasonable effort" is _intentionally ambiguous_ -- you're not expected to be an expert right away!  Information like "card X parses as card Y but has some fault" _is helpful:_ this sort of discovery lead to implementing support for [[Transit Access Pass]] and [[Cubic Nextfare MFC]].
+"Reasonable effort" is _intentionally ambiguous_ – you're not expected to be an expert right away!  Tips like "card X parses as card Y but has some fault" _are helpful:_ this sort of discovery lead to implementing support for [[Transit Access Pass]] and [[Cubic Nextfare MFC]].
 
 ## Is a card even supportable?
 
@@ -79,11 +79,13 @@ Sometimes, you get some (small) wins in other places:
 
 Sometimes it's a mixed bag:
 
-* The **United Kingdom** has a [[national interoperability standard for railcards|ITSO]] which is **not** used by [[the largest operator|Oyster]], and supports multiple card media (making implementation complex).
+* **Russia** has two major ticket system vendors ([[Umarsh]] and [[Zolotaya Korona]]), who have very similar cards used across the country. The exceptions being [[Moscow|Troika]] and [[Saint Petersburg|Podorozhnik]], which have their own systems, and also hybrid cards that work in both cities.
 
 * **[[South Korea]]** has a national transit card system (One Card All Pass), which is implemented by **[[T-Money]]** and others.  However, the documentation is only available in Korean, and is spread between (paid) standards documents, federal legislation, and Bank of Korea publications.
 
 * **[[Snapper]]** "plus" cards implement a modified version of the South Korean **[[T-Money]]** application. This made it easier to read (after fixing some bugs), but the modifications require custom code.
+
+* The **United Kingdom** has a [[national interoperability standard for railcards|ITSO]] which is **not** used by [[the largest operator|Oyster]], and supports multiple card media (making implementation complex).
 
 ### What about standards?
 
