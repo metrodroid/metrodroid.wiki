@@ -16,6 +16,8 @@
 * MyWay: [Add support for Canberra Light Rail](https://github.com/metrodroid/metrodroid/pull/721) (thanks @micolous) :australia:
 * OVC: [Update English translation of Card types](https://github.com/metrodroid/metrodroid/pull/742/) (thanks @phcoder) :netherlands:
 * Zolotaya Korona: [Show discount types](https://github.com/metrodroid/metrodroid/pull/695) (thanks @phcoder) :ru:
+* Android: [Fix layout issues when using large fonts on Android](https://github.com/metrodroid/metrodroid/pull/745) (thanks @micolous)
+* Android: [New Material Design UI](https://github.com/metrodroid/metrodroid/pull/662) (thanks @phcoder)
 * FeliCa: [Request Specification Version during dumps](https://github.com/metrodroid/metrodroid/pull/711) (thanks @micolous)
 * JVM CLI: [Rewrite smartcard support to use a new PC/SC-based API](https://github.com/metrodroid/metrodroid/pull/714) (thanks @micolous)
 
@@ -29,7 +31,7 @@ Tooling changes:
 
 **To be merged:**
 
-* [Fix layout issues when using large fonts on Android](https://github.com/metrodroid/metrodroid/pull/745) (thanks @micolous)
+
 * Japan IC: [Attempt to identify non-Suica but IC-compatible cards](https://github.com/metrodroid/metrodroid/pull/712) (thanks @micolous) :jp:
 
 ## 3.0.0
