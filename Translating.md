@@ -180,7 +180,7 @@ Some examples of where terminology could differ between agencies:
 
 ### Translations for English dialects
 
-Metrodroid's primary language is _British_ English.  [This is different to _American_ English][ame].
+**Metrodroid's primary language is _British_ English**.  [This is different to _American_ English][ame].
 
 The way that [Android 7 and later selects between dialects][a7rr] is problematic for English -- such that if _any_ translation is present for only regional dialect (eg: `en-rUS`), it may be selected _before_ the default.
 
