@@ -30,6 +30,7 @@ Tooling changes:
 **To be merged:**
 
 * [Fix layout issues when using large fonts on Android](https://github.com/metrodroid/metrodroid/pull/745) (thanks @micolous)
+* Japan IC: [Attempt to identify non-Suica but IC-compatible cards](https://github.com/metrodroid/metrodroid/pull/712) (thanks @micolous) :jp:
 
 ## 3.0.0
 
