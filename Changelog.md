@@ -9,6 +9,7 @@
 * Add new data for Clipper [#701](https://github.com/metrodroid/metrodroid/pull/701) [#706](https://github.com/metrodroid/metrodroid/pull/706) (thanks @ejnguyen) :us:
 * Add new data for Go card [#720](https://github.com/metrodroid/metrodroid/pull/720) (thanks @micolous) :australia:
 * Add new data for Podorozhnik [#740](https://github.com/metrodroid/metrodroid/pull/740) (thanks @phcoder) :ru:
+* Amiibo: [Fix reading Amiibos that have never been written to](https://github.com/metrodroid/metrodroid/pull/733) (thanks @micolous)
 * Clipper: [Fix vehicle numbers for LRV4 Muni vehicles](https://github.com/metrodroid/metrodroid/pull/715), [show line details for Ferry trips](https://github.com/metrodroid/metrodroid/pull/726/) (thanks @ejnguyen and @stefanor) :us:
 * Go card: [Add agency names](https://github.com/metrodroid/metrodroid/pull/719) (thanks @micolous) :australia:
 * Japan IC: [Update English translations of actions](https://github.com/metrodroid/metrodroid/pull/741) (thanks @phcoder) :jp:
@@ -22,7 +23,13 @@ Tooling changes:
 
 * [Deterministically serialise MdST data](https://github.com/metrodroid/metrodroid/pull/727) (thanks @stefanor)
 * mfcdump_convert.py: [Add support for Mifare Plus 2K cards in conversion script](https://github.com/metrodroid/metrodroid/pull/724) (thanks @AetherEternity)
+* [Fix tests for Clipper](https://github.com/metrodroid/metrodroid/pull/729) (thanks @stefanor)
+* [Fix build issue on iOS](https://github.com/metrodroid/metrodroid/pull/734) (thanks @ejnguyen)
 * [Run linter checks in Travis CI](https://github.com/metrodroid/metrodroid/pull/696) (thanks @phcoder)
+
+**To be merged:**
+
+* [Fix layout issues when using large fonts on Android](https://github.com/metrodroid/metrodroid/pull/745) (thanks @micolous)
 
 ## 3.0.0
 
