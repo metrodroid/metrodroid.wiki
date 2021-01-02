@@ -1,10 +1,36 @@
+## 3.1.0
+
+**In development**
+
+* [Adds support for MRT Jakarta Multitrip cards](https://github.com/metrodroid/metrodroid/pull/713) (thanks @sybond) :indonesia:
+* [Adds support for Tampere single-use cards](https://github.com/metrodroid/metrodroid/pull/697) (thanks @phcoder) :finland:
+* [Adds support for Vladimir SitiCard](https://github.com/metrodroid/metrodroid/pull/694) (thanks @phcoder) :ru:
+* Adds new stops for Leap [#702](https://github.com/metrodroid/metrodroid/pull/702) [#709](https://github.com/metrodroid/metrodroid/pull/709) (thanks @badrpc) :ireland:
+* Add new data for Clipper [#701](https://github.com/metrodroid/metrodroid/pull/701) [#706](https://github.com/metrodroid/metrodroid/pull/706) (thanks @ejnguyen) :us:
+* Add new data for Go card [#720](https://github.com/metrodroid/metrodroid/pull/720) (thanks @micolous) :australia:
+* Add new data for Podorozhnik [#740](https://github.com/metrodroid/metrodroid/pull/740) (thanks @phcoder) :ru:
+* Clipper: [Fix vehicle numbers for LRV4 Muni vehicles](https://github.com/metrodroid/metrodroid/pull/715), [show line details for Ferry trips](https://github.com/metrodroid/metrodroid/pull/726/) (thanks @ejnguyen and @stefanor) :us:
+* Go card: [Add agency names](https://github.com/metrodroid/metrodroid/pull/719) (thanks @micolous) :australia:
+* Japan IC: [Update English translations of actions](https://github.com/metrodroid/metrodroid/pull/741) (thanks @phcoder) :jp:
+* MyWay: [Add support for Canberra Light Rail](https://github.com/metrodroid/metrodroid/pull/721) (thanks @micolous) :australia:
+* OVC: [Update English translation of Card types](https://github.com/metrodroid/metrodroid/pull/742/) (thanks @phcoder) :netherlands:
+* Zolotaya Korona: [Show discount types](https://github.com/metrodroid/metrodroid/pull/695) (thanks @phcoder) :ru:
+* FeliCa: [Request Specification Version during dumps](https://github.com/metrodroid/metrodroid/pull/711) (thanks @micolous)
+* JVM CLI: [Rewrite smartcard support to use a new PC/SC-based API](https://github.com/metrodroid/metrodroid/pull/714) (thanks @micolous)
+
+Tooling changes:
+
+* [Deterministically serialise MdST data](https://github.com/metrodroid/metrodroid/pull/727) (thanks @stefanor)
+* mfcdump_convert.py: [Add support for Mifare Plus 2K cards in conversion script](https://github.com/metrodroid/metrodroid/pull/724) (thanks @AetherEternity)
+* [Run linter checks in Travis CI](https://github.com/metrodroid/metrodroid/pull/696) (thanks @phcoder)
+
 ## 3.0.0
 
 **100% Production rollout in Google Play Store (2019-11-25).**
 
 **Beta rollout in Google Play Store (2019-11-02).**
 
-* Adds support for [iOS 13](https://www.metrodroid.org/metrodroid/ios) :iphone: (on iPhone 7 and later) and [an experimental Java SE CLI](https://github.com/metrodroid/metrodroid/tree/master/jvmcli) :coffee:
+* Adds support for [iOS 13](https://www.metrodroid.org/metrodroid/ios) :iphone: (on iPhone 7 and later) and [an experimental Java SE CLI](https://github.com/metrodroid/metrodroid/tree/master/jvmcli) :coffee:   (**note:** This is not yet available on the App Store, due to a licensing issue which is not yet resolved. If you have an iOS Developer Certificate, you should be able to deploy a build to your own device(s).)
 * Adds support for [blue HSL cards](https://github.com/metrodroid/metrodroid/pull/539), [Waltti](https://github.com/metrodroid/metrodroid/pull/588) :finland:
 * Adds support for [Cifial cards](https://github.com/metrodroid/metrodroid/pull/623)
 * Adds support for reading serial number of [Fribourg TPF card](https://github.com/metrodroid/metrodroid/pull/615) :switzerland:
