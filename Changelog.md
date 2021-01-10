@@ -12,7 +12,7 @@
 * Amiibo: [Fix reading Amiibos that have never been written to](https://github.com/metrodroid/metrodroid/pull/733) (thanks @micolous)
 * Clipper: [Fix vehicle numbers for LRV4 Muni vehicles](https://github.com/metrodroid/metrodroid/pull/715), [show line details for Ferry trips](https://github.com/metrodroid/metrodroid/pull/726/) (thanks @ejnguyen and @stefanor) :us:
 * Go card: [Add agency names](https://github.com/metrodroid/metrodroid/pull/719) (thanks @micolous) :australia:
-* Japan IC: [Update English translations of actions](https://github.com/metrodroid/metrodroid/pull/741) (thanks @phcoder) :jp:
+* Japan IC: [Update English translations of actions](https://github.com/metrodroid/metrodroid/pull/741), [identify non-Suica but IC-compatible cards](https://github.com/metrodroid/metrodroid/pull/712) (thanks @phcoder, @micolous) :jp:
 * MyWay: [Add support for Canberra Light Rail](https://github.com/metrodroid/metrodroid/pull/721) (thanks @micolous) :australia:
 * OVC: [Update English translation of Card types](https://github.com/metrodroid/metrodroid/pull/742/) (thanks @phcoder) :netherlands:
 * Zolotaya Korona: [Show discount types](https://github.com/metrodroid/metrodroid/pull/695) (thanks @phcoder) :ru:
@@ -28,11 +28,6 @@ Tooling changes:
 * [Fix tests for Clipper](https://github.com/metrodroid/metrodroid/pull/729) (thanks @stefanor)
 * [Fix build issue on iOS](https://github.com/metrodroid/metrodroid/pull/734) (thanks @ejnguyen)
 * [Run linter checks in Travis CI](https://github.com/metrodroid/metrodroid/pull/696) (thanks @phcoder)
-
-**To be merged:**
-
-
-* Japan IC: [Attempt to identify non-Suica but IC-compatible cards](https://github.com/metrodroid/metrodroid/pull/712) (thanks @micolous) :jp:
 
 ## 3.0.0
 
