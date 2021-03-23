@@ -6,17 +6,28 @@ This information is intended to help give some pointers about the actual crackin
 
 **It is not possible to crack a card with just your Android phone, as it does not permit low level access to the NFC hardware.**
 
-# Mifare Classic
+# MIFARE Classic
 
-Mifare Classic is used by many older public transit smartcard systems.
+MIFARE Classic (MFC) is used by many older public transit smartcard systems.
 
-Following cards use default keys (All-ff, All-zero, MAD or NDEF keys):
+Practical attacks against Crypto-1 (the encryption and authentication algorithm used by MIFARE Classic) have been publicly known since at least 2008, and [the manufacturer no longer recommends using these cards in "any security relevant application"](https://www.mifare.net/en/products/chip-card-ics/mifare-classic/security-statement-on-crypto1-implementations/) since 2015.
+
+**Metrodroid does not include any agency-specific keys, even static ones.**  Even when "supported", this will always come up as a "fully locked card".  You need to install keys for your card, which you get by cracking it.
+
+## Key usage by transit card
+
+### Cards that use "default" keys
+
+These cards use a "default" key, eg: all-`FF`, all-`00`, the MIFARE Application Directory (MAD) or NDEF keys.
+
 * [[BUSIT]] and [[Rotorua Smartride|BUSIT]]
 * [[TartuBus]]
 * [[SunCard]]
 * [[Selecta]]
 
-Following cards use static keys:
+### Cards that have the same keys on every card 
+
+These cards use the same key on every card in that network (ie: every [[CharlieCard]] has the same keys).
 
 * [[Metro Q]]
 * [[CharlieCard]]
@@ -36,8 +47,9 @@ Following cards use static keys:
 * [[Bonobus (Cadiz)]]
 * [[bip!]] (Santiago de Chile)
 
-Following cards use partially diversified keys. It means that some keys are diversified but at east some keys
-are static and hence they're offline crackable:
+### Cards that use partially-diversified keys
+
+Some keys are unique per-card (and you need to crack them), but at least 1 is common to every card, and therefore can be cracked offline.
 
 * [[Strelka]]
 * [[OV-chipkaart]]
@@ -48,23 +60,35 @@ are static and hence they're offline crackable:
 * [[Umarsh]] cards (but static keys are different per deployment)
 * [[Bilhete Único]]
 
-Following cards use fully diversified keys:
+### Cards that use fully-diversified keys
+
+Every card only uses keys that are unique to that card. No two cards of the same type have _any_ of the same keys, so you'll need to extract it from a reader.
 
 * [[Cubic Nextfare MFC]] including [[Go (SEQ)]], [[Transit Access Card]] and [[MspGoto]]
 * [[EasyCard]]
-* [[Touch_n_Go]]. But key diversification algorithm is known, see extra/tng2json.py file
+* [[Touch_n_Go]] (key diversification algorithm is known, see [tng2json.py](https://github.com/metrodroid/metrodroid/blob/master/extra/tng2json.py))
 
-There is a newer revision of the card, Mifare Plus, which can emulate Mifare Classic cards ~without the~ with less security flaws.  Unfortunately, there's not always an easy way to tell what card you have, so at worst you may be out some money.  On some of the transit card pages, there may be a way to check based on the appearance of the card -- but these are specific to each agency.
+## Types of MIFARE Classic cards
+
+* MIFARE Classic: the original card, which can be cracked even if you don't know any keys.
+
+* MIFARE Classic EV1 / MIFARE Plus: newer revisions, which can emulate a MIFARE Classic card. It has less security flaws (in MFC mode), but can still be cracked if you know at least 1 key (eg: sniffed from a reader).
+
+* Clone cards: there are many manufacturers of "clone" cards, most of them are not licensed by the manufacturer. Most of them don't implement countermeasures against cracking, some of them implement Crypto-1 poorly (eg: weak RNG), or have backdoors.
+
+Unfortunately, there's not always an easy way to tell what card you have, so at worst you may be out some money if you buy the wrong hardware.  On some of the transit card pages, there may be a way to check based on the appearance of the card -- but these are specific to each agency.
+
+## What you need
 
 In order to continue, you'll need a Linux computer with a libnfc-compatible NFC device.  You'll also need to be familiar with compiling software on Linux, and fetching specific git versions of things.
 
 However, if you're using the proxmark3 you can also run on non-Linux systems.
 
-In order to read Mifare Classic cards with your phone, you'll also need a phone with an NXP NFC chipset.  You can verify Mifare Classic support in Metrodroid's about screen.  If you don't have support for Mifare Classic, this exercise is pretty much pointless.
+In order to read MIFARE Classic cards with your phone, you'll also need an Android phone with an NXP NFC chipset.  You can verify MIFARE Classic support in Metrodroid's about screen.  If your phone doesn't support MIFARE Classic, or you don't have an Android device, this exercise is pretty much pointless.
 
 However, you can always still sideload card dumps onto your phone or the emulator to read them.  But this novelty is not for everyone. :neckbeard: 
 
-## Kit builds
+### Kit builds
 
 * **PN532** is the "cheap, basic and slow" option, which uses the software packages described below.
 
@@ -78,7 +102,7 @@ I've personally bought all three of these devices, and after buying the Proxmark
 
 I'd recommend trying to build the software before committing to a hardware purchase. Then you will be less frustrated if you've made the "wrong choice".
 
-### PN532 Adafruit version (57.90 USD)
+#### PN532 Adafruit version (57.90 USD)
 
 * 1 x [FTDI Serial TTL-232 USB Cable](http://adafru.it/70) = 17.95 USD
 * 1 x [PN532 NFC/RFID controller breakout board](http://adafru.it/364) = 39.95 USD
@@ -87,7 +111,7 @@ To assemble, you'll need to solder the headers for the `FTDICABLE` port of the b
 
 You may want to use a cable tie to secure the FTDI cable to the board.
 
-### PN532 Dealextreme AU direct version (25.00 USD)
+#### PN532 Dealextreme AU direct version (25.00 USD)
 
 * 1 x [DMDG 13.56MHz PN532 On-board Antenna NFC module](http://dx.com/961327954) = 20.58 USD
 * 1 x [3.3V ~ 5V USB to TTL FT232RL Module](http://dx.com/961340323) = 4.42 USD
@@ -102,7 +126,7 @@ It won't require any soldering unless you want to make it permanent.
 
 *Note:* This is for the AU direct site.  This has a 30 USD minimum order amount.  You may also find these parts on the global and other regional Dealextreme sites, but I haven't tested them.  They may have other quirks.
 
-### proxmark3 (288 USD)
+#### proxmark3 (288 USD)
 
 proxmark3 is a RFID Swiss Army Knife.  It can also be used for cracking Mifare Classic keys. This doesn't use any of the instructions described here, instead [see the proxmark3 wiki page for more information](https://github.com/Proxmark/proxmark3/wiki/Mifare%20HowTo).
 
@@ -202,7 +226,7 @@ $ ./extra/textkeys_to_farebotkeys.py keyw.txt -o keys.farebotkeys
 16 keys added
 ```
 
-You can also convert a card dump into a farebotkeys file with [mfcdump_convert.py](https://github.com/micolous/metrodroid/blob/master/extra/mfcdump_convert.py).  This will by default extract the "A" keys from a `mfc`/`mfd` dump file (from mfoc) and turn it into a farebotkeys or JSON file ([[documentation|Reverse-engineering#mfcdump_convertpy]]).
+You can also convert a card dump into a farebotkeys file with [mfcdump_convert.py](https://github.com/metrodroid/metrodroid/blob/master/extra/mfcdump_convert.py).  This will by default extract the "A" keys from a `mfc`/`mfd` dump file (from mfoc) and turn it into a farebotkeys or JSON file ([[documentation|Reverse-engineering#mfcdump_convertpy]]).
 
 ```
 $ ./extra/mfcdump_convert.py mycard.mfc -f raw-keys -o mycard.farebotkeys
