@@ -104,4 +104,4 @@ This is absent on some cards
 
 All CharlieCards appear to use the same keys.  All the keys that are used appear in some "well known key lists".
 
-Newer CharlieCards are resisted to Nested and Darkside attacks.
+Newer CharlieCards are resistant to Nested and Darkside attacks.
