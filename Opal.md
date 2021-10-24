@@ -1,4 +1,4 @@
-![Opal card image](https://raw.githubusercontent.com/micolous/metrodroid/master/src/main/res/drawable-hdpi/opal_card.png)
+![Opal card image](https://raw.githubusercontent.com/metrodroid/metrodroid/master/cardimages/android/drawable-hdpi/opal_card.png)
 
 **Opal** is the larger of the two active transit smartcard ticketing systems in Sydney, Australia (the other being [[Manly Fast Ferry]]. The system [is developed and operated by Pearl Consortium](https://web.archive.org/web/20170309235403/http://www.audit.nsw.gov.au/ArticleDocuments/228/11_Volume_Eight_2011_Public_Transport_Ticketing_Corporation.pdf.aspx?Embed=Y) ([[Cubic]], Downer EDI, Commonwealth Bank) for Transport for NSW.
 
@@ -8,7 +8,7 @@ It replaces a previous mangetic-stripe system, and the aborted [[T-Card|T-Card (
 
 **Standard Opal cards** are MIFARE DESFire EV1 cards, with the application ID `0x314553`.  All files are restricted except for file `0x7`, which is freely readable.
 
-This is different to [[Cubic Nextfare MFD]].
+This is different from [[Cubic Nextfare MFD]].
 
 The [official Android app](https://play.google.com/store/apps/details?id=au.com.opal.travel) can read these cards.
 
