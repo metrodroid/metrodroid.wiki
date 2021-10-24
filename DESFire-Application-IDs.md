@@ -23,7 +23,7 @@ DESFire ID<br>(little-endian) | MFC ID<br>([AN10787][AN10787]) | System
 `0x6013f2`      | `0x2136`    | [[HOLO]] (INIT) – Honolulu
 `0x8113f2`      | `0x2138`    | [[Ventra]] (Cubic)
 `0x9011f2`      | `0x2119`    | [[Clipper]] (Cubic)
-`0xa013f2`      | `0x213a`    | [[WAVE]] – Rhode Island
+`0xa013f2`      | `0x213a`    | [[WAVE]] (INIT) – Rhode Island
 `0xaf1122`      | `0x211a` ⛔️ | [[Leap]]
 `0xb006f2`      | `0x206b`    | [[Metrocard (Adelaide)]] (ACS)
 `0xe010f2`      | `0x210e`    | [[Hop Fastpass\|TrimetHopFastPass]]
