@@ -15,6 +15,7 @@ Name                     | Serial<br>Prefix | Issuer
 ------------------------ | -- | --------
 **Hayakaken (はやかけん)** | FC | Fukuoka City Transportation Bureau
 **ICOCA (イコカ)**        | JW | JR West (Kansai region)
+**icsca (イクスカ)**      | SK | Sendai City Transportation Bureau
 **Kitaca (キタカ)**       | JH | JR Hokkaidō
 **manaca (マナカ)**       | TP | non-JR operators in Nagoya
 **nimoca (ニモカ)**       | NR | Nishi-Nippon Railroad (Fukuoka)
@@ -22,7 +23,6 @@ Name                     | Serial<br>Prefix | Issuer
 **SUGOCA (スゴカ)**       | JK | JR Kyūshū
 **Suica (スイカ)**        | JE | JR East (Tokyo and eastern Japan)
 **TOICA (トイカ)**        | JC | JR Central
-**icsca (イクスカ)**      | SK | Sendai City Transportation Bureau
 
 **PiTaPa (ピタパ)** (Surutto Kansai Conference) is part of the IC network, but does not have an electronic money function.  Instead, it is a post-pay card where all transactions are deducted from a linked bank account at the end of each month.
 
