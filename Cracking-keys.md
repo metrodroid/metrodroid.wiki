@@ -29,13 +29,13 @@ These cards use a "default" key, eg: all-`FF`, all-`00`, the MIFARE Application 
 
 These cards use the same key on every card in that network (ie: every [[CharlieCard]] has the same keys).
 
-* [[Metro Q]]
+* [[METRO Q]]
 * [[CharlieCard]]
 * [[Troika]]
 * [[Podorozhnik]]
 * [[Zolotaya Korona]] (but exact keys differ per deployment)
 * [[Kiev Metro Card]]
-* [[Otago_Go]]
+* [[Otago GoCard]] (now superseded by the Bee Card)
 * [[MetroMoney]]
 * [[RicaricaMi]]
 * [[Tarragona]]
@@ -66,7 +66,7 @@ Every card only uses keys that are unique to that card. No two cards of the same
 
 * [[Cubic Nextfare MFC]] including [[Go (SEQ)]], [[Transit Access Card]] and [[MspGoto]]
 * [[EasyCard]]
-* [[Touch_n_Go]] (key diversification algorithm is known, see [tng2json.py](https://github.com/metrodroid/metrodroid/blob/master/extra/tng2json.py))
+* [[Touch 'n Go]] (key diversification algorithm is known, see [tng2json.py](https://github.com/metrodroid/metrodroid/blob/master/extra/tng2json.py))
 
 ## Types of MIFARE Classic cards
 
