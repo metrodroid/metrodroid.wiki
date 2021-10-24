@@ -12,8 +12,8 @@ LAX TAP uses the "mode" field to indicate the agency responsible for the service
 Code | Agency Name
 ---: | -----------
 1    | Metro (both bus and rail services)
-3    | Culver City Bus
-11   | Santa Monica Bus
+3    | Culver CityBus
+11   | Big Blue Bus (Santa Monica)
 
 ## Stop codes
 ### Metro
