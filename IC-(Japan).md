@@ -11,7 +11,7 @@ All cards use [[Sony FeliCa|FeliCa]] media.
 
 Metrodroid and many other projects refer to all of these as "Suica", but there are multiple, functionally equivalent cards:
 
-Name          | Serial<br>Prefix | Issuer
+Name                     | Serial<br>Prefix | Issuer
 ------------------------ | -- | --------
 **Hayakaken (はやかけん)** | FC | Fukuoka City Transportation Bureau
 **ICOCA (イコカ)**        | JW | JR West (Kansai region)
@@ -22,6 +22,7 @@ Name          | Serial<br>Prefix | Issuer
 **SUGOCA (スゴカ)**       | JK | JR Kyūshū
 **Suica (スイカ)**        | JE | JR East (Tokyo and eastern Japan)
 **TOICA (トイカ)**        | JC | JR Central
+**icsca (イクスカ)**      | SK | Sendai City Transportation Bureau
 
 **PiTaPa (ピタパ)** (Surutto Kansai Conference) is part of the IC network, but does not have an electronic money function.  Instead, it is a post-pay card where all transactions are deducted from a linked bank account at the end of each month.
 
