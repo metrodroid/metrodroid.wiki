@@ -13,20 +13,21 @@ DESFire ID<br>(little-endian) | MFC ID<br>([AN10787][AN10787]) | System
 `0x010000`      | n/a      | Invalid/reserved, but used by Compass DESFire and [[Breeze]] DESFire
 `0x1120ef`      | n/a      | [[HSL]]
 `0x1602a0`      | n/a      | [[ITSO]]
-`0x3010f2`      | `0x2103` | [[Orca]] (ERG)
+`0x3010f2`      | `0x2103` | [[ORCA]] (Vix/ERG)
 `0x314553`      | n/a      | [[Opal]]
 `0x31594f`      | n/a      | Oyster
 `0x422201`      | n/a      | [[IstanbulKart]]
 `0x425301`      | n/a      | Thailand BEM
 `0x5010f2`      | `0x2105` | [[Metrocard (Christchurch)]] (INIT)
 `0x5011f2`      | `0x2115` | Lítačka (HAGUESS)
+`0x6013f2`      |          | HOLO (INIT)
 `0x8113f2`      | `0x2138` | [[Ventra]] (Cubic)
 `0x9011f2`      | `0x2119` | [[Clipper]] (Cubic)
 `0xaf1122`      | `0x211a` ⛔️ | [[Leap]]
 `0xb006f2`      | `0x206b` | [[Metrocard (Adelaide)]] (ACS)
 `0xe010f2`      | `0x210e` | [[TrimetHopFastPass]]
 `0xf010f2`      | `0x210f` | [[Myki]] (2)
-`0xffffff`      | `0xffff` | Reserved, but used by [[AT HOP]], [[Nol]], [[Orca]] ...
+`0xffffff`      | `0xffff` | Reserved, but used by [[AT HOP]], [[Nol]], [[ORCA]] ...
 
 * ⛔️: There is a registered MFC Application ID, but doesn't follow [AN10787][AN10787] correctly.
 
