@@ -20,7 +20,7 @@ DESFire ID<br>(little-endian) | MFC ID<br>([AN10787][AN10787]) | System
 `0x425301`      | n/a         | [[BEM]] – Bangkok
 `0x5010f2`      | `0x2105`    | [[Metrocard (Christchurch)]] (INIT)
 `0x5011f2`      | `0x2115`    | [[Lítačka]] (HAGUESS) – Prague
-`0x6013f2`      | `0x2136`    | [[HOLO]] (INIT) – Honolulu
+`0x6013f2`      | `0x2136`    | [[HOLO]] (INIT)
 `0x8113f2`      | `0x2138`    | [[Ventra]] (Cubic)
 `0x9011f2`      | `0x2119`    | [[Clipper]] (Cubic)
 `0xa013f2`      | `0x213a`    | [[WAVE]] (INIT) – Rhode Island
