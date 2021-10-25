@@ -11,7 +11,7 @@ In bytes, big-endian
 
 Start | End | Length | Meaning
 ------|-----|--------|---------
-0     | 5   | 6      | Constant "\1TRI1\1"
+0     | 5   | 6      | Constant "TRI1"
 6     | 11  | 6      | Constant 00 0d 10 00 00 00.
 12    | 15  | 4      | MFG serial number. Engraved on the card as MFG # at the bottom in small
 16    | 26  | 11     | Zero-filled
