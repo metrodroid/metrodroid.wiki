@@ -9,7 +9,7 @@ It's a structured BER-TLV with following contents:
 
 ```
 type=66 len=19
- type=5f26 len=06 "160107"
+ type=5f26 len=06 "160107" (issue date, typically couple of month before selling date)
  type=59 len=04 "      " (4 spaces)
  type=5f28 len=03 "233" (country ID for Estonia)
  type=5f27 len=01 "1" (probably network number)
