@@ -176,10 +176,10 @@ These values are specific to T-Money, unless otherwise specified. Other users of
 
 * `0x00`: _reserved_
 * `0x01`: [Korea Financial Telecommunications and Clearings Institute](https://en.wikipedia.org/wiki/Korea_Financial_Telecommunications_%26_Clearings_Institute) (금융결제원)
-* `0x02`: A-CASH (?) (에이캐시) (Also used by [[Snapper]])
+* `0x02`: A-CASH (에이캐시) (Also used by [[Snapper]])
 * `0x03`: [Mybi](https://en.wikipedia.org/wiki/Mybi) (마이비)
 * `0x04`: _reserved_
-* `0x05`: V-Cash (?) (브이캐시)
+* `0x05`: V-Cash (브이캐시)
 * `0x06`: [Mondex Korea](https://en.wikipedia.org/wiki/Mondex) (몬덱스코리아)
 * `0x07`: [Korea Expressway Corporation](https://en.wikipedia.org/wiki/Korea_Expressway_Corporation) (한국도로공사)
 * `0x08`: [Korea Smart Card Corporation](https://en.wikipedia.org/wiki/T-money) (한국스마트카드)
@@ -194,9 +194,9 @@ These values are specific to T-Money, unless otherwise specified. Other users of
 * `0x01`: Normal (일반)
 * `0x02`: Child (어린이)
 * `0x03`: Youth (청소년) or _reserved_
-* `0x04`: "route" (?) (경로) or Youth (청소년)
+* `0x04`: Senior (경로) or Youth (청소년)
 * `0x05`: _reserved_ or Disabled (장애인)
-* `0x06`: "route" (?) (경로)
+* `0x06`: Senior (경로)
 * `0x07` - `0x0e`: _reserved_
 * `0x0f`: Test (테스트)
 * `0x11`: Bus (tollway pass)
@@ -208,8 +208,8 @@ These values are specific to T-Money, unless otherwise specified. Other users of
 * `0x10`: Disabled, basic (장애, 기본)
 * `0x11`: Disabled, companion (장애, 동반 무임)
 * `0x12` - `0x1f`: _reserved_
-* `0x20`: "Well" ?, basic (유공, 기본)
-* `0x21`: "Well" ?, companion (유공, 동반 무임)
+* `0x20`: Veteran, basic (유공, 기본)
+* `0x21`: Veteran, companion (유공, 동반 무임)
 * `0x22` - `0x2f`: _reserved_
 
 ### `TCODE` (Telecommunications carrier ID)
@@ -228,7 +228,7 @@ These values are specific to T-Money, unless otherwise specified. Other users of
 * `0x06`: [Shinhan Bank](https://en.wikipedia.org/wiki/Shinhan_Bank) (신한)
 * `0x07`: [Citibank Korea](https://en.wikipedia.org/wiki/Citibank_Korea) (씨티)
 * `0x08`: [Korea Exchange Bank](https://en.wikipedia.org/wiki/Korea_Exchange_Bank) (외환)
-* `0x09`: ?? (우리)
+* `0x09`: [Woori Bank](https://en.wikipedia.org/wiki/Woori_Bank) (우리)
 * `0x0a`: [Hana SK Card](https://en.wikipedia.org/wiki/Hana_Financial_Group) (하나 SK)
 * `0x0b`: [Hyundai Capital Services](https://en.wikipedia.org/wiki/Hyundai_Capital) (현대)
 
