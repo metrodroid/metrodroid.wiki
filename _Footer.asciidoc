@@ -1,6 +1,3 @@
 
 
-AID1005
-TUSRC
-Railway Services
-Sector 1,2,3,4,5
+Foot info.
