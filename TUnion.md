@@ -12,3 +12,9 @@ A000000632 | 010107   | 8      | E-purse
 A000000632 | 010108   | 8      | E-cash
 A000000632 | 101002   | 8      | E-cash
 A000000632 | 101002   | 8      | E-purse
+
+# E-purse
+for the E-purse file structure please see https://gitlab.t-union.com/CLperso/EP.html
+
+# E-cash
+for the E-cash file structure please see https://gitlab.t-union.com/CLperso/EC.html
