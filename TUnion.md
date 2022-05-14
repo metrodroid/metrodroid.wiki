@@ -1,1 +1,1 @@
-TUnion ticket project was launched in China Mainland in 2015. It was designed as the heritge of CityUnion which has been accepted on bus and metro in Mainland while replacing the locals such as Beijing Metro Card,CityUnion Shanghai,Shenzhen Tong and Wuhan Tong etc. 
+TUnion ticket project was launched in China Mainland in 2015. It was designed as the heritage of CityUnion which has been accepted on bus and metro in Mainland while replacing the locals such as Beijing Metro Card,CityUnion Shanghai,Shenzhen Tong and Wuhan Tong etc. 
