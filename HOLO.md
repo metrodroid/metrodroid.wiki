@@ -4,7 +4,8 @@ HOLO is a MIFARE DESFire-based public transit ticketing system on the island of 
 
 Application IDs are `0x000000` and `0x6013f2`, with two files, 0x00 (96 bytes) and 0x01 (48 bytes). Values are big-endian.
 
-MFG # (manufacturing ID) is printed small in the lower back corner, in format `1-001-101000??????-XA`.  
+MFG # (manufacturing ID) is printed small in the lower back corner, in format `1-001-101000??????-XA`. 
+ 
 Card number is printed larger at the top, in format `31059300 1 ????? ?????`. Goes along with a 3-digit security code.
 
 # File 0x00
@@ -31,6 +32,6 @@ First byte | Last byte | Length | Field description
 ----------:|----------:|-------:|-------------------------------------------
 0          | 1         | 1      | Constant `01`
 1          | 7         | 7      | Zero-filled
-8          | 11        | 4      | Unix timestamp of last tap<br>(e.g. hex `61 74 C0 54` = decimal 1635041364 = 10/24/2021 2:09:24am GMT)
+8          | 11        | 4      | Unix timestamp of last tap<br>(e.g. hex `61 74 C0 54` = decimal 1635041364 = 2021-10-24 02:09:24 UTC)
 12         | 47        | 36     | Zero-filled
 
