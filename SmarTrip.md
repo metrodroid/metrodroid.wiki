@@ -2,7 +2,7 @@
 
 There are a couple of generations of cards in use:
 
-1. Original cards (issued 1999~2012, manufactured until 2010), which don't appear to use a traditional ISO 14443 A/B modulation.
+1. Original cards (issued 1999 - 2012, manufactured until 2010), which don't appear to use a traditional ISO 14443 A/B modulation.
 
    These have a 16 digit serial number starting with `0020`, and [are no longer valid as of 2022][transition].
 
@@ -10,7 +10,7 @@ There are a couple of generations of cards in use:
 
    These cards are _unlikely to be readable with common NFC hardware in Android devices_.
 
-2. Current cards (issued 2012~) are MIFARE Plus cards in SL3 mode, which [[is unsupportable|unsupportable cards]].
+2. Current cards (issued from 2012) are MIFARE Plus cards in SL3 mode, which [[is unsupportable|unsupportable cards]].
 
    These have a 16 digit serial number starting with `0167`.
 
