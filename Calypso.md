@@ -1,4 +1,4 @@
-**Calypso** is a standard for parking and public transport ticketing, managed by the [Calypso Networks Association](https://calypsonet.org/). There are many vendors who supply compatible cards and equipment. It is used by multiple agencies around the world, mostly in western Europe:
+**Calypso** is a standard for parking and public transport ticketing, managed by the [Calypso Networks Association](https://calypsonet.org/). There are many vendors who supply compatible cards and equipment. It is used by multiple agencies, mostly in western Europe:
 
 !["Calypso around the world"](https://user-images.githubusercontent.com/246847/171804982-00164f0c-d15d-41bd-bcdd-346c377b8acd.png)
 
