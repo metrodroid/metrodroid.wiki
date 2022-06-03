@@ -1,4 +1,4 @@
-![MyWay](https://github.com/micolous/metrodroid/raw/master/src/main/res/drawable-hdpi/myway_card.png)
+![MyWay](https://github.com/micolous/metrodroid/raw/master/cardimages/android/drawable-hdpi/myway_card.png)
 
 **MyWay** is the public transit card in use in the Australian Capital Territory.  It is nearly identical to [[SmartRider]] (used in Perth, WA, AU).
 
