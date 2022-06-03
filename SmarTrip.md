@@ -1,6 +1,6 @@
 **SmarTrip** is a contactless smart card in use in Washington, DC, USA.  The system was developed by Cubic.
 
-There are a couple of generations of cards in use:
+There are a couple of generations of cards:
 
 1. Original cards (issued 1999 - 2012, manufactured until 2010), which don't appear to use a traditional ISO 14443 A/B modulation.
 
