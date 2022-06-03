@@ -1,4 +1,4 @@
-**SmarTrip** is a contactless smart card in use in Washington, DC, USA.  The system was developed by Cubic.
+**SmarTrip** is a contactless smart card in use in Washington, DC, USA.  The system was developed by [[Cubic]].
 
 There are a couple of generations of cards:
 
