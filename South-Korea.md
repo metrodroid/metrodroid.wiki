@@ -1,4 +1,4 @@
-**South Korea** uses a national interoperable transportation card system, **One Card All Pass**.
+**South Korea** uses a national interoperable transportation card system, **One Card All Pass**. In addition to public transportation fares, it can be used to pay for small retail purchases and road tolls.
 
 This is built on multiple layers:
 
