@@ -174,6 +174,8 @@ These values are specific to T-Money, unless otherwise specified. Other users of
 
 ### `IDCENTER` (Issuer ID)
 
+Values from `CFIP.ST.FINIC-2012` and `TTAK.KO 12.0240`.
+
 * `0x00`: _reserved_
 * `0x01`: [Korea Financial Telecommunications and Clearings Institute](https://en.wikipedia.org/wiki/Korea_Financial_Telecommunications_%26_Clearings_Institute) (금융결제원)
 * `0x02`: A-CASH (에이캐시) (Also used by [[Snapper]])
@@ -191,19 +193,27 @@ These values are specific to T-Money, unless otherwise specified. Other users of
 
 ### `USERCODE` (Card-holder ID)
 
-* `0x01`: Normal (일반)
-* `0x02`: Child (어린이)
-* `0x03`: Youth (청소년) or _reserved_
-* `0x04`: Senior (경로) or Youth (청소년)
-* `0x05`: _reserved_ or Disabled (장애인)
-* `0x06`: Senior (경로)
-* `0x07` - `0x0e`: _reserved_
-* `0x0f`: Test (테스트)
-* `0x11`: Bus (tollway pass)
-* `0x12`: Van (tollway pass)
-* `0xff`: Inactive (비활성)
+"Standard" here refers both `CFIP.ST.FINIC-2012` and `교통카드 관련 장비의 전국호환성 인증 - 신청 안내 매뉴얼 2014. 4`.  `TTAK.KO 12.0240` indicates some values differently – this is either an error, or something specific to those cards.
+
+Code   | Standards    | TTAK.KO 12.0240
+-------| ------------ | ----------------
+`0x01` | Normal (일반) | Normal (일반)
+`0x02` | Child (어린이) | Child (어린이)
+`0x03` | Youth (청소년) | _reserved_
+`0x04` | Senior (경로) | Youth (청소년)
+`0x05` | Disabled (장애인) | _reserved_
+`0x06` | _not indicated_ | Senior (경로)
+`0x07` - `0x0e` | _not indicated_ | _reserved_
+`0x0f` | _not indicated_ | Test (테스트)
+`0x11` | Bus (tollway pass) | _not indicated_
+`0x12` | Van (tollway pass) | _not indicated_
+`0xff` | _not indicated_ | Inactive (비활성)
+
+Other values are not indicated in any of the standards documents.
 
 ### `DISRATE` (Discount rate ID)
+
+Values from `TTAK.KO 12.0240`.
 
 * `0x10`: Disabled, basic (장애, 기본)
 * `0x11`: Disabled, companion (장애, 동반 무임)
@@ -214,11 +224,15 @@ These values are specific to T-Money, unless otherwise specified. Other users of
 
 ### `TCODE` (Telecommunications carrier ID)
 
+Values from `TTAK.KO 12.0240`.
+
 * `0x01`: [SK Telecom](https://en.wikipedia.org/wiki/SK_Telecom)
 * `0x02`: [Korea Telecom (KT)](https://en.wikipedia.org/wiki/KT_Corporation)
 * `0x03`: [LG Uplus](https://en.wikipedia.org/wiki/LG_Uplus)
 
 ### `CCODE` (Credit card / bank ID)
+
+Values from `TTAK.KO 12.0240`.
 
 * `0x01`: [KB Kookmin Bank](https://en.wikipedia.org/wiki/KB_Financial_Group_Inc) (국민)
 * `0x02`: [Nonghyup Bank](https://en.wikipedia.org/wiki/Nonghyup_Bank) (농협)
@@ -246,11 +260,13 @@ These values are specific to T-Money, unless otherwise specified. Other users of
 
   See notes below: this isn't really useful.
 
-* [TTAK.KO 12.0240](http://www.tta.or.kr/include/Download.jsp?filename=stnfile/TTAK.KO-12.0240_[2].pdf) (in Korean)
+* [TTAK.KO 12.0240](http://www.tta.or.kr/include/Download.jsp?filename=stnfile/TTAK.KO-12.0240_[2].pdf) 모바일 후불 교통카드 - Mobile Deferred Payment Traffic Card (in Korean)
 
   This describes a superset of KS X 6924 for applets to be embedded in a mobile phone SIM card (AID `d410 000030 0001 00 0001`) -- but this also describes most of the data format and command set for regular cards as well (AID `d410 000003 0001`) in Section 10 (모바일 후불 파일시스템 / `com.moiba.applet.credittransport`).
 
   Section 12 describes the Config DF (`a0000004520001`).
+
+  This disagrees with other documents about `USERCODE` values.
 
 **The KS X 6923/6924 standards documents aren't really that helpful,** and only document a handful of commands which are used for transactions (ie: you can't fetch the balance or travel history):
 
