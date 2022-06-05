@@ -90,12 +90,12 @@ First | Last | Length | Field description
 -----:|-----:|-------:|------------------------------------
 2     | 2    | 1      | Bitfield (see below)
 3     | 4    | 2      | Transaction no.
-5     | 20   | 16     | Initial Boarding Tag on record
-21    | 36   | 16     | Recent Transfer Tag on record
-37    | 38   | 2      | Total fare paid (in cents)
-39    | 40   | 2      | Default fare for current trip (in cents)
-41    | 42   | 2      | Remaining chargeable fare. (in cents)
-42    | 43   | 2      | Balance (in cents)
+5     | 18   | 14     | Initial Boarding Tag on record
+19    | 32   | 14     | Recent Transfer Tag on record
+33    | 34   | 2      | Total fare paid (in cents)
+35    | 36   | 2      | Default fare for current trip (in cents)
+37    | 38   | 2      | Remaining chargeable fare. (in cents)
+39    | 40   | 2      | Balance (in cents)
 44    | 45   | 2      | Journey no. (incremented from 0, reset when the month changes)
 46    | 46   | 1      | Zones Entered Bitfield (updated upon Tag off)
 
