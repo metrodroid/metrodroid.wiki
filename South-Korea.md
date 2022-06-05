@@ -205,9 +205,11 @@ Code   | Standards    | TTAK.KO 12.0240
 `0x06` | _not indicated_ | Senior (경로)
 `0x07` - `0x0e` | _not indicated_ | _reserved_
 `0x0f` | _not indicated_ | Test (테스트)
-`0x11` | Bus (tollway pass) | _not indicated_
-`0x12` | Van (tollway pass) | _not indicated_
+`0x11` | Bus (버스) | _not indicated_
+`0x12` | Lorry/truck (화물차) | _not indicated_
 `0xff` | _not indicated_ | Inactive (비활성)
+
+Bus and lorry/truck fare types are probably used for toll road passes.
 
 Other values are not indicated in any of the standards documents.
 
