@@ -49,6 +49,18 @@ Metrodroid tries a number of different parsers -- and sometimes you can get luck
 
 If it turns out that a reader Metrodroid _almost_ works on your city's card, then please get in touch with technical details, card dumps and travel logs.
 
+**If you want to give this a try yourself:**
+
+* A good hex editor is _essential_, such as ghex (GNOME) or [Hex Fiend](https://hexfiend.com/) (macOS).
+
+  Choose something that shows you arbitrary integer representations, such as little _and_ big-endian representations of different length integers.
+
+  Something which shows binary values will help you decode bitfields.  Something that supports arbitrary length, non-byte-aligned integers (eg: 12 bit integers) may make things easier, as it's not uncommon for data structures to be very tightly packed.
+
+* [`vbindiff`](https://www.cjmweb.net/vbindiff/) shows a diff between two binary files. This is useful for showing what changed after using a card.
+
+* This wiki has documentation about how different binary formats work.  Have a look at [[Opal]] for a simple example.
+
 ### What about ticketing system vendors?
 
 While there are a small number of vendors who offer public transport ticketing systems (eg: ACS, Cubic, ERG, INIT, Vix), each deployment has customisations for their _clients_ (that is, the transit agency).  The scope of these customisations varies depending on business requirements (eg: fare structures).
