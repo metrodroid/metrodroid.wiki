@@ -2,7 +2,7 @@
 
 There are two types of cards:
 
-* **Snapper classic**: These are MIFARE Plus SL3 cards, and [[not readable by Metrodroid|Unsupportable cards]]. These were issued before ~2015, but still usable.
+* **Snapper classic**: These are MIFARE Plus SL3 cards, and [[not readable by Metrodroid|Unsupportable cards]]. These were issued before ~2015, and [as of 2022-06-27, they're being phased out](https://www.snapper.co.nz/do-you-have-a-first-generation-snapper-card/).
 
 * **Snapper plus**: SmartMX cards with a variant of the [[T-Money application|South Korea#d4100000030001]]. These have a `+` symbol in the top right corner of the card, and are issued since ~2015.
 
@@ -85,7 +85,9 @@ Start byte | End byte | Length | Meaning
 
 * [Snapper also contributed](https://www.snapper.co.nz/snapper-going-global/) to [[Leap]]'s mobile app (Ireland) -- but these are very different card systems.
 
-* The `Snapper Feeder` (used by the MySnapper PC app) is an ACR122U USB dongle.
+* The `Snapper Feeder` (used by the MySnapper PC app) is an [ACS ACR122T USB dongle](https://www.acs.com.hk/en/products/109/acr122t-usb-tokens-nfc-reader/).
+
+  This works with [the jvmcli version of Metrodroid](https://github.com/metrodroid/metrodroid/tree/master/jvmcli) (and supports many different cards – not just Snapper) provided you've installed appropriate drivers for your system's PC/SC implementation.
 
 * The MySnapper and Snapper Mobile apps appear to proxy card communication to a remote server (over HTTP/SOAP), and then that remote server indicates some data.  There is some limited information available offline, and the Snapper Mobile app partially caches data.
 
