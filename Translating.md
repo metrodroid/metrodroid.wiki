@@ -2,40 +2,119 @@
 
 Thanks for your interest in translating Metrodroid!
 
-[Metrodroid uses Weblate to manage translations.][weblate]  In order to submit translations with Weblate, you'll need to [sign up for a Weblate account][weblate-register] -- this supports OAuth (third-party registration) with multiple services (including GitHub!)
+[Metrodroid uses Weblate to manage translations][weblate].  In order to submit translations with Weblate, you'll need to [sign up for a Weblate account][weblate-register] -- this supports OAuth (third-party registration) with multiple services (including GitHub!)
 
-The source files contain many contextual comments.  If you have any questions, please open an issue on GitHub, and we can help to figure this out.
+The source files contain many contextual comments.  If you have any questions, [please open an issue on GitHub][issues], and we can help!
 
 There are two key rules for translating:
 
-1. **Do not submit machine translations.**  Most machine translation services expressly prohibit use in this way, and this generally results in a poor quality translation.
+1. **Do not submit machine translations.**  Most machine translation services expressly prohibit use in this way, and this generally results in a low quality translation.
 
 2. **Do not update the source text through Weblate.**  Please submit a pull request through GitHub instead.
 
 The translations are divided into two components (sections):
 
-* [Market][] ([market.xml][]): These are what is submitted to the Google Play Store.
+* [Market][] ([market.xml][]): These are shown on the Google Play Store listing.
 
-* [Strings][] ([strings.xml][]): These are strings that Metrodroid itself uses.
+* [Strings][] ([strings.xml][]): These are shown in Metrodroid itself.
 
 These are explained in detail below.  There is also [some guidance for developers](#for-developers).
 
 ## Market (Google Play Store)
 
-**Source file:** [market.xml][] (this contains lots of comments!)
+**Source file:** [market.xml][]
 
-This will get updates of what the _next_ version has, before it is actually released.  The intent is that translation will be done sometime _before_ the next release is actually cut, and then when the release cut (and pushed to production), the translated strings are ready to go!
+This file is used for strings on [the Google Play store listing][play-listing]. An screenshot of the listing for "English (Australia)", with string IDs, is shown below:
 
-The [market.xml][] file contains lots of comments describing different limitations of the Play Store, and how I'd like translators to approach these strings.
+![Screenshot of Metrodroid's Google Play Store listing in English (Australia)](https://user-images.githubusercontent.com/246847/176587941-ca9a2694-a736-481b-bff7-7bab4a195796.png)
 
-To submit a translation to the Google Play store, these strings _must_ be translated at minimum:
+String | Required | Display | Maximum length | Description
+------ | -------- | -------------- | ------------ | ------
+`market_title` | Optional | One line | 50 characters | [Metrodroid's name](#metrodroids-name). Required only if it is not "Metrodroid".
+`market_short_desc` | Required | One line | 80 characters | [Short description](#short-description), shown in search results, and at the top of the listing page.
+`market_long_desc` | Required | Many lines | 4000 characters | [Long description](#long-description), shown when users expand "more info" on the listing. This contains a list of every card Metrodroid supports, and will be updated whenever there are new cards.
+`market_changelog_generic` | Required | Many lines | 500 characters | Generic release notes, used whenever there isn't something more specific.
+`market_changelog_${NUMBER}` | Nice to have | Many lines | 500 characters | Release notes for a specific version of Metrodroid. Only the entry with the _highest_ number is needed. We'll add a new entry for the next release when it is close to being ready.
 
-1. `market_title` (see also [Metrodroid's name](#metrodroids-name))
-2. `market_short_desc`
-3. `market_long_desc` (this changes whenever there is a new card)
-4. `market_changelog_generic`
+General tips:
 
-There are other `market_changelog_${number}` strings here -- only translate whatever the **highest** number is.  Don't bother translating the others, as I normally don't update _old_ releases.
+* The maximum length is a _hard limit_ enforced by the Google Play Store.
+
+* Some strings can be displayed across _many lines_. These use a literal `\n` to mark each new line. For example, `hello\nworld` becomes:
+
+  ```
+  hello
+  world
+  ```
+
+* Any line breaks in XML will be removed. You _may_ include them (for readability), they just won't be used, eg:
+
+  ```
+  First line.\n
+  Second line.\nThird line
+  also third line.\n
+  Fourth line.
+  ```
+
+* The listing only advertises reading _some_ cards. This statement is very broad: Metrodroid doesn’t work with all transit cards, it doesn’t support all card technology that an Android device may support, and phones may not support certain card types (eg: MIFARE Classic).
+
+* [market_strings.py][] renders all the `market.xml` files, and will run basic validity checks on all available languages.
+
+* You don't need to worry about creating screenshots. Metrodroid's maintainers will take care of this, and add in some examples of local cards (eg: showing Suica in Japanese).
+
+If you'd like advice about any of this, please [open an issue on GitHub][issues]. If we (the maintainers) have any issue, we can always edit or revert things.
+
+### Short description
+
+The short description in English is:
+
+> Metrodroid reads information from some NFC smartcards for public transport.
+
+Just translating this is good enough, and you can then move on to the [long description](#long-description).
+
+_Optionally,_ you can mention a widely used, local card (> 50% market share for the entire region) that Metrodroid supports. For example:
+
+> Reads information from some NFC smartcards for public transport, including Suica.
+
+This can help people find Metrodroid, but should be advertised _carefully_:
+
+* Only mention transit cards.
+
+* Only mention cards where you can _at least_ read balance information, and that the reader isn't marked as "beta". See the "Supported Cards" list in Metrodroid for details.
+
+* Avoid mentioning MIFARE Classic cards. These cards are not readable by all devices, and generally require per-card keys which we do not distribute. This can be a frustrating experience for users!
+
+* Do not mention CEPAS cards (Singapore). Not all Android devices can read them, and some cards are totally incompatible.
+
+* Do not mention specific cards if the translation is used in many countries or regions (eg: English, French, Portuguese).  However, it would be acceptable to do this for regional dialects (eg: Portuguese (Portugal)), if no other condition would prohibit it.
+
+Examples of cards that **can** be mentioned here:
+
+* Suica (Japan) may be mentioned for Japanese, because Japan’s IC system is "Suica compatible", it is the largest system in Japan, and accepted on more than 50% of all networks.
+
+Examples of cards that **should not** be mentioned here:
+
+* Opal should not be mentioned here, because it can only be used in Sydney. There are other operators in other cities of Australia where Opal _cannot_ be used, and while it _is_ the largest system, it is less than 50% of all cards in the country.
+
+* Opus should not be mentioned here, because it can only be used in Québec. There are other operators in Canada where OPUS cannot be used. Although `fr-CA` is most commonly used in Québec, French is an official language in all of Canada.
+
+* Leap should not be mentioned here, because it is in beta. Once it is out of beta, it may be mentioned in Irish and English (Ireland), as it is the national system of Ireland.
+
+* Amiibo, EMV and NDEF should not be mentioned here – they're not transit cards.
+
+### Long description
+
+The long description has a list of _every_ card Metrodroid supports, and if there are any special conditions needed to read it (such as requiring a device which supports MIFARE Classic, or requiring encryption keys) and some other caveats (eg: only the card number can be read).
+
+It also has some disclaimers and tells you were to get the source code for the app.
+
+Tips for the long description:
+
+* This list of cards is in alphabetical order in English. You should sort this appropriately for your translation.
+
+* You may promote any local cards (appropriate for the language or dialect) to the top of this list. If there are multiple local cards for the language, you can promote them all to the top, and then keep them in alphabetical order within that list.
+
+  For example, an `fr` translation (French with no dialect specified) can put cards from Francophone countries and regions at the top. A `fr-FR` translation (French in France) can put just French cards at the top.
 
 ## Strings
 
@@ -208,13 +287,14 @@ To activate a new locale, it needs to be added to `build.gradle`.
 
 ### Station, route, line and agency names
 
-Station names are stored in MdST files (see `extra/mdst/` in the source tree).  The level of localisation on them is very basic, and designates two translations:
+Station names are stored in [MdST files][mdst], and collected in the [data folder][data] of Metrodroid's source repository. We try to use GTFS and other structured data direct from the transit agency wherever possible.
+
+MdST files have very basic localisation:
 
 1. `local_name`: This is used whenever the system language matches one configured in the MdST header.
 2. `english_name`: This is used at all other times.
 
-In future, this will be extended to support more than two languages and more complex preferences.  But this relies on high quality, multi-lingual data availability (which is rare!)
-
+In future, this will be extended to support more than two languages and more complex preferences.  But this relies on high quality, multi-lingual data (which is rare!)
 
 [weblate]: https://hosted.weblate.org/engage/metrodroid/
 [weblate-register]: https://hosted.weblate.org/accounts/register/
@@ -228,3 +308,8 @@ In future, this will be extended to support more than two languages and more com
 [ame]: https://en.wikipedia.org/wiki/Comparison_of_American_and_British_English
 [green-window]: https://en.wikipedia.org/wiki/MARS_(ticket_reservation_system)
 [transliterated]: https://en.wikipedia.org/wiki/Transliteration
+[play-listing]: https://support.google.com/googleplay/android-developer/answer/9859152?hl=en#store_listing&zippy=%2Cproduct-details
+[market_strings.py]: https://github.com/micolous/metrodroid/blob/master/extra/market_strings.py
+[issues]: https://github.com/metrodroid/metrodroid/issues
+[mdst]: https://github.com/micolous/metrodroid/blob/master/extra/mdst/
+[data]: https://github.com/micolous/metrodroid/blob/master/data/
