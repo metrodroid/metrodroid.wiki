@@ -96,8 +96,9 @@ First | Last | Length | Field description
 35    | 36   | 2      | Default fare for current trip (in cents)
 37    | 38   | 2      | Remaining chargeable fare. (in cents)
 39    | 40   | 2      | Balance (in cents)
-44    | 45   | 2      | Journey no. (incremented from 0, reset when the month changes)
-46    | 46   | 1      | Zones Entered Bitfield (updated upon Tag off)
+41    | 42   | 2      | Date (days since Jan 1, 1994)
+43    | 44   | 2      | Journey no. (incremented from 0, reset when the month changes)
+45    | 45   | 1      | Zones Entered Bitfield (updated upon Tag off) (Each bit represents a zone, bit0 = Zone 1, bit1 = Zone 2, etc)
 
 ### Latest transaction bitfield
 
