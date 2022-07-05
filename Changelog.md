@@ -5,7 +5,8 @@
 This list of changes is not yet complete: https://github.com/metrodroid/metrodroid/pulls?q=is%3Apr+is%3Amerged+created%3A%3E%3D2020-01-01
 
 * [Adds support for ATTO.uz cards](https://github.com/metrodroid/metrodroid/pull/803) (thanks @phcoder) :uzbekistan:
-* [Adds support for Kyiv Digital cards](https://github.com/metrodroid/metrodroid/pull/798) (thanks @phcoder) :ukraine:
+* [Adds support for HOLO cards](https://github.com/metrodroid/metrodroid/pull/800) (thanks @ninjas28 and @frozenpandaman) :us:
+* [Adds support for Kyiv Digital cards and NDEF](https://github.com/metrodroid/metrodroid/pull/798) (thanks @phcoder) :ukraine:
 * [Adds support for MRT Jakarta Multitrip cards](https://github.com/metrodroid/metrodroid/pull/713) (thanks @sybond) :indonesia:
 * [Adds support for Tampere single-use cards](https://github.com/metrodroid/metrodroid/pull/697) (thanks @phcoder) :finland:
 * [Adds support for Vladimir SitiCard](https://github.com/metrodroid/metrodroid/pull/694) (thanks @phcoder) :ru:
@@ -15,10 +16,12 @@ This list of changes is not yet complete: https://github.com/metrodroid/metrodro
 * Add new data for Podorozhnik [#740](https://github.com/metrodroid/metrodroid/pull/740) (thanks @phcoder) :ru:
 * Amiibo: [Fix reading Amiibos that have never been written to](https://github.com/metrodroid/metrodroid/pull/733) (thanks @micolous)
 * Clipper: [Fix vehicle numbers for LRV4 Muni vehicles](https://github.com/metrodroid/metrodroid/pull/715), [show line details for Ferry trips](https://github.com/metrodroid/metrodroid/pull/726/) (thanks @ejnguyen and @stefanor) :us:
+* EMV HCE: [Detect Android-emulated cards, fix dumping from Google Pay, fix parsing bug](https://github.com/metrodroid/metrodroid/pull/809) (thanks @micolous)
 * Go card: [Add agency names](https://github.com/metrodroid/metrodroid/pull/719) (thanks @micolous) :australia:
 * Japan IC: [Update English translations of actions](https://github.com/metrodroid/metrodroid/pull/741), [identify non-Suica but IC-compatible cards](https://github.com/metrodroid/metrodroid/pull/712) (thanks @phcoder, @micolous) :jp:
+* LAX TAP: [Update card graphic with new design](https://github.com/metrodroid/metrodroid/pull/773) (thanks @frozenpandaman) :us:
 * MyWay: [Add support for Canberra Light Rail](https://github.com/metrodroid/metrodroid/pull/721) (thanks @micolous) :australia:
-* ORCA: [Adds support for lines](https://github.com/metrodroid/metrodroid/pull/774) (thanks @ninjas28) :us:
+* ORCA: [Adds support for lines](https://github.com/metrodroid/metrodroid/pull/774) and [Seattle Light Rail](https://github.com/metrodroid/metrodroid/pull/764) (thanks @ninjas28) :us:
 * OVC: [Update English translation of Card types](https://github.com/metrodroid/metrodroid/pull/742/) (thanks @phcoder) :netherlands:
 * Zolotaya Korona: [Show discount types](https://github.com/metrodroid/metrodroid/pull/695) (thanks @phcoder) :ru:
 * Android: [Fix layout issues when using large fonts on Android](https://github.com/metrodroid/metrodroid/pull/745) (thanks @micolous)
@@ -26,6 +29,8 @@ This list of changes is not yet complete: https://github.com/metrodroid/metrodro
 * Android: Fix mapping provider (thanks @micolous) 🗺️ 
 * FeliCa: [Request Specification Version during dumps](https://github.com/metrodroid/metrodroid/pull/711) (thanks @micolous)
 * JVM CLI: [Rewrite smartcard support to use a new PC/SC-based API](https://github.com/metrodroid/metrodroid/pull/714) (thanks @micolous)
+* JVM CLI: [Localize the CLI](https://github.com/metrodroid/metrodroid/pull/801) (thanks @phcoder)
+* [Fix importing MCT files with unauthorised sectors](https://github.com/metrodroid/metrodroid/pull/780) (thanks @phcoder)
 
 Tooling changes:
 
@@ -34,6 +39,7 @@ Tooling changes:
 * [Fix tests for Clipper](https://github.com/metrodroid/metrodroid/pull/729) (thanks @stefanor)
 * [Fix build issue on iOS](https://github.com/metrodroid/metrodroid/pull/734) (thanks @ejnguyen)
 * [Run linter checks in Travis CI](https://github.com/metrodroid/metrodroid/pull/696) (thanks @phcoder)
+* [Fix several test failures](https://github.com/metrodroid/metrodroid/pull/810) (thanks @micolous)
 
 ## 3.0.0
 
