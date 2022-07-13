@@ -15,6 +15,7 @@ Confirmed:
 * Siticard (Nizhniy Novgorod)
 * Kirov
 * Strizh (Izhevsk)
+* Omka (Omsk)
 
 
 Likely:
@@ -36,7 +37,6 @@ Likely:
 * Novosibirsk (Новосибирск)
 * Orlovskaya oblast' (Орловская область)
 * Tobolsk (Тобольск)
-* Omsk (Омск)
 * Barnaul (Барнаул)
 * Ryazan (Рязань)
 * Volgograd (Волгоград)
