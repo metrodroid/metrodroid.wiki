@@ -94,7 +94,7 @@ Everything is big-endian
 | 16        | 23      | 8              | ??
 | 24        | 47      | 24             | Machine ID
 | 48        | 63      | 16             | Last refill date
-| 64        | 64      | 1              | ??
+| 64        | 64      | 1              | Terminal flag
 | 65        | 79      | 15             | Balance, in trips or rubles
 | 80        | 87      | 8              | ??
 | 88        | 127     | 24             | Hash
