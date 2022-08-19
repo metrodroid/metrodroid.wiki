@@ -20,6 +20,18 @@ Other applications which "read" Myki cards on Android, like [Myki Plus](http://m
 
 Further reading about the format of the cards can be found at: https://matt.bionicmessage.net/blog/2013/02/17/Frequently%20asked%20questions%20about%20NFC%20and%20myki%20cards
 
+### Efforts to reverse engineer PTV services
+
+While the card number is currently the only available information, an effort to reverse engineer the PTV app and web services has yielded a little more insight into the system.
+
+It appears that the keys for the card are securely delivered via the PTV API (based on research from the PTV Android app).
+
+Account information is delivered via the PTV API (the endpoint appears to be `/ticketing`).
+
+Additional research is currently stunted due to certificate pinning barring Charles Proxy from peering into the decryption key requests.
+
+However, since the app’s ‘instant top up’ is known to write to the card, there is a strong possibility that write key(s) are being transmitted to the PTV app (similar to the vending machines at stations).
+
 ### Google Pay virtual cards
 
 This uses MIFARE2GO to emulate a DESFire card that is triggered by a custom AID.
