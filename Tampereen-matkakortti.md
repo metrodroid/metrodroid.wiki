@@ -40,7 +40,9 @@ Start (byte) | Length (bytes) | Meaning
 6            |              2 | High 11 bits: time as number of minutes since UTC midnight. Low 5 bits: event code
 8            |              2 | Fare
 10           |              2 | High 14 bits: route number, low 2 bits: ???
-12           |              3 | ??? Flags
+12           |              1 | ???
+13           |              1 | High nibble: number of passengers. Low nibble:??
+14           |              1 | ??
 15           |              1 | CRC-8-maxim of the record
 
 Route numbers:
