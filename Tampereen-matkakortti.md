@@ -8,7 +8,7 @@ It has 3 applications:
 Main application files:
 
 * File `1`. This is a value file with value being balance in cents. No longer used
-* File `2`. This file contains value in the  new format
+* File `2`. This file contains tickets and value
 * File `3`. This is a record file with records being the transaction log
 * File `4`. This file contains personal data
 * File `5`
@@ -19,16 +19,55 @@ Unless specified all values are little-endian
 
 * New format value (file 2)
 
-The file contains 2 blocks of 48 bytes each
+The file contains 2 blocks of 48 bytes each. Probably each block contains up to 3 tickets but so far only one samples with one ticket
+have been acquired. According to the official website it's possible to have a card with both value and period ticket but so far the
+author doesn't have one.
 
 Start (byte) | Length (bytes) | Meaning
 -------------|----------------|------------
 0            |              1 | Sequence number
-1            |             10 | ???
-11           |              2 | Value in cents. Big endian
-13           |             29 | ??? So far only zeros were observed
+1            |              3 | ???
+4            |             36 | Tickets. 12-byte structures
+40           |              2 | ??? So far only zeros were observed
 42           |              4 | ???
 46           |              2 | Probably checksum or hash
+
+Tickets have the following header:
+
+Start (byte) | Length (bytes) | Meaning
+-------------|----------------|------------
+0            |              2 | ???
+2            |              1 | Ticket type
+
+Then the contents depends on type.
+
+Type 0x3. Seen encoding 30-day ticket:
+
+Start (byte) | Length (bytes) | Meaning
+-------------|----------------|------------
+3            |              3 | ???
+6            |              2 | Expiry date
+8            |              4 | ???
+
+
+Type 0x7:
+
+Start (byte) | Length (bytes) | Meaning
+-------------|----------------|------------
+3            |              4 | ???
+7            |              2 | Balance in cents
+9            |              3 | ???
+
+
+Type 0xf. Seen encoding 360-day ticket:
+
+Start (byte) | Length (bytes) | Meaning
+-------------|----------------|------------
+3            |              3 | ???
+6            |              2 | Start date
+8            |              2 | End date
+10           |              2 | ???
+
 
 * Transaction log (file 3)
 
@@ -37,7 +76,7 @@ Start (byte) | Length (bytes) | Meaning
 0            |              2 | Date in days since 1.1.1900
 2            |              1 | Minutes since first validation
 3            |              3 | ???
-6            |              2 | High 11 bits: time as number of minutes since UTC midnight. Low 5 bits: event code
+6            |              2 | High 11 bits: time as number of minutes since local midnight. Low 5 bits: event code
 8            |              2 | Fare
 10           |              2 | High 14 bits: route number, low 2 bits: ???
 12           |              1 | ???
