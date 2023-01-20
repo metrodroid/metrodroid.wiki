@@ -18,7 +18,7 @@ Metrodroid adds support for this card in v2.9.27.  Only reading the card number 
 
 Other applications which "read" Myki cards on Android, like [Myki Plus](http://mykiplus.com.au/), actually just read the card number from the card, and then uses screen-scraping to get the trips from Myki's website.  While this could be a viable strategy for Metrodroid, all the other card readers *only read data using the card itself*.  I consider poking a third-party web service as ultimately a failure to read the data on the card, so I won't implement a patch to do this for Myki.
 
-Further reading about the format of the cards can be found at: https://matt.bionicmessage.net/blog/2013/02/17/Frequently%20asked%20questions%20about%20NFC%20and%20myki%20cards
+Further reading about the format of the cards can be found at: https://web.archive.org/web/20160403002633/https://matt.bionicmessage.net/blog/2013/02/17/frequently%20asked%20questions%20about%20nfc%20and%20myki%20cards
 
 ### Efforts to reverse engineer PTV services
 
