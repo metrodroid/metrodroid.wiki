@@ -28,8 +28,10 @@ Some of them are unclear as they were observed without comparing with the Tissé
 ------|-----------------------------
   0x6 | bus L6
  0x22 | bus 34
+ 0x4a | bus 78
  0x4b | bus 79
  0x51 | bus 81
+ 0x6d | bus 109
  0x73 | bus 115
 0x3E9 | metro A
 0x3EA | metro B
@@ -76,7 +78,7 @@ From observations, it seems that Metro line IDs are ordered alphabetically for e
 0x3b | Ramonville (entrée nord)
 0x3c | Ramonville (entrée sud)
   ?  | Rangueil
-  ?  | Saint-Agne SNCF
+0x3e | Saint-Agne SNCF
   ?  | Saint-Michel Marcel Langer
   ?  | Saouzelong
   ?  | Trois Cocus
