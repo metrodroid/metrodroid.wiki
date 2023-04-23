@@ -45,7 +45,7 @@ Name                     | Serial<br>Prefix | Issuer
 
 ## Resources
 
-* [WDIC: Cybernet Standard](https://www.wdic.org/w/RAIL/%E3%82%B5%E3%82%A4%E3%83%90%E3%83%8D%E8%A6%8F%E6%A0%BC%20%28IC%E3%82%AB%E3%83%BC%E3%83%89%29) (Japanese)
+* [WDIC: Cybernet Standard](https://www.wdic.org/w/RAIL/%E3%82%B5%E3%82%A4%E3%83%90%E3%83%8D%E8%A6%8F%E6%A0%BC%20%28IC%E3%82%AB%E3%83%BC%E3%83%89%29) (Japanese) ([Archived](https://web.archive.org/web/20180507210145/http://www.wdic.org/w/RAIL/%E3%82%B5%E3%82%A4%E3%83%90%E3%83%8D%E8%A6%8F%E6%A0%BC%20(IC%E3%82%AB%E3%83%BC%E3%83%89)))
 * [IC cards: Japan National Tourism Oragnization](https://www.jnto.go.jp/eng/arrange/transportation/ic_card.html) (English)
 
 
@@ -173,7 +173,7 @@ First | Last | Length | Field description
 
 ## Station Code/Store Code
 
-Can be looked up through cybernation station code database at: http://www.denno.net/SFCardFan/ 
+Can be looked up through cybernation station code database at: http://www.denno.net/SFCardFan/ ([Archived](https://web.archive.org/web/20210121233334/http://www.denno.net/SFCardFan/))
 
 ### Station Names
 
