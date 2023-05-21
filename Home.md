@@ -80,9 +80,9 @@ Ticketing platforms that operate in more than one country, or with more than one
 * [[Mobib]]
 
 ## :canada: Canada
-* [[PRESTO]] (Ontario)
-* [[Opus]] (Montreal, Quebec)
 * [[Compass]] (Vancouver, British Columbia)
+* [[Opus]] (Montreal, Quebec)
+* [[PRESTO]] (Ontario)
 
 ## 🇨🇱 Chile
 
