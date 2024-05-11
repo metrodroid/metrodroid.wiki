@@ -59,9 +59,25 @@ Former:
 
 Each card has 3 kinds of sectors:
 
-* Header/Sector 0. It's zero-filled. Key A is static per deployment. Key B is diversified
+* Validation sector/Sector 0. Key A is static per deployment. Key B is diversified
 * Encrypted sector. All sectors which are not ticket sectors. High-entropy blob or zero-filled. Encrypted data or just random. Keys A and B are both static per deployment.
 * Ticket sector. Sector 8 and sometimes also sector 7. Key A is static per deployment. Key B is diversified. Key B is required to read this sector
+
+## Validation layout
+
+Block 0 is standard for Mifare Classic
+
+Block 1:
+
+Everything is big-endian
+
+| Start bit | End bit | Length in bits | Purpose
+|-----------|---------|----------------|---------
+| 0         | 3       | 4              | Transport type
+| 4         | 15      | 12             | Pay time (h:mm)
+| 16        | 31      | 16             | Pay date
+| 32        | 79      | 48             | Route number in ASCII
+| 80        | 127     | 48             | Transport number in ASCII
 
 ## Ticket layout
 
@@ -73,8 +89,8 @@ Everything is big-endian
 
 | Start bit | End bit | Length in bits | Purpose
 |-----------|---------|----------------|---------------
-| 0         | 7       | 8 | ?? 
-| 8         | 23      | 16     | Card expiry date
+| 0         | 7       | 8              | ?? 
+| 8         | 23      | 16             | Card expiry date
 | 24        | 39      | 16             | ??
 | 40        | 55      | 16             | Total trips
 | 56        | 63      | 8              | Refill counter
