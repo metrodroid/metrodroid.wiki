@@ -16,7 +16,8 @@ Confirmed:
 * Kirov
 * Strizh (Izhevsk)
 * Omka (Omsk)
-
+* Barnaul (Барнаул)
+* Vladimir (Владимир)
 
 Likely:
 
@@ -34,10 +35,8 @@ Likely:
 * Irkutsk (Иркутск)
 * Tula (Тула)
 * Astrakhan' (Астрахань)
-* Novosibirsk (Новосибирск)
 * Orlovskaya oblast' (Орловская область)
 * Tobolsk (Тобольск)
-* Barnaul (Барнаул)
 * Ryazan (Рязань)
 * Volgograd (Волгоград)
 * Murmansk (Мурманск)
