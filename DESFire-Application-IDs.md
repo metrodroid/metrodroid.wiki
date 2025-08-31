@@ -26,8 +26,9 @@ DESFire ID<br>(little-endian) | MFC ID<br>([AN10787][AN10787]) | System
 `0xa013f2`      | `0x213a`    | [[WAVE]] (INIT) – Rhode Island
 `0xaf1122`      | `0x211a` ⛔️ | [[Leap]]
 `0xb006f2`      | `0x206b`    | [[Metrocard (Adelaide)]] (ACS)
-`0xe010f2`      | `0x210e`    | [[Hop Fastpass\|TrimetHopFastPass]]
+`0xe010f2`      | `0x210e`    | [[Hop Fastpass\|TrimetHopFastPass]] (INIT)
 `0xf010f2`      | `0x210f`    | [[Myki]] (2)
+`0xf013f2`      | `0x213f`    | [[ORCA]] v2 (INIT)
 `0xffffff`      | `0xffff`    | Reserved, but used by [[AT HOP]], [[Nol]], [[ORCA]]...
 
 * ⛔️: There is a registered MFC Application ID, but doesn't follow [AN10787][AN10787] correctly.
