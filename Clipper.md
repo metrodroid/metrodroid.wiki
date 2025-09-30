@@ -78,7 +78,7 @@ First | Last | Length | Field description
 28    | 29   | 2      | Route ID
 30    | 31   | 2      | Transport code
 
-## File `0xf` (Validations and subscriptions)
+## File `0xf` (Validations and subscriptions and partial trips)
 
 Validation records are 32 bytes long.
 
@@ -88,7 +88,7 @@ Format 7000:
 
 First | Last | Length | Field description
 -----:|-----:|-------:|-------------------------------------------
-0     | 1    | 2      | 2000 or 20f0
+0     | 1    | 2      | 2000 (tag-on) or 20f0 (tag-off)
 2     | 3    | 2      | 7000
 4     | 5    | 2      | date + 1806 days = almost 5 years (some kind of expiry?), in days since 1900-01-01
 6     | 7    | 2      | ff-filled
