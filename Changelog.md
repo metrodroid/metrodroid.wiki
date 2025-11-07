@@ -1,8 +1,16 @@
-## 3.1.0
+## 3.0.1
 
-**In development, delayed due to the events of 2020-2022 😞**
+**In development**
 
-This list of changes is not yet complete: https://github.com/metrodroid/metrodroid/pulls?q=is%3Apr+is%3Amerged+created%3A%3E%3D2020-01-01
+There hasn't been a new release of Metrodroid since 2019, and it's now 2025. 😞
+
+A **lot** has happened in the world. I've been feeling pretty burned out on Android and transit card stuff, and so Metrodroid suffered a lot of neglect.
+
+I'm aware there are a number of open issues in this release, and patches not yet merged. Because of 2025 Play Store policy changes which have prevented people from installing the app, the short term priority is to get _something_ out... even if it is a little rough around the edges.
+
+I want to thank everyone who has contributed fixes to try and get the project building and moving again. I'm not sure what the longer-term future of Metrodroid looks like, but I know it will only work with people supporting it.
+
+NB: [This list of changes is not complete](https://github.com/metrodroid/metrodroid/pulls?q=is%3Apr+is%3Amerged+created%3A%3E%3D2020-01-01):
 
 * [Adds support for ATTO.uz cards](https://github.com/metrodroid/metrodroid/pull/803) (thanks @phcoder) :uzbekistan:
 * [Adds support for HOLO cards](https://github.com/metrodroid/metrodroid/pull/800) (thanks @ninjas28 and @frozenpandaman) :us:
@@ -11,7 +19,7 @@ This list of changes is not yet complete: https://github.com/metrodroid/metrodro
 * [Adds support for Tampere single-use cards](https://github.com/metrodroid/metrodroid/pull/697) (thanks @phcoder) :finland:
 * [Adds support for Vladimir SitiCard](https://github.com/metrodroid/metrodroid/pull/694) (thanks @phcoder) :ru:
 * Adds new stops for Leap [#702](https://github.com/metrodroid/metrodroid/pull/702) [#709](https://github.com/metrodroid/metrodroid/pull/709) (thanks @badrpc) :ireland:
-* Add new data for Clipper [#701](https://github.com/metrodroid/metrodroid/pull/701) [#706](https://github.com/metrodroid/metrodroid/pull/706) (thanks @ejnguyen) :us:
+* Add new data for Clipper [#701](https://github.com/metrodroid/metrodroid/pull/701) [#706](https://github.com/metrodroid/metrodroid/pull/706) [#857](https://github.com/metrodroid/metrodroid/pull/857) [#866](https://github.com/metrodroid/metrodroid/pull/866) (thanks @ejnguyen, @hufman) :us:
 * Add new data for Go card [#720](https://github.com/metrodroid/metrodroid/pull/720) and more (thanks @micolous) :australia:
 * Add new data for Podorozhnik [#740](https://github.com/metrodroid/metrodroid/pull/740) (thanks @phcoder) :ru:
 * Amiibo: [Fix reading Amiibos that have never been written to](https://github.com/metrodroid/metrodroid/pull/733) (thanks @micolous)
@@ -20,13 +28,16 @@ This list of changes is not yet complete: https://github.com/metrodroid/metrodro
 * Go card: [Add agency names](https://github.com/metrodroid/metrodroid/pull/719) (thanks @micolous) :australia:
 * Japan IC: [Update English translations of actions](https://github.com/metrodroid/metrodroid/pull/741), [identify non-Suica but IC-compatible cards](https://github.com/metrodroid/metrodroid/pull/712) (thanks @phcoder, @micolous) :jp:
 * LAX TAP: [Update card graphic with new design](https://github.com/metrodroid/metrodroid/pull/773) (thanks @frozenpandaman) :us:
+* Leap: [Fix Leap unlocker API URL](https://github.com/metrodroid/metrodroid/pull/840) (thanks @badrpc)
 * MyWay: [Add support for Canberra Light Rail](https://github.com/metrodroid/metrodroid/pull/721) (thanks @micolous) :australia:
 * ORCA: [Adds support for lines](https://github.com/metrodroid/metrodroid/pull/774) and [Seattle Light Rail](https://github.com/metrodroid/metrodroid/pull/764) (thanks @ninjas28) :us:
 * OVC: [Update English translation of Card types](https://github.com/metrodroid/metrodroid/pull/742/) (thanks @phcoder) :netherlands:
 * Zolotaya Korona: [Show discount types](https://github.com/metrodroid/metrodroid/pull/695) (thanks @phcoder) :ru:
+* Android: [Update for Android SDK 36](https://github.com/metrodroid/metrodroid/pull/882) (thanks @phcoder)
 * Android: [Fix layout issues when using large fonts on Android](https://github.com/metrodroid/metrodroid/pull/745) (thanks @micolous)
 * Android: [New Material Design UI](https://github.com/metrodroid/metrodroid/pull/662) (thanks @phcoder)
 * Android: Fix mapping provider (thanks @micolous) 🗺️ 
+* Android: Entries in the card scan history list now respond to touches from the full width of the screen
 * FeliCa: [Request Specification Version during dumps](https://github.com/metrodroid/metrodroid/pull/711) (thanks @micolous)
 * JVM CLI: [Rewrite smartcard support to use a new PC/SC-based API](https://github.com/metrodroid/metrodroid/pull/714) (thanks @micolous)
 * JVM CLI: [Localize the CLI](https://github.com/metrodroid/metrodroid/pull/801) (thanks @phcoder)
