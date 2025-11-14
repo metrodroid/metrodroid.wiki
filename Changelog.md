@@ -1,14 +1,14 @@
 ## 3.1.0
 
-**In development**
+**[APK available](https://github.com/metrodroid/metrodroid/releases/tag/v3.1.0), in Play Store review as at 2025-11-14**
 
-There hasn't been a new release of Metrodroid since 2019, and it's now 2025. 😞
+There hadn't been a new release of Metrodroid since 2019, and it's now 2025. 😞
 
 A **lot** has happened in the world. I've been feeling pretty burned out on Android and transit card stuff, and so Metrodroid suffered a lot of neglect.
 
 I'm aware there are a number of open issues in this release, and patches not yet merged. Because of 2025 Play Store policy changes which have prevented people from installing the app, the short term priority is to get _something_ out... even if it is a little rough around the edges.
 
-I want to thank everyone who has contributed fixes to try and get the project building and moving again. I'm not sure what the longer-term future of Metrodroid looks like, but I know it will only work with people supporting it.
+I want to thank everyone who has contributed fixes to try and get the project building and moving again. I'm not sure what the longer-term future of Metrodroid looks like, but I know it will only work with people supporting it. ❤️ 
 
 NB: [This list of changes is not complete](https://github.com/metrodroid/metrodroid/pulls?q=is%3Apr+is%3Amerged+created%3A%3E%3D2020-01-01):
 
