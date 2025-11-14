@@ -1,3 +1,6 @@
+> [!WARNING]
+> As at 2025-11-14, the Weblate integration is currently broken – @micolous needs to fix this.
+
 [![Translation status](https://hosted.weblate.org/widgets/metrodroid/-/svg-badge.svg)][weblate] 
 
 Thanks for your interest in translating Metrodroid!
@@ -6,19 +9,27 @@ Thanks for your interest in translating Metrodroid!
 
 The source files contain many contextual comments.  If you have any questions, [please open an issue on GitHub][issues], and we can help!
 
-There are two key rules for translating:
+There are three key rules for translating:
 
-1. **Do not submit machine translations.**  Most machine translation services expressly prohibit use in this way, and this generally results in a low quality translation.
+1. **Do not submit AI or machine translations (eg: Google Translate).**
 
-2. **Do not update the source text through Weblate.**  Please submit a pull request through GitHub instead.
+   Most machine translation services expressly prohibit use in this way, and it generally results in a low quality translation. We are [railfans][]! 😄 
+
+2. **Do not update the source text through Weblate.**
+
+   Please submit a pull request through GitHub instead.
+
+3. **For dialect translations, only provide translations where there are grammatical or spelling differences with other dialects.**
+
+   There is no need to copy and paste translations between dialects – Android will handle this automatically.
 
 The translations are divided into two components (sections):
 
-* [Market][] ([market.xml][]): These are shown on the Google Play Store listing.
+* [Market][] ([market.xml][]): These are shown on the Google Play Store listing. [More details...](#market-google-play-store)
 
-* [Strings][] ([strings.xml][]): These are shown in Metrodroid itself.
+* [Strings][] ([strings.xml][]): These are shown in Metrodroid itself. [More details...](#strings)
 
-These are explained in detail below.  There is also [some guidance for developers](#for-developers).
+There is also [some guidance for developers](#for-developers).
 
 ## Market (Google Play Store)
 
@@ -78,7 +89,7 @@ _Optionally,_ you can mention a widely used, local card (> 50% market share for 
 
 This can help people find Metrodroid, but should be advertised _carefully_:
 
-* Only mention transit cards.
+* Only mention _transit_ cards.
 
 * Only mention cards where you can _at least_ read balance information, and that the reader isn't marked as "beta". See the "Supported Cards" list in Metrodroid for details.
 
@@ -161,11 +172,11 @@ Generally speaking:
 
 1. _Check for any specific translator note for the company._
 
-   This may have reference or context that is helpful.
+   It could have contextual notes or references.
 
 2. _Follow the company's style for your language._
 
-   If the company does not have _any_ official materials released in your language, then skip to the next rule.
+   If the company does not have _any_ official, human-translated materials released in your language, then skip to the next rule.
 
    If the company translates or transliterates their name in materials released in your language (eg: their website, promotional materials), use that.  Otherwise, don't.
 
@@ -261,13 +272,16 @@ Some examples of where terminology could differ between agencies:
 
 **Metrodroid's primary language is _British_ English**.  [This is different to _American_ English][ame].
 
-The way that [Android 7 and later selects between dialects][a7rr] is problematic for English -- such that if _any_ translation is present for only regional dialect (eg: `en-rUS`), it may be selected _before_ the default.
+The way that [Android 7 and later selects between dialects][a7rr] is problematic for English -- such that if _any_ translation is present for a single regional dialect (eg: `en-rUS`), it may be selected _before_ the default.
 
-To reduce the risk of this issue:
+English dialect translations will **always** have low coverage percentages, because we only provide translations when:
 
-* _only_ translate strings that differ between English dialects
+* the spelling of the string differs between English dialects (eg: `colour` / `color`, `lorry` / `truck`)
 
-* at least both `en_rUK` and `en_rUS` need to be entered for every string that differs
+* to simplify place names in non-American and non-British dialects (eg: `en`: `Sydney, Australia` becomes `en_AU`: `Sydney`)
+
+> [!TIP]
+> Do not provide English dialect translations for strings that are the same in *all* English dialects.
 
 ## For developers
 
@@ -296,6 +310,7 @@ MdST files have very basic localisation:
 
 In future, this will be extended to support more than two languages and more complex preferences.  But this relies on high quality, multi-lingual data (which is rare!)
 
+[railfans]: https://en.wikipedia.org/wiki/Railfan
 [weblate]: https://hosted.weblate.org/engage/metrodroid/
 [weblate-register]: https://hosted.weblate.org/accounts/register/
 [market]: https://hosted.weblate.org/projects/metrodroid/market/
