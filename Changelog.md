@@ -1,6 +1,8 @@
 ## 3.1.0
 
-**[APK available](https://github.com/metrodroid/metrodroid/releases/tag/v3.1.0), in Play Store review as at 2025-11-14**
+**[APK available](https://github.com/metrodroid/metrodroid/releases/tag/v3.1.0) (2025-11-14).**
+
+**1% Production rollout and 100% Open Testing rollout in Google Play Store (2025-11-18).**
 
 There hadn't been a new release of Metrodroid since 2019, and it's now 2025. 😞
 
